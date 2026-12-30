@@ -32,3 +32,13 @@
 .masthead{justify-content:flex-end}
 .archive-title-dates{display:block;font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:400;line-height:1.5;margin-top:16px}
 @media(max-width:700px){.hero-content .archive-title{font-size:30px;line-height:1.25;max-width:none}.archive-title-dates{font-size:14px;margin-top:14px}}
+
+@media (min-width: 1201px) {
+  .hero { min-height: max(302px, 19vw); }
+  .hero-image { object-position: center 84%; }
+  .hero-label { top: 28px; bottom: auto; }
+}
+
+@media (max-width: 700px) {
+  .hero-image { object-position: 74% center; }
+}
