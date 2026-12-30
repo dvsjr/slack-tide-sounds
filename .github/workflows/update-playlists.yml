@@ -1,0 +1,35 @@
+name: Update Slack Tide Sounds playlists
+
+on:
+  schedule:
+    - cron: '17 9 * * 3'
+      timezone: America/New_York
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: slack-tide-playlist-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - name: Import Spinitron playlists
+        run: python3 update_site_archive.py
+      - name: Build and publish changes
+        run: |
+          if git diff --quiet -- slack-tide-site/archive.md; then
+            echo "The archive is already up to date."
+            exit 0
+          fi
+          node slack-tide-site/build-data.mjs
+          git diff --check
+          git add -- slack-tide-site/archive.md slack-tide-site/dist/data.js slack-tide-site/dist/index.html
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Update Slack Tide Sounds playlists"
+          git push origin HEAD:main

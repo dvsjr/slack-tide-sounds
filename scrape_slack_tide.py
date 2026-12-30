@@ -49,7 +49,7 @@ def parse_playlist_list(page_html):
             continue
 
         timeslot = strip_tags(timeslot_match.group(1))
-        date_text = timeslot.split(" 1:00 PM")[0].strip()
+        date_text = re.split(r"\s+\d{1,2}:\d{2}", timeslot, maxsplit=1)[0]
         try:
             date = datetime.strptime(date_text, "%b %d, %Y")
         except ValueError:

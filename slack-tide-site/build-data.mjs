@@ -46,6 +46,19 @@ const comparePlays = (a, b) => shows[b.show].iso.localeCompare(shows[a.show].iso
   || a.show - b.show || a.position - b.position;
 for (const song of songs) song.plays.sort(comparePlays);
 const entries = shows.reduce((count, show) => count + show.tracks.length, 0);
+assert(shows.length, 'The archive must contain at least one episode.');
+const dates = shows.map(show => show.iso).sort();
+const dateFormatter = new Intl.DateTimeFormat('en-US', {dateStyle: 'long', timeZone: 'UTC'});
+const firstDate = dateFormatter.format(new Date(dates[0]));
+const lastDate = dateFormatter.format(new Date(dates.at(-1)));
+const indexPath = path.join(root, 'dist/index.html');
+const index = fs.readFileSync(indexPath, 'utf8');
+const headline = /(<span class="archive-title-dates" id="archive-title-dates">)[^<]*(<\/span>)/;
+const coverage = /(<span id="archive-coverage">)[^<]*(<\/span>)/;
+assert(headline.test(index) && coverage.test(index), 'Missing archive date fields in index.html.');
+fs.writeFileSync(indexPath, index
+  .replace(headline, `$1${firstDate} — ${lastDate}$2`)
+  .replace(coverage, `$1${firstDate} through ${lastDate}$2`));
 const data = {shows, songs, source: 'https://widgets.spinitron.com/WOMR/show/252042/Slack-Tide-Sounds'};
 fs.mkdirSync(path.join(root, 'dist'), {recursive: true});
 fs.writeFileSync(path.join(root, 'dist/data.js'), 'window.ARCHIVE=' + JSON.stringify(data).replace(/</g, '\\u003c') + ';\n');
