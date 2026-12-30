@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#172a27">
+  <meta name="description" content="An independent, fan-created archive of music played on the Slack Tide Sounds radio show on WOMR.">
+  <title>Music Archive · Slack Tide Sounds</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="lucide.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="weather.js"></script>
+</head>
+<body>
+  <a href="#archive" class="skip-link">Skip to archive</a>
+  <header class="masthead">
+    <div class="header-right">
+      <div class="station-location">Provincetown, MA</div>
+      <a class="weather-widget" id="weather" href="https://open-meteo.com/" target="_blank" rel="noopener" aria-label="Loading Provincetown weather" aria-busy="true" title="Provincetown weather by Open-Meteo">
+        <span id="weather-icon" aria-hidden="true"><i data-lucide="cloud-sun"></i></span>
+        <span id="weather-temperature">--&deg;F</span>
+        <span id="weather-condition" aria-live="polite">Loading</span>
+      </a>
+    </div>
+  </header>
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-image" src="cape-cod-dunes.jpg" alt="Coastal dunes and seagrass overlooking rolling ocean waves" fetchpriority="high">
+    <div class="hero-content">
+      <h1 id="hero-title" class="archive-title">An unofficial fan-made archive of the songs<br>played on Slack Tide Sounds<span class="archive-title-dates">October 11, 2022 — December 29, 2026</span></h1>
+      <p class="hero-copy">Featuring a (hopefully) complete fan-made unofficial archive of the songs<br>played by Ashley and Bruce on <a href="https://womr.org/about/meet-our-people/ashley-stancil/" target="_blank" rel="noopener">Slack Tide Sounds</a> WOMR - Provincetown, MA.</p>
+    </div>
+    <div class="hero-label"><i data-lucide="disc-3"></i> <span>Tune into <a href="https://womr.org/about/meet-our-people/ashley-stancil/" target="_blank" rel="noopener">Slack Tide Sounds</a> every Tuesday at 1 PM Eastern on WOMR Outermost Community Radio.</span></div>
+  </section>
+  <div class="stat-band" id="stats" aria-label="Archive totals"></div>
+  <main id="archive">
+    <div class="section-top">
+      <nav class="tabs" aria-label="Archive views">
+        <a href="#songs" data-view="songs"><i data-lucide="music-2"></i>All songs</a>
+        <a href="#shows" data-view="shows"><i data-lucide="radio"></i>Shows</a>
+        <a href="#popular" data-view="popular"><i data-lucide="bar-chart-3"></i>Most played</a>
+        <a href="#saved" data-view="saved"><i data-lucide="heart"></i>Saved<span id="saved-count"></span></a>
+      </nav>
+      <button class="export-button" id="export" title="Download the filtered song list as a text file"><i data-lucide="download"></i><span>Export list</span></button>
+    </div>
+    <div class="archive-heading"><div><p class="eyebrow" id="view-kicker">THE COLLECTION</p><h2 id="view-title">Have a browse through the playlists.</h2></div><p id="view-description" hidden></p></div>
+    <div class="filters">
+      <label class="search"><i data-lucide="search"></i><input id="search" type="search" placeholder="Search songs or artists…" aria-label="Search the archive" autocomplete="off"></label>
+      <label class="select-field"><span class="sr-only">Year</span><select id="year"><option value="">All years</option></select><i data-lucide="chevron-down"></i></label>
+      <label class="select-field host-filter"><span class="sr-only">Host</span><select id="host"><option value="">All hosts</option></select><i data-lucide="chevron-down"></i></label>
+      <label class="select-field"><span class="sr-only">Sort order</span><select id="sort"><option value="recent">Recently played</option><option value="plays">Most played</option><option value="title">Song A–Z</option><option value="artist">Artist A–Z</option></select><i data-lucide="chevron-down"></i></label>
+    </div>
+    <div class="result-meta"><p id="result-count" role="status" aria-live="polite"></p><div class="optional-filters"><label id="theme-control" hidden><input id="exclude-themes" type="checkbox"> Exclude possible themes</label><label id="ad-control"><input id="include-ads" type="checkbox"> Include advertisement</label><button id="reset" class="text-button" hidden>Reset filters</button></div></div>
+    <p class="ranking-note" id="ranking-note" hidden><i data-lucide="info"></i> Confirmed advertisement excluded. Possible themes are labeled using their opening or closing placement.</p>
+    <div id="results"></div>
+    <div class="pagination" id="pagination"></div>
+    <p class="fan-disclaimer">This is an unofficial, fan-created archive. I am not affiliated with, sponsored by, or endorsed by WOMR, Slack Tide Sounds, or the show's DJs.</p>
+    <p class="weather-credit">Weather data: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Current conditions are model estimates.</p>
+    <details class="archive-notes"><summary>About this archive <i data-lucide="chevron-down"></i></summary><div><p>Playlists collected from <a href="https://widgets.spinitron.com/WOMR/show/252042/Slack-Tide-Sounds" target="_blank" rel="noopener">WOMR on Spinitron</a>. This is an independent listening archive covering October 11, 2022 through December 29, 2026.</p><p>Dead or Alive’s “You Spin Me Round (Like a Record)” is a confirmed advertisement and is hidden by default. “Anklung Song,” “When the World Ended,” and “Searching” are possible themes based on recurring placement, not confirmed program labels. Remastered and unmarked versions of Metallica’s “The Four Horsemen,” and two artist-name variants for Link Wray’s “Deuces Wild,” are combined. Other versions retain their listed names.</p><p>Play counts reflect logged entries, not verified full-length broadcasts. Direct Apple Music links come from the Spinitron catalog lookup and have not all been verified against their destination recording. Other songs link to Apple Music search - without commission, I don’t receive any payment or commission from the Apple Music links on this site. They’re provided solely to help you find the music. there is no revenue generated, no tracking, no affiliate links, no monkey business; catalog availability is not confirmed. Saved songs stay in this browser. Header image: AI-generated coastal scene.</p></div></details>
+  </main>
+  <footer><span>Music Archive <span class="footer-sub"> / Slack Tide Sounds</span></span><a href="https://widgets.spinitron.com/WOMR/show/252042/Slack-Tide-Sounds" target="_blank" rel="noopener">Original playlists <i data-lucide="external-link"></i></a></footer>
+  <dialog id="detail" aria-label="Song and show details"><div class="dialog-shell"><button id="close-detail" class="icon-button close-dialog" title="Close details" aria-label="Close details"><i data-lucide="x"></i></button><div id="detail-body"></div></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">Enable JavaScript to browse the archive.</p></noscript>
+</body>
+</html>

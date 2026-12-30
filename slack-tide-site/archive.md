@@ -1,0 +1,10291 @@
+# Slack Tide Sounds Playlists
+
+Source: [https://widgets.spinitron.com/WOMR/show/252042/Slack-Tide-Sounds](https://widgets.spinitron.com/WOMR/show/252042/Slack-Tide-Sounds)
+
+## Sep 1, 2026 - Bruce
+
+- The Low Frequency In Stereo - Axes ([Download](https://music.apple.com/us/album/axes/260733523?i=260734797&uo=4))
+- Patio - Boy Scout
+- Twen - Godlike ([Download](https://music.apple.com/us/album/godlike/1828666990?i=1828666992&uo=4))
+- BRNDA - Service Loser ([Download](https://music.apple.com/us/album/service-loser/1637743474?i=1637743477&uo=4))
+- Plague Pits - The Light ([Download](https://music.apple.com/us/album/the-light/1674335016?i=1674335018&uo=4))
+- Perennial - Modernism ([Download](https://music.apple.com/us/album/modernism/6773857160?i=6773857315&uo=4))
+- Payfone - Dime Algo ([Download](https://music.apple.com/us/album/dime-algo-feat-kyd-nereida/1845548399?i=1845548405&uo=4))
+- Honey Radar - Chelsea Frame ([Download](https://music.apple.com/us/album/chelsea-frame/1831327386?i=1831327389&uo=4))
+- Brennan Wedl - Pretty Little Fantasy ([Download](https://music.apple.com/us/album/pretty-little-fantasy/6774509244?i=6774509435&uo=4))
+- Pulsars - Worker Robot Droid ([Download](https://music.apple.com/us/album/worker-robot-droid/1572990074?i=1572990078&uo=4))
+- La Sécurité - Suspens ([Download](https://music.apple.com/us/album/suspens/1770618279?i=1770618516&uo=4))
+- Beach Fossils - Seconds ([Download](https://music.apple.com/us/album/seconds/1669579209?i=1669579992&uo=4))
+- Spacemoth - North Star ([Download](https://music.apple.com/us/album/north-star/1887675053?i=1887675071&uo=4))
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Bent - K.I.S.S.E.S ([Download](https://music.apple.com/us/album/k-i-s-s-e-s/1682844000?i=1682844489&uo=4))
+- Bill Orcutt - Forced & Forced & Forced ([Download](https://music.apple.com/us/album/forced-forced-forced/6770510445?i=6770510827&uo=4))
+- Mister Baby - Moonlight Racing ([Download](https://music.apple.com/us/album/moonlight-racing/1656025559?i=1656025562&uo=4))
+- British Birds - Lie Down With Dogs, Stand Up With Fleas - Radio Edit ([Download](https://music.apple.com/us/album/lie-down-with-dogs-stand-up-with-fleas-radio-edit/6791988106?i=6791988108&uo=4))
+- BODEGA - Weather Me ([Download](https://music.apple.com/us/album/weather-me/6774613020?i=6774613022&uo=4))
+- Strange Lot - Always Alone ([Download](https://music.apple.com/us/album/always-alone/6781804093?i=6781804104&uo=4))
+- Ceremony - Antenna ([Download](https://music.apple.com/us/album/antenna/6768712658?i=6768712892&uo=4))
+- Wishy - Sensational ([Download](https://music.apple.com/us/album/lovesick/6802747763?i=6802747772&uo=4))
+- Ribs - Decomp In The Field ([Download](https://music.apple.com/us/album/decomp-in-the-field/1895165710?i=6763110946&uo=4))
+- Star Moles - Time ([Download](https://music.apple.com/us/album/time/1876495419?i=1876495752&uo=4))
+- The Othyrs - Some Kind Of Dream ([Download](https://music.apple.com/us/album/some-kind-of-dream/6793524642?i=6793524653&uo=4))
+- Dummy - Full Spectrum Dominance ([Download](https://music.apple.com/us/album/full-spectrum-dominance/6791056895?i=6791056905&uo=4))
+- De Lux - Cool Up ([Download](https://music.apple.com/us/album/cool-up/6786665018?i=6786665020&uo=4))
+- The Bug Club - Lonsdale Slipons ([Download](https://music.apple.com/us/album/lonsdale-slipons/1749665294?i=1749665695&uo=4))
+- Guiding Light - Shackled By Lust ([Download](https://music.apple.com/us/album/shackled-by-lust/6768718733?i=6768718739&uo=4))
+- Object Hours - Solved By Walking ([Download](https://music.apple.com/us/album/solved-by-walking/1873905688?i=1873905689&uo=4))
+- The Oscillation - Bring It On - Single Version ([Download](https://music.apple.com/us/album/come-again-oscillation-surf-music-remix-feat-m-flo/1811924232?i=1811924233&uo=4))
+- Dead Gowns - Vegas Dream ([Download](https://music.apple.com/us/album/vegas-dream/6791701435?i=6791701571&uo=4))
+- Squirrel Flower - Reelin ([Download](https://music.apple.com/us/album/reelin/6771534555?i=6771534562&uo=4))
+- Ada Lea - okay, ok, o.k! ([Download](https://music.apple.com/us/album/okay-ok-o-k/6777109756?i=6777109779&uo=4))
+- Sweeping Promises - Cocoon ([Download](https://music.apple.com/us/album/cocoon/1895211356?i=6763199211&uo=4))
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- Water From Your Eyes - Let It Ring ([Download](https://music.apple.com/us/album/let-it-ring/1438786916?i=1438786918&uo=4))
+- Pip Blom - I Can Be Your Man ([Download](https://music.apple.com/us/album/i-can-be-your-man/1680509812?i=1680510664&uo=4))
+- Santigold - Run the Road ([Download](https://music.apple.com/us/album/run-the-road/1669525510?i=1669525512&uo=4))
+- NEIL FRANCES - Be Free ([Download](https://music.apple.com/us/album/be-free/1603759205?i=1603759303&uo=4))
+- Peaking Lights - Innerterrestrial ([Download](https://music.apple.com/us/album/innerterrestrial/1509024763?i=1509024771&uo=4))
+- DAIISTAR - Repeater ([Download](https://music.apple.com/us/album/repeater/1737000186?i=1737000720&uo=4))
+- TV21 - Through Different Eyes ([Download](https://music.apple.com/us/album/through-different-eyes/317757915?i=317758144&uo=4))
+- The Breeders - Saints ([Download](https://music.apple.com/us/album/saints/1251495447?i=1251496243&uo=4))
+- Habibi - Siin ([Download](https://music.apple.com/us/album/siin/1524762069?i=1524762391&uo=4))
+- Automatic - Skyscraper ([Download](https://music.apple.com/us/album/skyscraper/1607040683?i=1607041149&uo=4))
+- Hoorsees - Artschool ([Download](https://music.apple.com/us/album/artschool/1712170153?i=1712170586&uo=4))
+
+## Aug 25, 2026 - Bruce
+
+- Peaking Lights - Dream Beat - Romare Remix ([Download](https://music.apple.com/us/album/dream-beat-romare-remix/1775778273?i=1775778656&uo=4))
+- Pip Blom - Keep It Together - Ludwig A.F. Under Pressure Mix ([Download](https://music.apple.com/us/album/keep-it-together-ludwig-a-f-under-pressure-mix/1574689352?i=1574689481&uo=4))
+- Miss Grit - Perfect Blue ([Download](https://music.apple.com/us/album/perfect-blue/1648580128?i=1648580129&uo=4))
+- Motrik - Road Sound ([Download](https://music.apple.com/us/album/road-sound/1833794371?i=1833794382&uo=4))
+- David Bowie - Moss Garden - 1999 Remaster
+- Nation of Language - Inept Apollo ([Download](https://music.apple.com/us/album/inept-apollo/1807891124?i=1807891125&uo=4))
+- CCFX - The One to Wait ([Download](https://music.apple.com/us/album/the-one-to-wait/1280661472?i=1280661968&uo=4))
+- Barry Can't Swim - Different ([Download](https://music.apple.com/us/album/different-sbtrkt-sirens-remix/1822244324?i=1822244325&uo=4))
+- The Avalanches - Every Single Weekend (feat. Jamie xx) ([Download](https://music.apple.com/us/album/every-single-weekend-feat-jamie-xx/6770445752?i=6770445933&uo=4))
+- LCD Soundsystem - I Can Change ([Download](https://music.apple.com/us/album/i-can-change/693387639?i=693388969&uo=4))
+- William Orbit - Water From A Vine Leaf ([Download](https://music.apple.com/us/album/out-of-the-ice/723790094?i=723790411&uo=4))
+- Martin Stürtzer - Protostar
+- Packaging - Always Calling
+- GIFT - Milestones - Psymon Spine Remix ([Download](https://music.apple.com/us/album/milestones-psymon-spine-remix/6789802251?i=6789805045&uo=4))
+- Ulrika Spacek - Square Root of None
+- Stereolab - Flashes In The Afternoon
+- Leslie Overdrive - Drive My Car
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Precious - Definition of a Track - Kai Alce Edit
+- Payfone - Joan of Arc
+- Cibo Matto - Beef Jerky
+- Kiwi - I Feel Better
+- Automatic - Automaton
+- Gang Gang Dance - MindKilla
+- The Go! Team - Apollo Throwdown (Star Slinger Remix)
+- Panda Bear - Go On - Songbook Instrumental
+- Fever Ray - When I Grow Up
+- Little Dragon - Slugs of Love
+- Foals - Late Night - Solomun Remix
+- Bent - British Summertime
+- The Orb - Little Fluffy Clouds
+- Two Door Cinema Club - Sure Enough
+- The Dandy Warhols - We Used To Be Friends
+- Portugal. The Man - Steal My Sunshine (feat. Cherry Glazerr)
+- Fine Young Cannibals - Johnny Come Home
+- The Specials - Concrete Jungle - 2015 Remaster
+- The Beat - The Tears of a Clown
+- New Order - Blue Monday - 2011 Total Version
+
+## Aug 18, 2026 - Bruce
+
+- Swell - At Long Last
+- Death Valley Girls - Message From the Venus Flower
+- Peel Dream Magazine - Lie In the Gutter
+- Holiday Ghosts - Sublime Disconnect
+- Lael Neale - Wild Waters
+- Yard Act - The Trench Coat Museum
+- The War On Drugs - I Don't Live Here Anymore (feat. Lucius)
+- Mystery Waitress - Surfer
+- Spacemoth - The Universe Next Door
+- BODEGA - Weather Me ([Download](https://music.apple.com/us/album/weather-me/6774613020?i=6774613022&uo=4))
+- Prolapse - T.C.R. / Killing the Bland (BBC session)
+- Daughter of the Vine - Skipping Stones
+- Wet Leg - 11:21
+- fanclubwallet - Moving Unison
+- Cop Kid - Bonsai
+- Sad13 - I Am Now Completely Invisible
+- Pink Breath of Heaven - Blue Is the Morning
+- Animals in Exile - Summer Eyes
+- Lucy Dacus - Planting Tomatoes
+- Wally Badarou - Hi-Life
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Megasound - Supersize
+- Dummy - Full Spectrum Dominance ([Download](https://music.apple.com/us/album/full-spectrum-dominance/6791056895?i=6791056905&uo=4))
+- The Asteroid No.4 - Caroline's Gone
+- Appliance - Food Music
+- Jimi Hendrix - 3rd Stone From The Sun (DeLane Lea Studios, London, UK, January 11,1967)
+- Endlesss - Dejar Atrás
+- Told Slant - Manhattan
+- From 2 - Ernie Song
+- Geese - Cobra
+- Bonobo - Me and You
+- Insecure Men - Cleaning Bricks
+- Iggy Pop - Nightclubbing
+- Dumbhead - Problem Dog
+- Freak Slug - Disorder
+- Fade Evare - Sky Writing
+- SNOWMEN - Zero Zero One
+- The Morning After Girls - Alone
+- Parquet Courts - Stoned And Starving
+- Wednesday - Wound Up Here (By Holdin On)
+- Siouxsie and the Banshees - Happy House
+- Sonic Youth - Kool Thing
+- Viagra Boys - Man Made of Meat
+
+## Aug 11, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Ty Segall - Running to Nowhere
+- Winter - hollow - mixtape version
+- BODEGA - Statuette On The Console
+- The Snails - Haters Be Learners (Respect My Snail Style)
+- Nation of Language - In Manhattan
+- Mount Kimbie - Monroe
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Sweeping Promises - Accent
+- The Itch - No More Sprechgesang
+- Jack White - You’ll Never Fix Me
+- Memory Tapes - Bicycle
+- Hot Chip - Motion Sickness
+- Mount Kimbie - Before I Move Off
+- Nalan - Ok
+- Nitsch - SOS
+- Snõõper - Running
+- Beacon - Over in No Time
+- The xx - Intro
+- SNOWMEN - You Can't Relate
+- Insecure Men - Cleaning Bricks
+- Pip Blom - Hours - 2026 Edition
+- Oxis - Knifefish
+- The Avalanches - Every Single Weekend
+- Handsome Furs - Evangeline
+- Fade Evare - Send Me Out
+- Aphex Twin - Ageispolis
+- Freak Slug - Get Away
+- Crumb - Le Temple Volant
+- Wu-Lu - New Park
+- Bear In Heaven - Autumn
+- Rahill - Futbol
+- Lava La Rue - Prince of Bologna
+- Wet Leg - hi from me
+- Luna - 23 Minutes In Brussels
+- J Dilla - Body Movin'
+- THAO - Sick of the Times
+- Giant Party - Time Is Moving
+- Pip Blom - Babies Are A Lie - 2026 Edition
+- St. Vincent - Rattlesnake
+- Romare - Breathe
+- Ela Minus - espiral
+- Megasound - Record Baby
+- Hazel English - Conversations
+- Sensible Soccers - Rosa Mota - Peaking Lights Remix
+- Shaun Ryder - Close The Dam
+- Slothrust - Ring the Bell
+- KUNZITE - SOURSOP
+- Tricky - I'm Yours
+- DIIV - The Fountain
+- Dry Cleaning - Grass
+- Neon Indian - Deadbeat Summer
+- Tim Legend - When the World Ended
+
+## Aug 4, 2026 - Bruce
+
+- Daily Toll - Killincs
+- DIIV - Under the Sun
+- Sharp Pins - (I Wanna) Be Your Girl
+- Anjimile - Rust & Wire
+- Geese - Husbands
+- Aphex Twin - Pulsewidth
+- Paramore - C’est Comme Ça (Re: Wet Leg)
+- Sly & The Family Stone - Hot Fun in the Summertime
+- Radio Free Alice - Kick in the Shins
+- The Epoxies - Synthesized
+- Sleaford Mods - B.H.S.
+- Dry Cleaning - Magic of Meghan
+- audiobooks - LaLaLa It's The Good Life
+- 2nd Grade - Cellophane Girls
+- Spacemoth - Cloud of Echoes
+- Allah-Las - Vini da Gama
+- The Morning Line - Anhedonia (Start Again)
+- TV Priest - The Mud Never Dries
+- The Verve - (Reprise) - Remastered 2016
+- Boards of Canada - Into The Magic Land
+- Brennan Wedl - Pretty Little Fantasy
+- Ultra Lights - Nostalgia
+- Pink Breath of Heaven - Colors Make a Sound
+- Violet Cowboy - Mysterium Tremendum
+- Big Wild - 6's to 9's - NEIL FRANCES Remix
+- Charlotte Adigéry - It Hit Me
+- Ultimate Painting - Ultimate Painting
+- Wombo - Ida Mae
+- Water From Your Eyes - Nights in Armor
+- Habibi - Far From Right
+- Twen - Fate Euphoric
+- Automatic - Black Box
+- Laundromat - Humans
+- Bnny - Time Walk
+- Jockstrap - Greatest Hits
+
+## Jul 28, 2026 - Bruce
+
+- SpaceMoth - A Photograph Replaced My Mind
+- Taxi Girls - Midnight Mixtape
+- Geese - Killing My Borrowed Time
+- Dry Cleaning - Hit My Head All Day (Edit)
+- Packaging - In Your Pocket
+- Sharp Pins - Queen of Globes and Mirrors
+- Boards of Canada - The Word Becomes Flesh
+- Kim Gordon - PLAY ME
+- Film School - Influencer
+- Model Workers - Days So Fond
+- Grace Ives - Lullaby
+- The Stone Roses - Fools Gold - Remastered
+- Les Big Byrd - Artificial Sunlight
+- Golomb - Be Here Now (Final AF FRFR) - Wishy Remix
+- Palm Ghosts - The Painful Truth - Deconstructed
+- Chest - SO BETTER NOW
+- Slippers - Fool In Your Room
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Widowspeak - Hourglass
+- Phoebe Bridgers - Lost Boys
+- Over The Atlantic - Starsign
+- Sourmilk - Sick Girl
+- Ceremony - Dark Summer
+- Grumpster - Feeling Funny
+- Stereolab - Melodie Is A Wound
+- St. Vincent - Rattlesnake
+- Las Robertas - Garden
+- Sweeping Promises - Cocoon ([Download](https://music.apple.com/us/album/cocoon/1895211356?i=6763199211&uo=4))
+- Cola - Hedgesitting
+- The Spatulas - A Blue Dot
+- Morphine - Buena
+- Andrew Slowly - AMG (slowed)
+- CREAM PIE - cigarettes out the window
+- Automatic - Calling It (Peaking Lights Disco Rerub)
+- Jamie xx - Baddy On The Floor
+- Stereolab - French Disko
+
+## Jul 21, 2026 - Bruce
+
+- Kelela - idea 1
+- Van Houten - See the Sun
+- Twen - Tapdance In Limbo
+- Dry Cleaning - Cruise Ship Designer
+- Payfone - Coffee Machine
+- Mitski - Bug Like an Angel
+- Geese - Jesse
+- Tess Parks - Happy Birthday Forever
+- Les Big Byrd - Two Man Gang
+- Packaging - Always Calling
+- GO MAHHH - High Mountain
+- Stereolab - Miss Modular
+- June Tyson - Outer Spaceways Incorporated
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- DIIV - Brown Paper Bag
+- French Dogs - Here's to Pretending
+- Viagra Boys - Pyramid of Health
+- Junior Varsity - Lost and Found
+- Sourmilk - Sike
+- Cola - Blank Curtain
+- Choir Boy - Complainer
+- sueter7 - Escritorio
+- Wednesday - Wound Up Here (By Holdin On)
+- Ultra Lights - Good Enough
+- Hazy Sour Cherry - No Fun
+- Swell Maps - Vertical Take-Off and Landing
+- Kelly Zumwalt - Superman
+- Sly & The Family Stone - Hot Fun in the Summertime
+- Pip Blom - Hours - 2026 Edition
+- Optometry - Chameleon
+- Gitkin - El Millonario
+- youbet - Undefined
+- The Breeders - Happiness Is A Warm Gun
+- Lewis OfMan - Attitude
+- Fragile Animals - 4
+- Widowspeak - Everything Is Simple
+- Mount Kimbie - Made To Stray
+- Yeah Yeah Yeahs - Phenomena
+- DAIISTAR - Tracemaker
+- Automatic - Skyscraper ([Download](https://music.apple.com/us/album/skyscraper/1607040683?i=1607041149&uo=4))
+- Kratzen - Klug und kühl
+- Water From Your Eyes - Playing Classics
+- YACHT - Multi-Family Garage Sale
+- The Go! Team - Whammy-O
+
+## Jul 14, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Savages - City’s Full
+- Divers - Head Chef
+- Jump Source - Endlessly (feat. BEA1991)
+- La Sécurité - Deny
+- Soft Palms - Radio
+- POLIÇA - Lime Habit
+- Hollis Howard - corkscrew
+- E.VAX - Say
+- Slothrust - Burn the Deck
+- Cut Face - You'll Never Get The Same Moment Twice
+- Mumbo Jumbo - Wind It Up
+- Gitkin - Hunters Run
+- MAX RAD - Empty Spaces
+- Lewis OfMan - Show Business
+- NZCA LINES - Two Hearts
+- ADULT. - Nite Life
+- LEMONSUCKR - Sedated
+- Twin Shadow - Five Seconds
+- Silversun Pickups - Lazy Eye (Jason Bentley Remix)
+- Thao - Fossils
+- The xx - Intro
+- Thao & The Get Down Stay Down - Temple
+- ADULT. - Tonight, We Fall
+- Optometry - Bon Voyage
+- Steely Dan - FM
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Aphex Twin - Ageispolis
+- Choir Boy - I'll Always Let You Down
+- Looper - Mondo '77
+- clubdrugs - Heart 2 Break - TOBACCO remix
+- 2Pac - can't c me (lofi)
+- Juno Francis - Beautiful Stranger
+- Sally Shapiro - Holiday
+- MOTHERMARY - Like A Prayer
+- Mount Kimbie - Before I Move Off
+- Project Gemini - After The Dawn
+- The 2 Bears - Warm & Easy
+- Eat-Girls - Canine
+- BRONCHO - Save Time
+- Tim Legend - When the World Ended
+
+## Jul 7, 2026 - Bruce
+
+- Wussy - Cellar Door
+- Twen - Yuletide Moon
+- Fleur - Jour d’été
+- Sweeping Promises - Cocoon ([Download](https://music.apple.com/us/album/cocoon/1895211356?i=6763199211&uo=4))
+- Sleaford Mods - Elitest G.O.A.T.
+- Automatic - Don’t Wanna Dance (Mario C Mix)
+- Primal Scream - Slip Inside This House
+- Bill Orcutt - Steps of the Sun
+- Widowspeak - Soft Cover
+- Guided By Voices - We Outlast Them All
+- Soft Palms - Radio
+- Telehealth - Donor Country (A gOoD cAuSe)
+- Punch Brothers - Kid A
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Les Big Byrd - Ruin Everything
+- Genghis Tron - Future Worship
+- Toad Venom - UFO Svenningsson
+- Las Robertas - All we need is now
+- Girl Scout - Song 1
+- The Cure - Cloudberry - Dim-D Mix
+- Sly & The Family Stone - Hot Fun in the Summertime
+- Nation of Language - The Conversation
+- ear - Real Life
+- Ulrika Spacek - Square Root of None
+- POLIÇA - Believe Me
+- CCFX - Ode
+- Generationals - TenTwentyTen
+- Shopping - Initiative
+- Madeon - Car Crash Baby
+- Esbe - Fulfill / The Dream
+- Tess Parks - Somedays
+- Car Seat Headrest - Devil Moon
+- Sneaks - Look Like That
+- Junior Varsity - Radio
+- supermodel* - adidas
+- Grace Ives - Avalanche
+- Geese - Husbands
+- bar italia - Fundraiser
+- Spacemoth - Do We Exist?
+- Momma - Bang Bang
+- Viagra Boys - Man Made of Meat
+- Best Bets - Olympic Sprinter
+- The Linda Lindas - Rebel Girl
+- Cola - At Pace
+
+## Jun 30, 2026 - Bruce
+
+- Soulwax - Heaven Scent
+- Jaakko Eino Kalevi - Macho
+- Automatic - Country Song
+- Bea - Safe Ground
+- Spacemoth - Telepathic Butterflies
+- Hello Cosmos - Black Gloss
+- Nine Inch Nails - 18 Ghosts II
+- Pip Blom - Hours - 2026 Edition
+- Shake Some Action! - Open Her Eyes
+- Temple Solaire - Starstreamer
+- The Bug Club - Jealous Boy
+- SOFTJAW - Pleased With Me
+- The Asteroid No.4 - Pitch Black
+- Upupayāma - Mystic Chords of Memory
+- The Splashers - indian summer
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Wednesday - Reality TV Argument Bleeds
+- Geese - Trinidad
+- Fugazi - Bad Mouth
+- Le Tigre - Eau D'bedroom Dancing
+- Pool Kids - $5 Subtweet
+- Psymon Spine - Be the Worm
+- Beaks - I dropped the bottle
+- Far away Nebraska - Inevitabile come la notte
+- Office Dog - Permanent Day
+- Wishy - Lovesick
+- Boards of Canada - Prophecy At 1420 MHz
+- The Cowboys - Pensacola
+- Wet Leg - CPR
+- Antietam - Way Too Well
+- Chappell Roan - Good Hurt
+- DAIISTAR - Star Starter
+- Soccer Mommy - Driver
+- PERSONA 749 - That's America
+- La Sécurité - Sleepy Rebellion - The Mauskovic Dance Band Remix
+- Echo & the Bunnymen - Do It Clean
+- Pixies - Here Comes Your Man
+
+## Jun 23, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Surfbort - Hot Dog
+- Dog Race - Terror
+- Clean Bandit - I Don't Wanna Hurt You
+- Junior Boys - In The Morning
+- Sweeping Promises - Cocoon ([Download](https://music.apple.com/us/album/cocoon/1895211356?i=6763199211&uo=4))
+- The Magnetic Fields - Desert Island
+- Giant Party - A.I Prayer
+- Mitski - Washing Machine Heart
+- BCUC - Higher vibes
+- Wednesday - Reality TV Argument Bleeds
+- Aili - Dansu
+- LCD Soundsystem - x-ray eyes - extended trash can dub
+- CCFX - 2Tru
+- Bonobo - Cirrus
+- Mr Little Jeans - Good Mistake
+- Shopping - The Hype
+- Spacemen 3 - I Love You
+- Parquet Courts - Berlin Got Blurry
+- Yves Tumor - Echolalia
+- The Pool - Jamaica Resting
+- Poliça - Life Stinks
+- Generationals - Put a Light On
+- Widowspeak - Soft Cover
+- Golden Bug - Hi No Tori - Instrumental
+- Aphex Twin - Ageispolis
+- Jean Dawson - Prize Fighter
+- PJ Harvey - The Sky Lit Up
+- Carla dal Forno - Nighttime
+- slade - Intro
+- The Kills - List of Demands (Reparations)
+- Lala Lala - Even Mountains Erode
+- A Tribe Called Quest - We The People....
+- Border Crossing - More to Life (Ominous) (feat. Alex Watson, Ricky Ranking & Sincere)
+- Khruangbin - People Everywhere ii
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Still Corners - Beatcity
+- Nightmares On Wax - Bang Bien
+- ear - Ne Plus Ultra
+- Sudan Archives - Yellow Brick Road
+- Jorge Ben Jor - Oba, Lá Vem Ela
+- Esbe - Darling - Remastered
+- lonelyboy - can't c me - lofi
+- Handsome Boy Modeling School - How Does It Feel?
+- Good Sad Happy Bad - Blessed
+- Arcade Fire - Sprawl II (Mountains Beyond Mountains)
+- Mount Kimbie - Before I Move Off
+- Tim Legend - When the World Ended
+
+## Jun 16, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Parquet Courts - Walking at a Downtown Pace
+- LA Priest - Into the Sky
+- TOKiMONSTA - Joy Without Sound
+- POLIÇA - Chain My Name
+- Grace Ives - Icing on the Cake
+- Aphex Twin - Ageispolis
+- Die Antwoord - UGLY BOY - Instrumental
+- Wet Leg - Wet Dream
+- Golomb - Real Power
+- Junior Varsity - Shoestring
+- Jaakko Eino Kalevi - Everything Nice
+- Badvril - Golden
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Joywave - Tongues
+- Mitski - Fireproof
+- Perfect Binding - Tincture
+- obli - We Are Sitting in a Scary Place
+- The xx - Intro
+- A.A.L (Against All Logic) - Cityfade
+- J Lloyd - Feelin' Good
+- J Lloyd - It's No Wonder
+- supermodel* - i used to live in england
+- Tess Parks - Happy Birthday Forever
+- Nightmares On Wax - Cancel Dat!
+- Daniel Avery - Lazy Dreams
+- Ultraísta - Gold Dayzz
+- David Handler - Life Like Violence (Romare Remix)
+- Golomb - Be Here Now (Final AF FRFR) - Wishy Remix
+- Machen - Totality of Love (TOTALLY Crooked Man)
+- The Raveonettes - BLACKEST
+- MOTHERMARY - Set Me on Fire
+- 2Pac - can't c me (lofi)
+- Tender - cutting grass
+- bar italia - Missus Morality
+- Wishy - Lovesick
+- Jack White - Dollar Bill
+- Khruangbin - People Everywhere ii
+- Mr. Gnome - Nothing and Everything
+- Bully - Hard to Love
+- The Districts - If Before I Wake
+- I Dreamed I Dream - Crawl
+- Tim Legend - Winter Warlock
+- Sonic Youth - I Dreamed I Dream
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Metric - Time Is A Bomb
+- There Were Wires - I'd Lock You In A Dream
+- Ellena - Searching
+
+## Jun 9, 2026 - Bruce
+
+- Lime Garden - Cross My Heart
+- Lukka - Blue Ocean Eyes
+- Courtney Barnett - Pedestrian at Best
+- Spacemoth - Round In Loops
+- Sunflower Bean - Come On
+- Fragile Animals - History
+- No Peeling - Stationery
+- Fatboy Slim - Praise You
+- Jetstream Pony - It's Fine
+- Palm Ghosts - A Limited Hang
+- The Embarrassment - Drive Me To The Park
+- The Bug Club - How to Be a Confidante
+- James Keelaghan - Hillcrest Mine
+- Orchestral Manoeuvres In The Dark - Junk Culture
+- Miss Grit - Don't Wander
+- BEA1991 - Cutecumber
+- Aaron Carey - P-Supe
+- Pez Globo - Paroxismo
+- Spacemoth - Internet Fantasy
+- Radiohead - Kid A
+- above me - glowing faces
+- King Tuff - East Of Ordinary
+- Widowspeak - No Driver
+- The Jack Cades - All About Us
+- The Laissez Fairs - Chapter Three
+- Trent Reznor and Atticus Ross - Soft Trees Break the Fall
+- cootie catcher - Puzzle Pop
+- White Fence - Evaporating Love
+- The Belair Lip Bombs - Look The Part
+- Taste - Staying Underground
+- Upupayãma - In The Solstice Sun
+- Guided by Voices - Advance Without Dropping
+- The Megaphonic Thrift - Hendene
+- Touch Girl Apple Blossom - Dustin's Song
+- Coup Dur - Tu Dis Des Choses
+- Harvey Rushmore & the Octopus - Wet Rabbit
+- Vanishing Twin - The Conservation of Energy
+- Evolfo - Rest Your Head on the Stone
+- The Morning After Girls - Alone
+- Fugazi - Waiting Room
+- MEMORIALS - Cut Glass Hammer
+- Crocodiles - Let's Be Strangers
+- Batbait - Babysteps
+- Wye Oak - Spiral
+- Pink Breath of Heaven - Colors Make a Sound
+
+## Jun 2, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Sweeping Promises - Shooting Shadows
+- Dan Deacon - Learning To Relax
+- Teleman - Dusseldorf
+- Poliça - Wound Up
+- Aphex Twin - Ageispolis
+- El Último Vecino - No me entero de nada
+- V.A - Cotton Flower (Future Islands)
+- Genesis Owusu - STAMPEDE
+- Little Simz - Point and Kill
+- Oslo Twins - All In Your Mind
+- Mattiel - Jeff Goldblum
+- TVAM - Powder Blue
+- obli - Simple Things
+- Temples - Jet Stream Heart
+- Gilligan Moss - Do It For Yourself
+- Tycho - Boundary Rider
+- Kiwi jr. - Night Vision
+- Fundido - Get A Grip - Radio Edit
+- Khruangbin - People Everywhere ii
+- KURUPT FM - Feelings
+- Labyrinth Ear - Navy Light
+- Porridge Radio - 7 Seconds
+- Jape - Seance of Light
+- Tricky - I’m in the Doorway
+- Golomb - Be Here Now (Final AF FRFR) - Wishy Remix
+- Jungle - The Wave
+- Courtney Barnett - Fear Is Like a Forest
+- The xx - Intro
+- Black Lips - Veni Vidi Vici ([Download](https://music.apple.com/us/album/veni-vidi-vici/1649314737?i=1649314989&uo=4))
+- Bob Moses - Leave Like This
+- Wet Leg - CPR
+- Loukeman - Snoopy
+- Beacon - Cinder
+- Miss Grit - Like You
+- Froogle - Fearless
+- Liz Cooper - New Day
+- Romare - Computer Love
+- Car Seat Headrest - Vincent
+- thredd - Party
+- Mandy, Indiana - Pinking Shears
+- Virginia Wing - Pale Burnt Lake
+- Blood Orange - Essex_Honey.mp3
+
+## May 26, 2026 - Bruce
+
+- Star Slinger - Truth
+- Automatic - Suicide in Texas (Panther Modern Remix)
+- Aaron Carey - Caution
+- Charlotte Adigéry - Blenda
+- Darius - EQUILIBRIUM
+- Non Plus Temps - Continuous Hinge
+- American Football - Bad Moons
+- Hether - Twinkle
+- Dry Cleaning - Secret Love (Concealed in a Drawing of a Boy)
+- the Wulongs - Wendy and Lucy
+- Lime Garden - All Bad Parts
+- Body Type - And What Else?
+- Sun Urchins - Fake Smile
+- Doctor Flake - Park
+- Radiohead - Treefingers - Extended Version
+- Lower Dens - I Get Nervous
+- BEA1991 - Remina Two
+- Kite - Heartless Places - I Break Horses Remix
+- Fried By Fluoride - The Love I Lost
+- Field Lines Cartographer - Various Rotations
+- Evolfo - Rest Your Head on the Stone
+- Shake Some Action! - I Think It's For Me
+- Above Me - water drops
+- Stepmother - Nothin'
+- The Woggles - Stop And Take A Minute Please
+- Killah Cortex - Give It Away
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Wire Doll - Lithics
+- The Jukeez - That Beat
+- Station Model Violence - Leisure
+- NODAY - turista
+- Pope - Newboi
+- Frankie & The Witch Fingers - Lou Reed
+- Helado Negro - Come Be Me
+- Kim Deal - Crystal Breath
+- Nightbus - Angles Mortz
+- C.Y.M. - Switching Hands
+- Spacemoth - Round In Loops
+- Water From Your Eyes - Nights in Armor
+- Geese - Cowboy Nudes
+- Folly Group - Sand Fight
+- Pink Breath of Heaven - Colors Make a Sound
+- Fred again.. - glow
+
+## May 19, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- ashnymph - Saltspreader - Long Version
+- A Place To Bury Strangers - Keep Slipping Away
+- Temples - Vendetta
+- Ultra Orange - Sing Sing
+- Tom A. Smith - I Don't Blame You
+- Lower Dens - Ondine
+- Khruangbin - People Everywhere ii
+- Courtney Barnett - Nobody Really Cares If You Don't Go To The Party
+- J Appiah - Forget About It
+- Widowspeak - Soft Cover
+- Matthew Dear - Bad Ones (feat. Tegan and Sara)
+- Woods - Hollow Home
+- Avalon Emerson - Eden
+- Automatic - Mercury
+- Soft Palms - Rainbows
+- Very Nice Person - Don't Worry
+- Aphex Twin - Ageispolis
+- Jamie xx - All You Children
+- Nightmares On Wax - Flippin’ Eck
+- Future Islands - One Day
+- Tricky - Out of Place
+- James Blake - Make Something Up
+- The xx - Intro
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- The Avalanches - Frontier Psychiatrist
+- Dua Saleh - umbrellar
+- Nightbus - Angles Mortz
+- Genesis Owusu - LIFE KEEPS GOING
+- Doctor Flake - Moonlight
+- Fuzz - Let It Live
+- Computer Magic - Fuzz
+- Helado Negro - Dance Ghost
+- Miss Grit - Stranger
+- I Break Horses - Winter Beats
+- C Duncan - Say
+- C.Y.M. - My Whole World
+- Arcade Fire - Pink Elephant
+- Ellena - Searching
+- Tim Legend - When the World Ended
+
+## May 12, 2026 - Bruce
+
+- Dry Cleaning - Joy
+- The Notwist - Propeller
+- Just Mustard - WE WERE JUST HERE
+- GIFT - Share The Present
+- BODEGA - Pick up the Check
+- Special Friend - Clipping
+- Buffalo Daughter - Great Five Lakes
+- Toro Y Moi - High Living
+- Cut Worms - Worlds Unknown
+- Courtney Barnett - Stay In Your Lane
+- Yard Act - When the Laughter Stops
+- Wet Leg - CPR
+- Robber Robber - New Year's Eve
+- La Sécurité - Deny
+- Crocodiles - Groove Is in the Heart / California Girls
+- Cocteau Twins - Lazy Calm
+- American Football - Wake Her Up
+- Cathedral Bells - unreal
+- Psymon Spine - Milk
+- Kim Gordon - PLAY ME
+- Liz Phair - Go West
+- Fragile Animals - History
+- Fugazi - Arpeggiator
+- The Verve - Stamped
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Gina Birch - Happiness
+- Kaiser Musix - Raumwelten
+- The Alberich Gauntlet Project - Der Einmarsch der Piraten
+- Water From Your Eyes - Give Me Up
+- Good Flying Birds - Dynamic
+- Geese - Husbands
+- Slowdive - Shine
+- Aldous Harding - One Stop
+- Research Vessel - Go Too Far
+- The Michigans - Show
+- Dewey - Void
+- Pez Globo - Aerostato
+- Natural Child - It's A Shame My Store Isn't Open
+- Station Model Violence - Apex Calling
+- Kloothommel - On & On & So & So
+- Lime Garden - Cross My Heart
+- the Wulongs - Strive
+- Big Wild - 6's to 9's (feat. Rationale)
+- Pond - America's Cup
+- Laundromat - Humans
+- Automatic - Venus Hour
+- Hether - dirty claws
+- Non Plus Temps - Continuous Hinge
+
+## May 5, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Fergus & Geronimo - No Parties
+- Marlon Magnée - Do You Miss me
+- Nice As Fuck - Door
+- Ribbon Skirt - Wrong Planet
+- Au Revoir Simone - Shadows
+- Kaeto - No Body
+- Swan Lingo - Can't See Your Face Anymore
+- Aphex Twin - Ageispolis
+- Baxter Dury - Allbarone
+- DAIISTAR - Star Starter
+- Otha - I'm on Top
+- Jump Source - Endlessly (feat. BEA1991)
+- Art Feynman - Slow Down
+- Peaches - Thrill
+- Goat Girl - Sad Cowboy
+- Jack White - G.O.D. And The Broken Ribs
+- Friends - Friend Crush
+- Mousey - Opener
+- The Go! Team - Ladyflash
+- Doctor Flake - Moonlight
+- Swan Lingo - Wish You Called (feat. Juice Jackal)
+- Nation of Language - Tougher Than the Rest
+- Deerhunter - Breaker
+- Oliver Night - Boss
+- slade - Intro
+- Junior Varsity - Shoestring
+- Junior Varsity - Bass Drum
+- Senseless Optimism - HEAT
+- Prince Rama - So Destroyed (channeling Rage Peace)
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Blood Cultures - Emptylands
+- lonelyboy - can't c me - lofi
+- Skinny Pelembe - Who By Fire
+- The Beta Band - Squares
+- Slothrust - Pony (Instrumental)
+- Khruangbin - People Everywhere ii
+- M.I.A. - SACRED HEART
+- M.I.A. - EVERYTHING
+- Tramhaus - Karen is a Punk
+- Soulwax - Run Free
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- Antonio Williams - Changes
+- Miss Grit - Stranger
+- Nightmares on Wax - On Purpose
+- Tim Legend - When the World Ended
+
+## Apr 28, 2026 - Bruce
+
+- Big Wild - 6's to 9's - NEIL FRANCES Remix
+- Star Slinger - Hottest Day in New York
+- Yves - HALO
+- ALASKALASKA - Still Life
+- Moon Boots - I Want Your Attention
+- Sudan Archives - Selfish Soul
+- Motrik - Road Sound ([Download](https://music.apple.com/us/album/road-sound/1833794371?i=1833794382&uo=4))
+- Sonic Youth - Theme With Noise
+- Janel Leppin - Zonk
+- Mirah - Stumbling
+- Courtney Barnett - Same
+- Twen - HaHaHome
+- Dummy - Soonish...
+- Fleur - Tu M’as Mise á Genoux
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Toro y Moi - Say That (Instrumental)
+- Eddy Current Suppression Ring - Memory Lane
+- Beans - Groove
+- Au Pairs - Set Up
+- Drop Nineteens - Ease It Halen
+- Hyper Tensions - Only One
+- Palm Ghosts - Up the Down Escalator
+- GIFT - Falling Down
+- The Brian Jonestown Massacre - Bout des doigts
+- Spacemoth - Do We Exist?
+- Cathedral Bells - across the sky
+- The Darts (U.S.) - The Devil Made Me Do It
+- Crocodiles - Let's Be Strangers
+- Special Friend - Paints A Picture
+- GIFT - Milestones - Psymon Spine Remix ([Download](https://music.apple.com/us/album/milestones-psymon-spine-remix/6789802251?i=6789805045&uo=4))
+- Nation of Language - Tougher Than the Rest
+- No Suits In Miami - Talk to Myself
+- Sparkler - Such Is
+- The Cindys - Dry TV
+- Lambrini Girls - Cult of Celebrity
+- Marley - Fish Bowl
+- Snarls - Driving Faster
+- Peter Murphy - Indigo Eyes
+- Deeper - Pink Showers
+- Silver Car Crash - Pleasure Zone
+- Pip Blom - I Can Be Your Man ([Download](https://music.apple.com/us/album/i-can-be-your-man/1680509812?i=1680510664&uo=4))
+- CFCF - Indiesong
+- Geese - 100 Horses
+- Pylon - Cool - Extra
+- Swash - Damage Control
+- Elastica - Connection
+- L7 - Pretend We're Dead
+
+## Apr 21, 2026 - Bruce
+
+- Broken Social Scene - Not Around Anymore
+- Suitor - Dull Customer
+- La Sécurité - Detour
+- L.A. WITCH - Icicle
+- DIIV - Acheron
+- Geese - Islands of Men
+- Jetstream Pony - The Relativity of Wrong
+- Hazel English - Shaking
+- Flasher - Damage
+- Melenas - K2
+- Moon Boots - Come Back Around - Romain Garcia Remix
+- Pip Blom - Is This Love?
+- Primal Scream - Don't Fight It, Feel It
+- audiobooks - The Doll
+- Dry Cleaning - Cruise Ship Designer
+- Wet Leg - pond song
+- Automatic - Electrocution (John Dwyer Remix)
+- Sleaford Mods - Glimpses
+- Steely Dan - FM
+- Pan Amsterdam - Duck Wok
+- Leslie Overdrive - Drive My Car
+- Beastie Boys - Off The Grid
+- Hiding Places - Holy Roller
+- The Creation Factory - Hallucination Generation
+- Royal Blood - Loose Change
+- Elastica - Stutter
+- Big Boss Man - Sea Groove
+- Craven Faults - Yard Loup
+- The Bevis Frond - Horrorful Heights
+- King Tuff - Twisted On A Train
+- Melting Palms - Maze
+- CHILD OF PANOPTES - All Seeing One
+- Kim Gordon - NOT TODAY
+- Dhuma - XI
+- Ladytron - Solid Light
+- Cool Ghouls - Across the River
+- Muck and the Mires - The World's Gone Mad
+- Motrik - Ultimate Drive
+- Lisasinson - Deberíamos Vernos Más
+- FLEUR - Nous Con nuerons á Marcher Ensemble
+- Stereolab - The Free Design
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- bar italia - NOCD
+- DAIISTAR - Star Starter
+- Pink Breath of Heaven - The Wind Is Calling
+
+## Apr 14, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- ShitKid - Alright
+- Future Islands - Find Love
+- Senseless Optimism - Leave Ya
+- Chastity Belt - Joke
+- Friedberg - haha
+- Pupillo - Bem Bom
+- Lala Lala - I Get Cut
+- Little Dragon - My Step
+- Anna Erhard - Botanical Garden
+- Cassius - Dance On
+- Bot'Ox - Blue Steel
+- Lime Garden - Cross My Heart
+- KNEECAP - FENIAN feat. Casiokids
+- Friends - I'm His Girl
+- Art School Girlfriend - The Peaks
+- Aphex Twin - Ageispolis
+- M.I.A. - EVERYTHING
+- King Tuff - Invisible Ink
+- Sniffle Party - All The Snow Is Gone
+- Smog - Held
+- Youth Lagoon - Afternoon
+- GOON - Northern Saturn
+- Lava La Rue - Hi-Fidelity
+- Khruangbin - People Everywhere ii
+- The Knife - Heartbeats
+- Courtney Barnett - Same
+- EL VY - Return to the Moon (Political Song for Didi Bloome to Sing, with Crescendo)
+- Campdogzz - Weighty Mist
+- Doctor Flake - Moonlight
+- Dua Saleh - Glow (feat. Bon Iver)
+- 2Pac - can't c me (lofi)
+- Jack White - Derecho Demonico
+- Marlon Magnée - La première
+- Kelsey Lu - Running To Pain
+- Kurt Vile - Fo Sho
+- Cloth - Old Bear
+- Zoot Woman - Hope in the Mirror
+- Nightmares On Wax - You Wish
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Yeah Yeah Yeahs - Sacrilege
+- Monster Rally - If You Want It (feat. Miles Michaud of Allah-Las)
+- Yeasayer - Sunrise
+- Sam Valdez - Unwind
+- Peaking Lights - Dreams
+- Just Mustard - Frank
+- Wise Blood - Alarm
+
+## Apr 7, 2026 - Bruce
+
+- Miss Grit - Perfect Blue ([Download](https://music.apple.com/us/album/perfect-blue/1648580128?i=1648580129&uo=4))
+- Geese - Low Era
+- Pez Globo - Paroxismo
+- La Sécurité - Bingo
+- L.A. WITCH - Baby in Blue Jeans
+- Portugal. The Man - Steal My Sunshine (feat. Cherry Glazerr)
+- Peaking Lights - Dream Beat - Romare Remix ([Download](https://music.apple.com/us/album/dream-beat-romare-remix/1775778273?i=1775778656&uo=4))
+- Daughter of the Vine - Camera
+- Ratboys - Anywhere
+- The Notwist - Silver Lines
+- Just Mustard - DANDELION
+- Water From Your Eyes - Let It Ring ([Download](https://music.apple.com/us/album/let-it-ring/1438786916?i=1438786918&uo=4))
+- Elbow - neat little rows
+- Sun Ra & His Arkestra - Outer Spaceways Incorporated
+- The CUSP - I See Faces
+- Broken Social Scene - Hey Amanda
+- Big Boss Man - Don't Take My Baby Away
+- Courtney Barnett - Great Advice
+- Tigers Jaw - Anxious Blade
+- Heavenly - Excuse Me
+- Green Seagull - Where To Find Me
+- Doug Gillard - Face of Smiles
+- Season 2 - Becomes a Dream
+- Swell Maps - Tele Visions
+- Boards of Canada - Dayvan Cowboy
+- Sonic Youth - Teen Age Riot (Album Version)
+- audiobooks - The English Manipulator
+- The Dandy Warhols - We Used To Be Friends
+- Cosey Mueller - Dog salon
+- Patio - New Reality
+- Weezer - Surf Wax America
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- St. Vincent - Rattlesnake
+- The Verve - (Reprise) - Remastered 2016
+- Jetstream Pony - It's Fine
+- Cibo Matto - The Candy Man
+- Sumos - Small Talk
+- Wye Oak - Spiral
+- Vanishing Twin - Life Drummer
+- Wet Leg - CPR
+- Parquet Courts - Walking at a Downtown Pace
+- Lupo Citta - Shwano Pickup
+- Horsegirl - Anti-glory
+- The B-52's - Party Out Of Bounds
+- The Go! Team - Mayday
+- Bully - Where to Start
+
+## Mar 31, 2026 - Bruce
+
+- BRNDA - Cool Night
+- Water From Your Eyes - Nights in Armor
+- GIFT - Share The Present
+- Pond - Terrestrials
+- Telenova - Discothèque Inside My Head
+- David Bowie - Subterraneans - 2017 Remastered Version
+- Mary Timony - Summer
+- MEMORIALS - Cut Glass Hammer
+- Flyying Colours - Lost Then Found
+- La Sécurité - Suspens ([Download](https://music.apple.com/us/album/suspens/1770618279?i=1770618516&uo=4))
+- Geese - I See Myself
+- Remember Sports - Across The Line
+- Lava La Rue - Scratches
+- thanks for coming - Porto
+- The Notwist - Pilot
+- Silverbacks - Fad '95
+- Daughter of the Vine - Elysian Fields
+- Just Mustard - 23
+- Yard Act - When the Laughter Stops
+- L.A. WITCH - Icicle
+- Kim Gordon - PLAY ME
+- Stereolab - Cloud Land
+- Cate Le Bon - About Time
+- Lucius - Gold Rush
+- Automatic - Mind Your Own Business
+- Nation of Language - Too Much, Enough - Miss Grit Remix
+- Winged Wheel - Speed Table
+- Depeche Mode - Useless - The Kruder + Dorfmeister Session
+- Worm School - Cradle
+- Office Dog - Front Row Seat
+- Special Friend - Mustard
+- The Just Joans - Think Fast, Make Conversation
+- Station Model Violence - Learn To Hate
+- Joy Division - Atmosphere - 2010 Remastered Version
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Ladytron - Caught in the Blink of an Eye
+- The Violent Youth - tsvety
+- Gladie - Push Me Down
+- Librarians With Hickeys - Out Of Your Hair
+- Mise En Scene - Super Bowl Sunday
+- Man of Moon - Sign
+- Dry Cleaning - Hit My Head All Day (Edit)
+- bar italia - glory hunter
+- The Orielles - To Undo the World Itself
+- Goat Girl - The Man
+- Cola - Hedgesitting
+
+## Mar 24, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- fanclubwallet - Cotton Mouth
+- Junior Boys - In The Morning
+- Discovery Zone - Blissful Morning Dream Interpretation Melody
+- The Notwist - The Turning
+- Röyksopp - This Must Be It (Alan Dixon Remix)
+- Aphex Twin - Ageispolis
+- Amyl and The Sniffers - Big Dreams
+- Banks & Steelz - Wild Season (feat. Florence Welch)
+- Julia Jacklin - Coming of Age
+- TV On The Radio - DLZ
+- Mhaol - Pursuit
+- tUnE-yArDs - Water Fountain
+- El Último Vecino - Tu Casa Nueva
+- The Fall - Totally Wired
+- Pupillo - Bem Bom
+- Kim Gordon - PLAY ME
+- Kim Gordon - DIRTY TECH
+- Kim Gordon - BUSY BEE
+- Kim Gordon - BYE BYE
+- Marlon Magnée - Dark Star
+- Brazilian Girls - Good Time - Radio Edit
+- Nightmares On Wax - Nights Interlude
+- St. Vincent - Big Time Nothing
+- Thee Oh Sees - Cara Maluco
+- Thao & The Get Down Stay Down - Nobody Dies
+- EXUM - Losing Focus
+- Georgia Knight - Mingle
+- Hana Vu - Aubade
+- Truman Sinclair - pale horse
+- The xx - Intro
+- Grace Ives - Now I’m
+- Grace Ives - Avalanche
+- Grace Ives - Trouble
+- Grace Ives - Stupid Bitches
+- Khruangbin - People Everywhere ii
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Theis Thaws - Frozen Rivers
+- Pale Blue Eyes - The Dreamer
+- Drug Store Romeos - Frame Of Reference
+- Shigeto - Ready. Set. Flex.
+- Issy Wood - I'll hold
+- Black Marble - Somewhere
+- The Wants - The Motor
+- STRFKR - Golden Light
+- Tim Legend - When the World Ended
+
+## Mar 17, 2026 - Bruce
+
+- Julianna Barwick - Melted Moon
+- Geese - Islands of Men
+- Lael Neale - Wild Waters
+- hey i'm outside - Wrong
+- Beach Fossils - Seconds ([Download](https://music.apple.com/us/album/seconds/1669579209?i=1669579992&uo=4))
+- bar italia - rooster
+- The Smile - Teleharmonic
+- Just Mustard - Mirrors
+- Water From Your Eyes - Born 4
+- Sudan Archives - COME AND FIND YOU
+- Automatic - Calling It
+- The Dare - Tambourine
+- Sleaford Mods - Fishcakes
+- Yard Act - Dream Job
+- GIFT - When You Feel It Come Around - Peel Dream Magazine Remix
+- Stereolab - Flashes From Everywhere
+- Stereolab - Flashes In The Afternoon
+- Tacoblaster - Pyjama
+- BRNDA - Service Loser ([Download](https://music.apple.com/us/album/service-loser/1637743474?i=1637743477&uo=4))
+- Twen - Godlike ([Download](https://music.apple.com/us/album/godlike/1828666990?i=1828666992&uo=4))
+- Dead Finks - Anodyne
+- Suitor - Factory
+- Barry Walker Jr. - Son, Don't Brighten The Bear Creek Rhyolite
+- Luke Temple - Shake Me Awake
+- Aldous Harding - One Stop
+- gobbinjr - stars implode
+- Dry Cleaning - Joy
+- Remember Sports - Roadkill
+- Velocity Girl - Marzipan
+- Payfone - Pony Bar
+- Tiger Castle - Buyer's Market
+- ME REX - Giant Giant Giant
+- Hockey Dad - Wreck & Ruin
+- Sharp Pins - Popafangout
+- Horsegirl - Rock City
+- Two Door Cinema Club - Sure Enough
+- Ringo Deathstarr - Acid Tongue
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- GOON - For Cutting The Grass
+- GUV - Let Your Hands Go
+- Tulpa - Let's Make A Tulpa!
+- Cola - Blank Curtain
+- Dummy - Soonish...
+- Corridor - Domino
+- UV-TV - Back to Nowhere
+- Rahill - Fables
+- Land of the Loops - Multi-Family Garage Sale (Bargain-Bin Mix)
+
+## Mar 10, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- The Raveonettes - BLACKEST
+- Marlon Magnée - Viens en moi
+- Sports Coach - Pendulum
+- Young Fathers - Don't Fight the Young
+- yaeji - raingurl
+- Vundabar - The Thing
+- 1-800 GIRLS - there 4 u
+- U.S. Girls - Pearly Gates
+- Kevin Morby - I Have Been to the Mountain
+- 13 & God - Perfect Speed
+- BOAN - Babylon
+- Soccer Mommy - circle the drain
+- Velvet Two Stripes - fire
+- Kyvren - light dark light (slowed)
+- Lala Lala - Tricks
+- Lala Lala - Anywave
+- Lala Lala - This City
+- The xx - Intro
+- Kids Return - Teenage Dreams
+- Father John Misty - Real Love Baby
+- Barry Can't Swim - The Person You’d Like To Be
+- lonelyboy - can't c me - lofi
+- Jenn Champion - The World Has Turned And Left Me Here
+- Angelique Kidjo - Move On Up
+- The Notwist - How the Story Ends
+- Blood Cultures - Collapsing, Like Clouds Into Smoke
+- Balming Tiger - SEXY NUKIM (feat. RM of BTS)
+- bar italia - Fundraiser
+- Kodak Black - Day For Day
+- Oxis - Fluke
+- Four Tet - Baby
+- Mitski - If I Leave
+- Nightmares On Wax - Nights Interlude
+- Surfbort - Hot Dog
+- Surfbort - Candy
+- Surfbort - Jessica's Changed
+- obli - Victoria
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- June Tyson - Outer Spaceways Incorporated
+- New Constellations - Hot Blooded
+- Tame Impala - End Of Summer
+- Alexandra Feusi - Hello Sunday
+- Bayonne - Right Thing
+- Porridge Radio - Don’t Want To Dance
+- Mount Kimbie - Break Well
+- Saya Gray - ..THUS IS WHY ( I DON’T SPRING 4 LOVE )
+- Dua Saleh - Flood (feat. Bon Iver)
+- Fever Ray - Wrong Flower - Cinematic
+- Tim Legend - When the World Ended
+
+## Mar 3, 2026 - Ashley Stancil
+
+- Water From Your Eyes - Life Signs
+- Automatic - On the Edge
+- Lala Lala - Arrow
+- Lindsey Troy - Love Is Deeper
+- Beaks - Crosswalk
+- Aphex Twin - Ageispolis
+- Viagra Boys - Man Made of Meat
+- Cat Power - Free
+- Young Marble Giants - Brand - New - Life
+- Caribou - Melody Day
+- Vundabar - Death Punch
+- King Tuff - Invisible Ink
+- Wet Leg - mangetout (The Dare remix)
+- Miso Extra - Right Here
+- The xx - Intro
+- Lovers - How the Story Ends (Original Version)
+- Lovers - Boxer
+- Lovers - Peppermint
+- Khruangbin - People Everywhere ii
+- Little Walter - Juke
+- BCUC - Higher vibes
+- Molly Nilsson - Happyness
+- Lean Low - Out Of Rhythm
+- GUV - Warmer Than Gold
+- Dry Cleaning - Evil Evil Idiot
+- Blood Cultures - Collapsing, Like Clouds Into Smoke
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Sleater-Kinney - Can I Go On
+- Palehound - The Clutch
+- Kim Gordon - NOT TODAY
+- Anna Justen - Individualism
+- Bachelor - Anything at All
+- Nation of Language - Inept Apollo ([Download](https://music.apple.com/us/album/inept-apollo/1807891124?i=1807891125&uo=4))
+- Spacemen 3 - I Love You
+- Cherry Glazerr - Ohio
+- Sego - SAD
+- Dua Saleh - Glow (feat. Bon Iver)
+- Jean Dawson - Prize Fighter
+- Ledbyher - YU
+- Grace Ives - Stupid Bitches
+- Howling Bells - Unbroken
+- Temples - Jet Stream Heart
+- Savages - Paranoid
+- Tim Legend - When the World Ended
+
+## Feb 17, 2026 - Bruce
+
+- Water From Your Eyes - Driving Classics, Playing Cars
+- Geese - Low Era - Edit
+- Psychedelic Porn Crumpets - Bowling With Tim
+- Les Savy Fav - Limo Scene
+- Softcult - Not Sorry
+- GIFT - Milestones - Psymon Spine Remix ([Download](https://music.apple.com/us/album/milestones-psymon-spine-remix/6789802251?i=6789805045&uo=4))
+- Twen - B.Y.O.B. (It's Christmas Time)
+- Lande Hekt - Lucky Now
+- Automatic - mq9
+- Main Era - Miracle Whip
+- Courtney Barnett - Site Unseen
+- La Luz - Strange World
+- Prism Shores - Kid Gloves
+- Automatic - Calling It (Peaking Lights Disco Rerub)
+- Just Mustard - POLLYANNA
+- Flyying Colours - Wavygravy
+- MEMORIALS - Cut Glass Hammer
+- bar italia - Nurse!
+- Pink Breath of Heaven - Colors Make a Sound
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- David Bowie - Warszawa - 2017 Remastered Version
+- Te Vista - Pull My Train
+- Ratboys - Know You Then
+- Golden Hours - The Same Thing
+- Jetstream Pony - Had enough
+- Swell Maps - Vertical Take-Off and Landing
+- Trinary System - Resistance (is it's Own Reward)
+- New Order - Doubts Even Here - Instrumental; Cargo Demo; 2019 Remaster
+- Daughter of the Vine - Camera
+- ME REX - Angel Hammer
+- Tulpa - Transfixed Gaze
+- Ulrika Spacek - Square Root of None
+- Underlined Passages - Flaxxon
+- Panda Bear - Go On
+- Baxter Dury - Aylesbury Boy
+- Film School - Don’t You Ever
+- Dummy - Final Weapon
+- Fazerdaze - Flood Into
+- Nation of Language - Stumbling Still
+- Patio - New Reality
+- Wednesday - Bath County
+- Say She She - Astral Plane
+- Deeper - Bite
+- Little Dragon - Slugs of Love
+- Chip Raman - America?
+
+## Feb 10, 2026 - Bruce
+
+- Pink Breath of Heaven - The Wind Is Calling
+- Miss Grit - Blonde
+- L.A. WITCH - Lost At The Sea
+- Twen - Yuletide Moon
+- Goat Girl - The Man
+- Crasher - Whatever Dude
+- Public Service Broadcasting - Spitfire
+- Sun Shines Cold - Forty Five
+- Ultimate Painting - Ultimate Painting
+- OK Cool - Safety Car
+- False Figure - Deseos
+- Pip Blom - I Know I'm Not Easy To Like
+- DAIISTAR - Star Starter
+- Public Body - Reset My Password
+- St. Vincent - Rattlesnake
+- David Bowie - Moss Garden - 1999 Remaster
+- Sleaford Mods - Slow One's Bothered
+- Car Seat Headrest - Devil Moon
+- Cola - Blank Curtain
+- Grrrl Gang - You & Me
+- Flyying Colours - Long Holiday
+- Automatic - Lucy
+- Tombstones in Their Eyes - Under Dark Skies
+- Sudan Archives - ChevyS10
+- Landowner - Normal Returns To Normal
+- Beach Vacation - No Contact
+- Geese - 100 Horses
+- Golden Apples - Song for the Record Exchange
+- Whitelands - Mirrors
+- GUV - Warmer Than Gold
+- INDIGOS - Out of Body
+- Explosions In The Sky - Your Hand in Mine
+- Mary Timony - Tiger Rising
+- Courtney Barnett - Stay In Your Lane
+- Patio - Inheritance
+- The Sugarcubes - Delicious Demon
+- The B-52's - Quiche Lorraine
+- Pip Blom - Not Tonight
+- Glass Beams - Kong
+- Vanishing Twin - Life Drummer
+- The Bevis Frond - Wrong Way Round
+- Catherine Wheel - I Want To Touch You
+- Dum Dum Girls - Lost Boys and Girls Club
+- Luscious Jackson - Under Your Skin
+- The Courtneys - 90210
+- Dummy - Angel's Gear
+- Just Mustard - Still
+- Deeper - Tele
+
+## Feb 3, 2026 - Bruce
+
+- Jim Jarmusch - Jetlag
+- Automatic - Lazy
+- A Deeper Heaven - High
+- Grrrl Gang - O, My Love
+- Sugar For The Pill - Anelia
+- Magic Fig - Walking Shoes
+- Lola Young - Messy
+- Brazilian Girls - Sweatshop
+- Cate Le Bon - Jerome
+- MEMORIALS - Cut Glass Hammer
+- Water From Your Eyes - Blood on the Dollar
+- Subsonic Eye - My iPhone Screen
+- Te Vista - Didn't Like
+- Leslie Overdrive - Drive My Car
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Joy Division - Atmosphere - 2010 Remastered Version
+- Wednesday - Handsome Man
+- Autocamper - Again
+- DIIV - Reflected
+- Echosalute - Trek 820
+- Gladie - Born Yesterday
+- Sweet Reaper - Sacrifice
+- Automatic - Calling It (Peaking Lights Disco Rerub)
+- Little Walter - Juke
+- Horace Tapscott - To the Great House
+- Dry Cleaning - Evil Evil Idiot
+- SLAG - Face Off
+- Courtney Barnett - Stay In Your Lane
+- Peaer - Bad News
+- Cashier - Like I Do
+- Hello Cosmos - Awake & bake
+- Primal Scream - Trainspotting
+- Sudan Archives - Confessions
+- La Luz - News of the Universe - Extra! Extra! Version
+- Slo-anne - Sinking
+- Avee Mana - Tune In
+- NOVA ONE - basketball court
+- Father John Misty - The Old Law
+- Miranda and the Beat - Why Don't You Want Me?
+- King Tuff - Twisted On A Train
+- Sharp Pins - Queen of Globes and Mirrors
+- Hello Cosmos - The Hot Seat
+- Geese - Islands of Men
+- Soccer Mommy - circle the drain
+- Interpol - PDA
+- Wet Leg - Angelica
+- Pond - Sweep Me Off My Feet
+
+## Jan 27, 2026 - Bruce
+
+- Anna Justen - nightmare
+- Wombo - Spyhopping
+- Beaks - I dropped the bottle
+- Dry Cleaning - Cruise Ship Designer
+- Autocamper - Proper
+- Wet Leg - catch these fists
+- Yuuf - Mesa Mesa
+- Automatic - Signal (JooJoo Remix)
+- Motrik - Road Sound ([Download](https://music.apple.com/us/album/road-sound/1833794371?i=1833794382&uo=4))
+- The Dare - Kick
+- Roi Turbo - Kung-Fu Poly
+- Toro y Moi - Smoke
+- Psychedelic Porn Crumpets - Japan
+- The Leaf Library - Kite Beach
+- Miss Grit - Nothing's Wrong
+- The Cords - Just Don't Know (How To Be You)
+- The Orielles - To Undo the World Itself
+- Tortoise - Layered Presence
+- Yo Diablo - Cap.4: El Sabbath de las Brujas
+- The New Pornographers - Votive
+- Season 2 - Abundance Of Power
+- MEMORIALS - Cut Glass Hammer
+- Mute Swan - Phantasms of the Living
+- Good Flying Birds - Down on Me
+- Dead Finks - Anodyne
+- 112 - Only You - Bad Boy Remix Instrumental
+- Tijuana Panthers - Boutique Bike Locks
+- Special Friend - Bête
+- clubdrugs - Heart 2 Break
+- Sparkler - Postal
+- Whitelands - Blankspace
+- Callière - We Can See For Miles
+- Happy Mondays - Hallelujah - Club Mix
+- Bitter and Broken Men's Chorus - Stupid Punk Song
+- BODEGA - Tarkovski
+- Deeper - This Heat
+- Geese - Cowboy Nudes
+- Aluminum - Smile
+- Flasher - Love Is Yours
+- Nation of Language - The Wall & I
+- Bow Wow Wow - I Want Candy
+- Courtney Barnett - Avant Gardener
+- The Sugarcubes - Birthday
+- BRNDA - Cool Night
+- Plastiscines - Tu As Tout Prévu
+- Portugal. The Man - Steal My Sunshine (feat. Cherry Glazerr)
+
+## Jan 20, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Mitski - Where's My Phone?
+- Groove Armada - Tripwire (feat. Nick Littlemore)
+- PVA - Enough
+- Khruangbin - People Everywhere ii
+- Baxter Dury - Allbarone
+- Little Simz - Lion
+- Baby Dave - Washing Machine
+- Dry Cleaning - Joy
+- Disgusting Sisters - TGIF - Hot Chip Remix
+- SNOWMEN - You Can't Relate
+- Karen O - Super Breath
+- lunar trips - float away, forget my name
+- Antelope - Game Over
+- Everything Is Recorded - Losing You
+- Fever Ray - Kandy
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Les Big Byrd - Curved Light
+- Lala Lala - Even Mountains Erode
+- Cautious Clay - Cold War
+- Trailer Trash Tracys - You Wish You Were Red
+- Grace Ives - Babyyy
+- Skeleten - Bodys Chorus
+- The xx - Intro
+- Nation of Language - Gouge Away
+- Channel Tres - Free Your Mind (Channel Tres Version)
+- Sroeng Santi - Kuen Kuen Lueng Lueng
+- Widowspeak - Wicked Game
+- Chromatics - Running Up That Hill
+- Blood Moon Commune - Hex
+- Surfbort - Jessica's Changed
+- SAULT - Chapter 1
+- Blood Cultures - Collapsing, Like Clouds Into Smoke
+- Nightmares On Wax - Bang Bien
+- Oxis - Fry
+- Tricky - Brand New You're Retro - Leftfield Remix
+- Jonathan Bree - Live To Dance
+- Show Me the Body - Spit
+- Kisses - Friday Night
+- The Brian Jonestown Massacre - Ineffable Mindfuck
+- Petite Noir - Blurry
+- Phantogram - Black Out Days
+- Lala Lala - Siren 042
+- Mount Kimbie - You Look Certain (I’m Not So Sure)
+- Agar Agar - It's Over
+
+## Jan 13, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Marlon Magnée - Nuage Gris
+- Senseless Optimism - Leave Ya
+- Sextile - Push Ups
+- Dog Race - Terror
+- Saint Jude - Dreaming!
+- LCD Soundsystem - x-ray eyes - extended trash can dub
+- Les Big Byrd - Curved Light
+- Yo La Tengo - From a Motel 6
+- The Moth & The Flame - The New Great Depression
+- Pip Blom - Tiger
+- Labyrinth Ear - Navy Light
+- Elio Ricca - They Say They Say
+- Skuzzly Wuzzly - Outta Line
+- The Urban Foxes - On the Streets
+- Curfew - Manifest
+- English Teacher - This Could Be Texas - Baxter Dury Remix
+- Aphex Twin - Ageispolis
+- We Have Band - Divisive
+- SNOWMEN - You Can't Relate
+- Jimothy Lacoste - Night
+- Ecca Vandal - THEN THERE'S ONE
+- Sailor Honeymoon - Bad Apple
+- Reptaliens - Listening
+- bdrmm - Be Careful
+- Mos Def - May-December
+- Dog Race - The Leader
+- Fragrance - Mise en garde
+- Japanese Breakfast - Picture Window
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- St. Vincent - Rattlesnake
+- Mindchatter - Don't Trust A Thought
+- Prism Bitch - You Got I Want
+- Los Planetas - Jesús
+- COOL HEAT - Paranoid
+- The xx - Intro
+- Shopping - White Noise
+- Reymour - On A Pulse
+- The New Pornographers - Myriad Harbour
+- Mr Little Jeans - Mercy
+- Nightmares On Wax - Nights Interlude
+- Tom Vek - I Ain't Saying My Goodbyes - Is Tropical Remix
+- Graveyard Club - Cellar Door
+- Minimal Schlager - Gloria
+- Yumi Zouma - Blister
+- R. Missing - Telepolartears
+- Caroline Rose - Jeannie Becomes A Mom
+- Blonde Redhead - Snowman
+- Spiritual Cramp - You've Got My Number
+- Lala Lala - Does This Go Faster?
+- Tim Legend - When the World Ended
+
+## Jan 6, 2026 - Bruce
+
+- Nation of Language - In Another Life
+- Water From Your Eyes - Nights in Armor
+- Lael Neale - Down On The Freeway
+- Preoccupations - Ill at Ease
+- Lilies on Mars - Superlove
+- New Candys - Cagehead
+- Motrik - Still Life
+- Sampha - Cumulus / Memory
+- SAULT - I.L.T.S.
+- TOKiMONSTA - On Sum
+- Wishy - Fly
+- L.A. WITCH - Eyes Of Love
+- BRONCHO - Get Gone
+- The Laissez Fairs - Living In The Summer - LP Mix
+- Emerald Comets - Soft Diary
+- Kinski - Gang of 3
+- Saya Gray - H.B.W
+- Four Tet - Into Dust (Still Falling)
+- Marta - Leave the Lights
+- Cate Le Bon - Heaven Is No Feeling
+- Beaks - Venom
+- Sudan Archives - A BUG'S LIFE
+- Mount Palomar/Pip Blom - Little Fractures
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Mohinder Kaur Bhamra/Peaking Lights/Baalti - Disco Wich Aa (Peaking Lights Remix)
+- Panda Bear - Venom's In
+- Perfume Genius - It's a Mirror
+- Far Caspian - First Day
+- Geese - Husbands
+- Just Mustard - DANDELION
+- Wet Leg - pond song
+- Frankie and the Witch Fingers - Dead Silence
+- Plague Pits - Come Undone
+- OK Cool - Splitting
+- Gina Birch - Causing Trouble Again
+- Psychedelic Porn Crumpets - Qwik Maff
+- Big Wild - Stardust
+- Winter - Like Lovers Do
+- Roi Turbo - Dystopia
+- yeule - Tequila Coma
+- Star Slinger - Precious Kinda Stone
+- The Dare - I Can’t Escape Myself
+- The High Water Marks - Your Stint in Art School
+- Say She She - Cut & Rewind
+- All Seeing Dolls - That's Amazing Grace
+- Dummy - Avant Garde Gas Station
+
+## Dec 30, 2025 - Ashley Stancil
+
+- Jadu Heart - AUX
+- Greentea Peng - One Foot
+- HighSchool - Colt
+- Ela Minus - UPWARDS
+- Maribou State - All I Need
+- Oklou - family and friends
+- Yo La Tengo - Leaving Home
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Oxis - Long Sardine
+- Youth Lagoon - Speed Freak
+- Vundabar - Beta Fish
+- Cop Kid - Drum Machine
+- Jamie xx - KILL DEM
+- Doodlebug - Deliveries
+- Peace - Be Mine
+- Doechii - Anxiety
+- Perfume Genius - No Front Teeth
+- DIIV - Everyone Out - Mount Kimbie Remix
+- 1-800 GIRLS - there 4 u
+- Sandhouse - Circus
+- Marina Zispin - Penthouse Samba
+- Stereolab - Aerial Troubles
+- Preoccupations - Focus
+- Sune Rose - After All
+- IS TROPICAL - Knots
+- OHYUNG - no good
+- The Raveonettes - BLACKEST
+- Kids Return - Teenage Dreams
+- L.A. WITCH - 777
+- Anna Justen - Individualism
+- SMILE - Hot Friend
+- Arcade Fire - Pink Elephant
+- Nightmares On Wax - 30 Groove St. Dub
+- bar italia - Fundraiser
+- Barry Can't Swim - The Person You’d Like To Be
+- John Glacier - Emotions
+- Wet Leg - catch these fists
+- Sudan Archives - DEAD
+- Pictureplane - Heaven is a State of Mind
+- Automatic - Black Box
+- Khruangbin - People Everywhere ii
+- Jehnny Beth - Broken Rib
+- Nation of Language - Inept Apollo ([Download](https://music.apple.com/us/album/inept-apollo/1807891124?i=1807891125&uo=4))
+- Sorry - Love Posture
+- Maribou State - Blackoak
+- Anika - Abyss
+- Water From Your Eyes - Playing Classics
+- BRONCHO - I Swear
+- Yo La Tengo - Leaving Home
+
+## Dec 23, 2025 - Bruce
+
+- Water From Your Eyes - Playing Classics
+- La Sécurité - Detour
+- Tombstones in Their Eyes - Under Dark Skies
+- Creams - ICE
+- Panda Bear - Ends Meet
+- bar italia - Fundraiser
+- SUDS - I've been working on my posture
+- Radiohead - How to Disappear into Strings
+- Geese - Trinidad
+- Wreckless Eric - Lifeline
+- PERSONA 749 - stereo girl
+- Pink Breath of Heaven - The Wind Is Calling
+- Sharp Pins - Popafangout
+- Fazerdaze - Motorway
+- Wet Leg - u and me at home
+- BRNDA - Peach Pit
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Deee-Lite - Groove Is In The Heart
+- Automatic - Black Box
+- Stereolab - Esemplastic Creeping Eruption
+- U.S. Girls - Running Errands (Yesterday)
+- GIFT - Milestones - Psymon Spine Remix ([Download](https://music.apple.com/us/album/milestones-psymon-spine-remix/6789802251?i=6789805045&uo=4))
+- Sudan Archives - COME AND FIND YOU
+- Motrik - Ultimate Drive
+- Biig Piig - Favourite Girl
+- Toro y Moi - Yeah Right
+- Star Slinger - The Race Is On (Little Moments)
+- Peel Dream Magazine - Seek and Destroy
+- SACRED PAWS - Turn me Down
+- Horsegirl - Rock City
+- Sunflower Bean - Champagne Taste
+- Dry Cleaning - Hit My Head All Day (Edit)
+- Goat - Goatnoggin
+- Avon Dads - M.T.O. (Minor Traffic Offences)
+- Payfone - Spend the Night
+- BEA1991 - Saltworks
+- Nation of Language - Inept Apollo ([Download](https://music.apple.com/us/album/inept-apollo/1807891124?i=1807891125&uo=4))
+- Husbands - Weird Curve
+- Jetstream Pony - Sit and Wonder
+- Lilies on Mars - Wax
+- Lael Neale - Wild Waters
+- Anika - Walk Away
+- Preoccupations - Focus
+- Lip Filler - Tricky
+- L.A. WITCH - Icicle
+- Psychedelic Porn Crumpets - Incubator (V2000)
+- The Brian Jonestown Massacre - Hide And Seek - Live
+
+## Dec 16, 2025 - Bruce
+
+- Tashi Dorji - gathering
+- Geese - Cobra
+- Marvin Pontiac - Small Car
+- SUDS - Knowing you, like I do
+- Louise Le Hir - Materialist
+- Tombstones in Their Eyes - I See You Looking Out My Door
+- Ringo Deathstarr - Acid Tongue
+- Caesars - Jerk It Out - Original Mix
+- Yo La Tengo - Moby Octopad
+- NEIL FRANCES - Head Straight
+- TOKiMONSTA - On Sum
+- Nightmares on Wax - True
+- Sudan Archives - COME AND FIND YOU
+- Motrik - Road Sound ([Download](https://music.apple.com/us/album/road-sound/1833794371?i=1833794382&uo=4))
+- Aircraft - My Baby's Got to Go
+- Yo La Tengo - Nowhere Near
+- Subculture - HYRDO
+- Yard Act - Petroleum
+- Jeanines - Till I See Your Star Tonight
+- Dry Cleaning - Conservative Hell
+- Grateful Cat - Hey, Food Delivery Guy
+- Good Flying Birds - Wallace
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- St. Vincent - Rattlesnake
+- Yo La Tengo - Autumn Sweater
+- Amen Dunes - Feel Nothing
+- Cathedral Bells - Everything at Once
+- Dog Chocolate - Employee
+- Tigers Jaw - Head is Like a Sinking Stone
+- Coder - Unknown
+- Bill Janovitz - Days of Heaven
+- Yo La Tengo - Last Days of Disco
+- BEA1991 - Saltworks
+- Saya Gray - LIE DOWN..
+- Sharp Pins - (I Wanna) Be Your Girl
+- Melenas - K2
+- Smug Brothers - Prank Editions
+- bar italia - Cowbella
+- Killah Cortex - Give It Away
+- Water From Your Eyes - Blood on the Dollar
+- Nation of Language - In Another Life
+- Santigold - Run the Road ([Download](https://music.apple.com/us/album/run-the-road/1669525510?i=1669525512&uo=4))
+- Ratboys - Westside
+- Yeah Yeah Yeahs - Gold Lion
+- Luscious Jackson - Under Your Skin
+- Silversun Pickups - Lazy Eye
+- Kiwi - I Feel Better
+
+## Dec 9, 2025 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- L.A. WITCH - 777
+- Bombay Bicycle Club - I Want To Be Your Only Pet
+- CIEL - Fine Everything
+- Water From Your Eyes - Playing Classics
+- Sannu Kumar - Man Lagena Sasura Me
+- Spiritual Cramp - You've Got My Number
+- Khruangbin - People Everywhere ii
+- Les Space - HIRO
+- Los Planetas - Jesús
+- Minimal Schlager - Midnight Runner
+- Bully - All I Do
+- CIEL - Won't Obey
+- Santigold - Disparate Youth
+- Anika - Hearsay
+- Senseless Optimism - Sweet Thing
+- 2Pac - can't c me (lofi)
+- Eagles Of Death Metal - Save A Prayer
+- Superchunk - I Don't Want to Get Over You
+- Toro y Moi - Our House
+- Thee Headcoatees - The KKK Took My Baby Away - Ludella vocal
+- Deap Vally - Get Lucky - From "Swiped"
+- Baxter Dury - Allbarone
+- Crystal Castles - Crimewave
+- Melenas - Bang
+- Nation of Language - On Division Street
+- Jay Som - D.H.
+- The Primitives - Thru The Flowers - 85/25
+- bar italia - rooster
+- BEA1991 - Sex With Benefits
+- Saya Gray - AA BOUQUET FOR YOUR 180 FACE
+- Safe Mind - 6' Pole
+- Neon Indian - Ephemeral Artery
+- Jordana - Better in the Dark
+- Sorry - Right Round The Clock
+- Wrong Way Up - Sweet Sweet Music
+- Oklou - harvest sky (feat. underscores)
+- Nightmares On Wax - Nights Introlude
+- Swim Deep - Honey
+- Automatic - Mercury
+- The XX - Teardrops (Womack & Womack)
+- Nightmares on Wax - Bang Bien
+- Jurassic 5 - Quality Control
+- I Dreamed I Dream - Crawl
+- Theis Thaws - Fly To Ceiling - David Holmes Remix
+- Radiohead - Karma Police
+
+## Dec 2, 2025 - Bruce
+
+- bar italia - rooster
+- Just Mustard - DANDELION
+- Jetstream Pony - Sit and Wonder
+- Motrik - Ultimate Drive
+- Automatic - Don't Wanna Dance
+- Preoccupations - Focus
+- Fred again.. - Cmon
+- afterhourless - Coriolis, Centrifugal Love
+- Golden Hours - The Letter
+- Cate le Bon - Hollow Trees House Hounds
+- Lisa Prank - Sad Planet
+- Sharp Pins - Talking In Your Sleep
+- Louise Le Hir - End Slowly
+- The Cords - Fabulist
+- Brian Eno - Part Of Us
+- Professor Longhair - Big Chief
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Madder Rose - If I Drift Away
+- Breakfast In Fur - Heaven
+- Tony Molina - Livin' Wrong
+- Wreckless Eric - Lifeline
+- SUDS - I've been working on my posture
+- Momma - Bang Bang
+- Harold Budd - First Light - Remastered 2004
+- Geese - Islands of Men
+- L.A. WITCH - Eyes Of Love
+- The Notwist - Blank Air
+- GIFT - Shadow Stealer
+- Soft Skies Inc - The Point
+- Brian Eno - Stars - Remastered
+- Sister Ray Davies - Aidan
+- BODEGA - Images
+- Beach Fossils - Seconds ([Download](https://music.apple.com/us/album/seconds/1669579209?i=1669579992&uo=4))
+- Autocamper - Again
+- Film School - Is This A Hotel?
+- Nilüfer Yanya - Kneel
+- The Linda Lindas - Little Bit 'O Soul \[From The Amazon Original Movie “Totally Killer”\]
+- Wet Leg - u and me at home
+- John Cale - Spinning Away
+- Sudan Archives - Nont For Sale
+- Sneaks - Look Like That
+- Water From Your Eyes - Out There - The Dare Version
+- Pink Breath of Heaven - The Wind Is Calling
+- Lush - Undertow
+- Mute Swan - Hypnosis Tapes
+- Interpol - PDA
+- Stereolab - Wow And Flutter
+
+## Nov 25, 2025 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Marlon Magnée - Nuage Gris
+- Fakear - waking up is better with you
+- Oslo Twins - Miss Yesterday
+- Lime Garden - Bitter
+- Just Mustard - ENDLESS DEATHLESS
+- Aphex Twin - Ageispolis
+- Adult DVD - Do Something
+- Crumb - Le Temple Volant
+- Soft Palms - Pretty Dancer
+- Helsloot/Beacon - I Was There
+- Nation of Language - In Your Head
+- Portugal. The Man - Knik
+- Lime Garden - Sick & Tired
+- Daphni - Waiting So Long
+- Nightmares On Wax - Nights Introlude
+- Mindchatter - Don't Trust A Thought
+- Braids - Evolution
+- Tim Legend - Bid
+- HighSchool - 149
+- Automatic - mq9
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- bar italia - Cowbella
+- Mos Def - May-December
+- Tunde Adebimpe - Magnetic
+- Dry Cleaning - Cruise Ship Designer
+- Sorry - Love Posture
+- Monster Rally - Incredibly Blind (feat. X-Cetra)
+- Ourson - Feels Like
+- Nightmares On Wax - I Remember
+- Goat, human language - One More Shadow
+- The xx - Blood Red Moon (Demo)
+- The xx - Intro
+- TVAM - Porsche Majeure - DC Gore Remix
+- Spiritual Cramp - You've Got My Number
+- Kaitlyn Aurelia Smith - Neptunes - Ela Minus For The Floor Remix
+- FKA twigs - HARD
+- U.S. Girls - Running Errands (Yesterday)
+- Mos Def - May-December
+- The Kills - New York
+- BEA1991 - Saltworks
+- Portugal. The Man - Tanana
+- Kisses - Friday Night
+- Phantogram - Move In Silence
+- Public Memory - Heir
+- Magic Shoppe - Oh No!
+- Helado Negro - Sender Receiver
+- Anika - Abyss
+- Tame Impala - Piece Of Heaven
+- Tim Legend - When the World Ended
+
+## Nov 18, 2025 - Bruce
+
+- Preoccupations - Ill at Ease
+- Dazy - Straight 2 You
+- Major Stars - Blackout
+- Automatic - Terminal
+- Motrik - Still Life
+- Explosions In The Sky - Your Hand In Mine
+- Creams - Need To Talk - Kordz Remix
+- The Three O'Clock - Jetfighter
+- BRNDA - Peach Pit
+- Glimmer - To Believe
+- The Cords - Vera
+- bar italia - Cowbella
+- Sharp Pins - Queen of Globes and Mirrors
+- Sigur Rós - Svefn-g-englar
+- Joy Division - She's Lost Control - 2007 Remastered Version
+- Mute Swan - Hypnosis Tapes
+- Permanent Opposite - The Gall of a Child
+- Sister Ray Davies - Iona
+- Peel Dream Magazine - Seek and Destroy
+- Explosions In The Sky - First Breath After Coma
+- Dry Cleaning - Hit My Head All Day (Edit)
+- Sudan Archives - COME AND FIND YOU
+- Cibo Matto - Sugar Water
+- Deee-Lite - Apple Juice Kissing
+- M.I.A. - Jimmy
+- MADMADMAD - Spin Wave
+- Underworld - Hamburg Hotel
+- Sissy Space Echo & The Invisible Collaborators - Song For Jennifer
+- The Just Joans - Here Come The Rugby Boys
+- Sleaford Mods - B.H.S.
+- The Mountain Goats - Broken To Begin With
+- flu flu - Karma
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Pond - America's Cup
+- Thievery Corporation - Lebanese Blonde
+- Echo & the Bunnymen - Never Stop (Discotheque)
+- Artichoke - The Market of Farms
+- Parquet Courts - Stoned and Starving
+
+## Nov 11, 2025 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Spiritual Cramp - I Hate The Way I Look
+- English Teacher - This Could Be Texas - Baxter Dury Remix
+- HighSchool - Colt
+- Thandii - Try Try Try
+- Mohinder Kaur Bhamra/Peaking Lights/Baalti - Disco Wich Aa (Peaking Lights Remix)
+- Sex Mask - Tv Movie
+- Half Hexagon - Ism
+- Sorry - JIVE
+- Skuzzly Wuzzly - Outta Line
+- The Urban Foxes - On the Streets
+- Dog Race - Terror
+- Tiberius b - New Life
+- Hot Chip - I Feel Better
+- Still Corners - Berlin Lovers
+- Aphex Twin - Ageispolis
+- Thee Headcoatees - We'er Gone - Holly vocal
+- Tom Vek - I Ain't Saying My Goodbyes - Is Tropical Remix
+- Saint Jude - Dreaming!
+- Courtney Barnett - Stay In Your Lane
+- abracadabra - Comb Your Hair - Peaking Lights Remix
+- Tame Impala - End Of Summer
+- Cassius - Dance On
+- DARKSIDE - S.N.C
+- Automatic - Black Box
+- Shopping - White Noise
+- Peel Dream Magazine - Wish You Well
+- Disgusting Sisters/Hot Chip - TGIF (Hot Chip Remix)
+- Mos Def - May-December
+- Karen O - Super Breath
+- Just Mustard - WE WERE JUST HERE
+- Skeleten - Love Enemy
+- St. Vincent - Rattlesnake
+- Bass Drum of Death - Pick 'Em Up And Put 'Em Down
+- Lala Lala - Does This Go Faster?
+- Las eras - Constitución
+- Sextile - Crash
+- Peace - Be Mine
+- Saintseneca - You Have To Lose Your Hat Someday
+- Slothrust - Easy
+- bar italia - Fundraiser
+- Poliça - Revival
+- Tim Legend - When the World Ended
+
+## Nov 4, 2025 - Bruce
+
+- Barry Can't Swim - The Person You’d Like To Be
+- CCFX - Venetian Screens
+- Creams - ICE
+- Water From Your Eyes - Blood on the Dollar
+- Cate Le Bon - Heaven Is No Feeling
+- Payfone - Last Night in Sant Celoni - 12" Mix
+- Jonathan Richman - I Was Just A Piece Of Frozen Sky Anyway
+- No Suits In Miami - Marion
+- Ultra Lights - It's Your Funeral
+- Nation of Language - In Another Life
+- Guided By Voices - Mother John
+- Batbait - Babysteps
+- Royal Blood - Lights Out
+- Payfone - Coffee Machine
+- Prolapse - Swearing For Decoration
+- Yard Act - Dream Job
+- Automatic - Black Box
+- Fever Ray - I'm Not Done (Therapy Session)
+- Payfone - Joan of Arc
+- Jane Weaver - The Revolution Of Super Visions
+- Austra - I Love You More Than You Love Yourself
+- Payfone - Wasted On You
+- Dazy - Bull Around The Porcelain
+- GUV - Let Your Hands Go
+- fanclubwallet - Gears
+- Psychedelic Porn Crumpets - Japan
+- Whitelands - Heat Of The Summer
+- Sun Mahshene - Life Is Joy
+- Pink Breath of Heaven - Colors Make a Sound
+- Payfone - Subcoinscient Lamentation
+- Dry Cleaning - Hot Penny Day - Charlotte Adigéry & Bolis Pupul Remix
+- bar italia - Banks
+- Liz Phair - Go West
+- Hether - Nebulous Tango
+- jennylee - Tickles
+- Steely Dan - FM
+- Magic Wands - Moonshadow
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- The Wombats - Moving To New York
+- Folly Group - Sand Fight
+- Tombstones in Their Eyes - Numb
+- The B-52's - Quiche Lorraine
+- Cibo Matto - Beef Jerky
+- Biig Piig - Switch
+- NEIL FRANCES - Let's Break It Down
+- Wet Leg - Angelica
+
+## Oct 28, 2025 - Bruce
+
+- Fever Ray - When I Grow Up
+- Automatic - Mercury
+- Big Wild - 6's to 9's - NEIL FRANCES Remix
+- Baxter Dury - Palm Trees
+- Water From Your Eyes - Playing Classics
+- BODEGA - ATM
+- Corridor - Mon Argent
+- David Bowie - Moss Garden - 1999 Remaster
+- Library Card - Days of Clay
+- Geese - Husbands
+- Miss Bones - I-93
+- Nuevos Mundos - La Levedad
+- Chester Remington - Love
+- Sir Richard Bishop - Worn Slap Out
+- Guided by Voices - Lucy's World
+- Wednesday - Candy Breath
+- French Dogs - Unlucky in Love
+- Glad Sisifus - Mám sa báť?
+- Mumrunner - Hawkeye
+- Preoccupations - PONR
+- BRNDA - Peach Pit
+- bar italia - Fundraiser
+- David Bowie - Warszawa - 2017 Remastered Version
+- Another Michael - Farewell Transmission
+- Jooqebox - Jooqebox 7, Bloco 3
+- Sharp Pins - (I Wanna) Be Your Girl
+- Stella Donnelly - Old Man
+- Cusp - In A Box
+- Bass Drum of Death - Phantom Drip
+- The Dogmatics - Library Girl
+- Sonic Youth - Kool Thing
+- David Bowie - Subterraneans - 2017 Remastered Version
+- DOPE LEMON - Stonecutters
+- Moon Panda - Butterknife
+- The Beths - Straight Line Was A Lie
+- BRONCHO - Get Gone
+- CCFX - The One to Wait ([Download](https://music.apple.com/us/album/the-one-to-wait/1280661472?i=1280661968&uo=4))
+- Barry Can't Swim - Different ([Download](https://music.apple.com/us/album/different-sbtrkt-sirens-remix/1822244324?i=1822244325&uo=4))
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Yves Tumor - Echolalia
+- Nation of Language - I'm Not Ready for the Change
+- French 79 - Diamond Veins (feat. Sarah Rebecca)
+- Jamie xx - All You Children
+- Fred again.. - i adore u
+- LCD Soundsystem - Someone Great
+
+## Oct 21, 2025 - Bruce
+
+- Floral Image - Thieves
+- Geese - Taxes
+- Tombstones in Their Eyes - Under Dark Skies
+- Kombynat Robotron - Staub
+- Model Actress - Equestrian
+- Big Bite - Charlotte Song
+- Goat - One More Shadow
+- Primal Scream - Slip Inside This House
+- Wet Leg - pond song
+- Courtney Barnett - Stay In Your Lane
+- Lande Hekt - Favourite Pair of Shoes
+- knitting - Fold
+- DAIISTAR - Repeater ([Download](https://music.apple.com/us/album/repeater/1737000186?i=1737000720&uo=4))
+- Wombo - A Dog Says
+- Massage - Fading Out
+- Melts - Figment
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Primal Scream - Don't Fight It, Feel It
+- Shepparton Airplane - Someone to Blame
+- Heavenly - Portland Town
+- Strange Passage - Golden Rule
+- Standing Waves - Bleed Out Loud
+- Nuevos Mundos - Entre Tú y Yo
+- Various Artists - Glass Blocks (E/T Remix)
+- Dry Cleaning - Hit My Head All Day (Edit)
+- The Wind Ups - (That's Just My) Dream Girl
+- Lifeguard - T.L.A.
+- Primal Scream - Trainspotting
+- Matching Outfits - Förträng
+- Royal Blood - Figure It Out
+- Lupo Citta - Rust Belt River
+- Deeper - This Heat
+- Pia Fraus - Nothing Returns
+- Sneaks - X.T.Y.
+- Primal Scream - Inner Flight
+- Gina Birch - I Play My Bass Loud
+- The Low Frequency In Stereo - Astro Kopp
+- BODEGA - Webster Hall
+- Pencil Legs - Now Run
+- Hether - dirty claws
+- Batbait - Quiet Smile
+- Palm Ghosts - Up the Down Escalator
+- Bully - Where to Start
+- Nada Surf - In Front of Me Now
+- St. Vincent - Big Time Nothing
+- Kratzen - Klug und kühl
+- Public Body - Naughty On My Bike
+- False Figure - Samsara
+- Beans - Groove
+- Supermilk - Sweat
+
+## Oct 14, 2025 - Bruce
+
+- Drop Nineteens - My Aquarium
+- Wombo - Spyhopping
+- Jane Weaver - Perfect Storm
+- Yaeji - Done (Let’s Get It)
+- DIIV - Under the Sun
+- Aluminum - Smile
+- Horsegirl - Anti-glory
+- The Smashing Pumpkins - Fun Time - Sadlands Demo
+- Remember Sports - Across The Line
+- The Cords - October
+- Hinds - Girl, so confusing - Cover
+- wavepool - Blue Moon
+- Motrik - Weightless
+- Magic Shoppe - Space Cadet
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- The Smashing Pumpkins - Soma - Instrumental
+- The 1981 - Soft Goodbye
+- Shopping - Why Wait
+- The Lovely Basement - Cornstalk Girl
+- Golden Apples - Noonday Demon
+- memory stitches - Little Happy Bright Side
+- Ceruleum - Pity Parade
+- Dummy - Angel's Gear
+- Fime - Pretender
+- Brown Spirits - Mind Rocker (Part 1)
+- Dayflower - Lazy
+- Why Bother? - In Between the Distance
+- Japanese Heart Software - Nice one
+- The Goods - April Fools
+- Hannah Frances - Nested in Tangles
+- Glimmer - Slow Saturday
+- The Dwarfs of East Agouza - Titular
+- Tortoise - Layered Presence
+- Vulture Feather - Into Space
+- Essential Logic - Fanfare In The Garden
+- Hooveriii - Heaven at the Gates
+- Ibibio Sound Machine - Anyone Like You
+- Payfone - A Prayer for Maya Angelou
+- The Derevolutions - Stop!
+- Jonathan Richman - Little Black Bat
+- Automatic - Country Song
+- Goat/human language - Goatnoggin
+- BRNDA - Peach Pit
+- STRFKR - While I'm Alive
+- audiobooks - Beekeeper
+- Charlotte Adigéry - Thank You
+
+## Oct 7, 2025 - Bruce
+
+- snuggle - Dust
+- Shepparton Airplane - Hell No
+- Golden Apples - Song for the Record Exchange
+- PINS - Hot Slick
+- Lael Neale - Some Bright Morning
+- Stereolab - Constant And Uniform Movement Unknown
+- Yin Yin - One Inch Punch
+- Tony Molina - FC '23
+- Dyr Faser - Control of Us
+- Tulpa - Let's Make A Tulpa!
+- Tall Juan - Brothers
+- Speed Week - Subdivision
+- The Wesleys - Magic Wand
+- Allah-Las - Countryman '82
+- Hockey Dad - All Hat No Cattle
+- Optic Sink - Don't Look Down
+- Automatic - Black Box
+- Dry Cleaning - Hit My Head All Day (Edit)
+- People Mover - Cane Trash
+- Strange Passage - Hunter's Fancy
+- La Sécurité - Ketchup
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Centre el Muusa - Moonlight Horses
+- Twen - Allnighter
+- Home Front - Light Sleeper
+- múm - Kill the Light
+- Barry Can't Swim - Woman
+- Unknown Mortal Orchestra - ONE HUNDRED BATS
+- Destroyer - Sun Meet Snow
+- Creams - PLZ DON'T CRY
+- Magic Shoppe - Everything Sounds Better When You're Dead
+- Bad Bad Hats - Joseph (Ratboys Version)
+- Motrik - Weightless
+- Natural Child - It's A Shame My Store Isn't Open
+- Wreckless Eric - Lifeline
+- Tess Parks - California's Dreaming
+- Biig Piig - 4AM
+- Fred again.. - just stand there
+- Sans Soucis - All Over This Party
+- Peaking Lights - Mirror in the Sky
+- PERSONA 749 - stereo girl
+- Wussy - Cellar Door
+- Crows - Is It Better?
+- Deeper - Pink Showers
+- bar italia - Hi fiver
+- shame - Baldur's Gate
+- Wombo - Snakey
+- Frankie and the Witch Fingers - Futurephobic
+
+## Sep 30, 2025 - Ashley Stancil
+
+- BEA1991 - Peachy Free
+- Jonny Tex - Cherubhead
+- snuggle - Sun Tan
+- Oog Bogo - Again
+- Magic Wands - Time To Dream
+- Beaks - Clueless
+- Faithless - Thinking (feat. Nathan Ball & Amelia Fox)
+- Black Nite Crash - Falling Down
+- Don Dias - Psycho
+- Peel Dream Magazine - Lie In the Gutter
+- Psychedelic Porn Crumpets - Incubator (V2000)
+- Yard Act - The Trench Coat Museum
+- Mogwai - Dry Fantasy
+- Baxter Dury - Mockingjay
+- An Ocean Of Embers - Heterochromy
+- Aluminum - Behind My Mouth
+- Opera - Forget
+- DIIV - Somber The Drums
+- Wednesday - Wound Up Here (By Holdin On)
+- Simple Minds - Somebody Up There Likes You
+- Sudan Archives - COME AND FIND YOU
+- Moon Cowboy - baby jane
+- Water From Your Eyes - Adeleine
+- Jane Weaver - I Need A Connection
+- Motrik - Hazel Hall
+- Underworld - Dark & Long - Dark Train / Remastered
+- Alex G - Louisiana
+- PINS - I'll Be Yours
+- memory stitches - Spin Out
+- Stereolab - Vermona F Transistor
+- ESG - Dance
+- Car Seat Headrest - True/False Lover
+- L.A. WITCH - 777
+- Radiohead - Bloom - Objekt RMX
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- bar italia - rooster
+- DAIISTAR - Repeater ([Download](https://music.apple.com/us/album/repeater/1737000186?i=1737000720&uo=4))
+- Trillion - Night City
+- Dummy - Nine Clean Nails
+- Goat Girl - play it down
+- Tall Juan - Dark Hole
+- Spiritual Cramp - Talkin' On The Internet
+- The Breeders - We’re Gonna Rise
+
+## Sep 23, 2025 - Moon Fang
+
+- Blondie - Rapture - 2002 Remastered
+- Brontez Purnell - I Got Joy
+- Tori Amos - Little Amsterdam
+- The Smiths - How Soon Is Now? - 2011 Remaster
+- LCD Soundsystem - oh baby
+- The Beach Boys - Heroes And Villains - 2012 Stereo Mix
+- Waxahatchee - Angeles
+- Primitive Radio Gods - Standing Outside a Broken Phone Booth with Money in My Hand
+- Suki Waterhouse - Could've Been A Star
+- A Flock Of Seagulls - The More You Live, The More You Love
+- Aretha Franklin - Trouble In Mind
+- Sonic Youth - No Queen Blues
+- Black Lips - Veni Vidi Vici ([Download](https://music.apple.com/us/album/veni-vidi-vici/1649314737?i=1649314989&uo=4))
+- Le Tigre - TKO
+- Radiohead - Knives Out
+- Eartha Kitt - Uska Dara - A Turkish Tale
+- Yoko Ono - Forgive Me My Love
+- Automatic - Too Much Money
+- Turnstile - SEEIN’ STARS
+- J Dilla - Requiem - Instrumental
+- Cibo Matto - Apple
+- Royal Trux - Delta 70 Of Hearts
+- Celebration - Spider
+- Violent Femmes - Color Me Once
+- Sleater-Kinney - Steep Air
+- Rollins Band - Ghostrider
+- AMARA ctk100 - Girls Like Me (Got You Spinning)
+- Grimes - We Appreciate Power
+- Cailin Russo - Triple It
+- ShitKid - Likeagurl - Studio version
+- J Dilla - Requiem
+- Hole - Petals
+- The Lemonheads - Rudderless
+- Jenny Lewis - Acid Tongue
+- Turnstile - MYSTERY
+- Grace Slick - Daydream Nightmare
+- Rage Against The Machine - Darkness
+- Portishead - Scorn
+- Portishead - Glory Box
+- The Shangri-Las - Past, Present & Future
+- Lael Neale - Every Star Shivers in the Dark
+- Sylvia Plath - Ouija
+- Cherry Glazerr - All My Friends
+- Liz Phair - Firewalker
+- Talking Heads - Life During Wartime - Remastered
+- Concrete Blonde - Mexican Moon
+- Tricky - Hell Is Round The Corner
+- Joan Jett & the Blackhearts - Roadrunner
+- Incognito - Need To Know
+
+## Sep 9, 2025 - Bruce
+
+- bar italia - NOCD
+- Dummy - Slacker Mask
+- Opera - Like a candle
+- Barry Can't Swim - Different ([Download](https://music.apple.com/us/album/different-sbtrkt-sirens-remix/1822244324?i=1822244325&uo=4))
+- Water From Your Eyes - Nights in Armor
+- L.A. WITCH - Icicle
+- Underworld - Kittens - Remastered 2016
+- Nation of Language - The Wall & I
+- Toro y Moi - Smoke
+- Meltt - Within You, Within Me
+- HousePlants - Every Flower Is a Field
+- Superchunk - Like a Fool
+- Motrik - Elektrøn
+- Underworld - Something Like A Mama
+- TV Girl - Summer 2000 Baby
+- Men I Trust - Husk (2025)
+- Hand Habits - Wheel of Change
+- Olivia's World - Empresário
+- Winter - Like Lovers Do
+- Wet Leg - CPR
+- Underworld - Mo Move
+- Beaks - The unreliable narrator
+- Baxter Dury - Lips
+- Jockstrap - Greatest Hits
+- Yaeji - With A Hammer
+- audiobooks - The Doll
+- KH - Only Human - Radio Edit
+- Sageness - Olimpo
+- Steely Dan - FM
+- Underworld - Little Speaker
+- The Ekphrastics - Five Things Lynn Knows
+- The Beths - Take
+- Pink Breath of Heaven - Colors Make a Sound
+- Dummy - Nine Clean Nails
+- Wishy - Fly
+- Horsegirl - Rock City
+- Rocket - One Million
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Jane Weaver - Is Metal
+- Mhaol - Pursuit
+- Appliance - Pacifica
+- Little Dragon - Slugs of Love
+
+## Sep 2, 2025 - Bruce
+
+- The 1981 - Notebox
+- Wet Leg - u and me at home
+- People Mover - The Joy
+- Delicate Steve - Luke's Garage
+- Emerald Comets - Queen of Waves
+- Scape One - The Happiness Patrol
+- Toro Y Moi - Say That
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- The Crabs - The World Explodes
+- Blush - Heartbreak Cafe
+- Grace Vonderkuhn - Forever Loved
+- Water From Your Eyes - Spaceship
+- GIFT - Milestones - Psymon Spine Remix ([Download](https://music.apple.com/us/album/milestones-psymon-spine-remix/6789802251?i=6789805045&uo=4))
+- HousePlants - No Pushover
+- Barry Can't Swim - Kimpton
+- Opera - Tetherball
+- Dummy - Avant Garde Gas Station
+- adults - patterns
+- bar italia - F.O.B.
+- Interpol - PDA
+- Tame Impala - End Of Summer
+- Automatic - Lazy
+- Stereolab - Transmuted Matter
+- Motrik - Ultimate Drive
+- Big Wild - Stardust
+- Metronomy - Heartbreaker - SHERELLE's Bed Shaking with Metronomy Remix
+- Toro y Moi - Day One (Instrumental)
+- Hannah Jadagu - My Love
+- Wednesday - Bitter Everyday
+- Shepparton Airplane - Someone to Blame
+- The Brian Jonestown Massacre - Mary Please
+- 1-800-Mikey - 2 KAIJU
+- Toro Y Moi - High Living
+- R.M.F.C. - Ecstatic Strife
+- The Cords - I'm Not Sad
+- 1000s of cats - Ishi
+- Goat Girl - ride around
+- Cibo Matto - Sci-Fi Wasabi
+- Payfone - I Was in New York
+
+## Aug 26, 2025 - Bruce
+
+- Florry - First it was a movie, then it was a book
+- Water From Your Eyes - Playing Classics
+- bar italia - Fundraiser
+- Silverbacks - Dunkirk
+- audiobooks - LaLaLa It's The Good Life
+- Kruder & Dorfmeister - Shakatakadoodub
+- Wet Leg - 11:21
+- Funny Weather - It's
+- Nilüfer Yanya - Kneel
+- Sampha - Dancing Circles
+- Arlo Parks - Too Good
+- SHYY BEATS - Beautiful
+- Senzoo - C'est Quand ?
+- Caribou - Can't Do Without You
+- Machine Girl - Cyan Hardcore
+- Kruder & Dorfmeister - Sleazy Rider
+- Unknown Mortal Orchestra - BOYS WITH THE CHARACTERISTICS OF WOLVES
+- Nation of Language - Swimming in the Shallow Sea
+- Barry Can't Swim - The Person You’d Like To Be
+- Mark Pritchard - This Conversation is Missing Your Voice
+- DIIV - Everyone Out - Mount Kimbie Remix
+- Peace Orchestra - Who Am I
+- The B-52's - Love Shack
+- Muun Bato - Blue Lines
+- People Mover - Cane Trash
+- Just Mustard - WE WERE JUST HERE
+- Psychedelic Porn Crumpets - Manny's Ready to Roll
+- Teethe - Holy Water
+- Steely Dan - FM
+- Depeche Mode - Useless - The Kruder + Dorfmeister Session
+- The Chop - Is It Me?
+- The 1981 - Mona Lisa
+- Garage Sale - Can't You See
+- No Joy - My Crud Princess
+- Shepparton Airplane - Heaven Will Take Us In
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Toro y Moi - Stars And Sons
+- Dummy - Soonish - Wishy's Deep Ecstacy Mix
+- Sister Ray Davies - Aidan
+- Lilies on Mars - Superlove
+- Flyying Colours - Wavygravy
+- The Darts (U.S.) - Japan
+- Dum Dum Girls - Lost Boys and Girls Club
+- Tullycraft - Tarrytown
+- Sekunderna - Minnen av
+- Motrik - Girl U Want
+
+## Aug 19, 2025 - Bruce
+
+- Yves Tumor - WE DONT COUNT
+- Wombo - Danger in Fives
+- Beaks - Crosswalk
+- Plague Pits - Profiteers
+- BRNDA - Blenderman
+- Ty Segall - Possession
+- Fazerdaze - Motorway
+- Nine Inch Nails - Hope We Can Again
+- Psychedelic Porn Crumpets - Scapegoat
+- Fomies - Reflections
+- Terra Pines - Pinos Altos
+- Say She She - Cut & Rewind
+- Melenas - K2
+- Habibi - I Got The Moves
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Nine Inch Nails - 18 Ghosts II
+- Automatic - Is It Now?
+- The Dare - Tambourine
+- Yaeji - For Granted
+- Wet Leg - CPR
+- Allah-Las - Dume Room
+- bar italia - best in show
+- St. Vincent - Rattlesnake
+- Chinless Wonder - Moka Pot
+- The Grodes - What They Say About Love
+- The Chop - Out Every Night
+- Mindchatter - Glide
+- Sleeping Pandora - Let Go
+- Royel Otis - say something
+- Hot Chip - Devotion - Boys' Shorts Remix
+- Lael Neale - Wild Waters
+- DOPE LEMON - On The 45
+- LAVA LA RUE - easy come, easy go
+- Nation of Language - Under the Water
+- Human Toys - Pick Her Up
+- Underworld - 8 Ball
+- Sudan Archives - Nont For Sale
+- Pan Amsterdam - Pai Mei
+- Sampha - Without
+- Jam City - Touch Me
+- Star Slinger - Truth
+- Avalon Emerson - E After Next
+- Jamie xx - Baddy On The Floor
+- Atlantic Thrills - Better off Dead
+- Batbait - Boys Club
+- Shepparton Airplane - Stereo Youth
+- Superorganism - Something for Your M.I.N.D.
+- Water From Your Eyes - Nights in Armor
+- Folly Group - Sand Fight
+
+## Aug 12, 2025 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Radkey - P.A.W
+- Foals - My Number
+- Yves Tumor - WE DONT COUNT
+- Fcukers - Play Me
+- The Roots - The Seed (2.0)
+- Sofia Kourtesis - Nitzan and Aminaa
+- Chali 2na - The Rock
+- Billylildove - She got the bomb
+- Jooqebox - Jooqebox 7, Bloco 3
+- Wolf Alice - White Horses
+- Stella Donnelly - Old Man
+- Chastity Belt - Lydia
+- NEIL FRANCES - dancing
+- DOPE LEMON - Stonecutters
+- St. Vincent - Rattlesnake
+- Metronomy - The Bay - Purple Disco Machine Edit
+- Moon Panda - Butterknife
+- Die Antwoord - UGLY BOY - Instrumental
+- Aphex Twin - Ageispolis
+- Jehnny Beth - Broken Rib
+- BRONCHO - I Swear
+- Slothrust - Wildcard
+- Automatic - Turn Away
+- p-rallel - soulboy - IZCO Remix
+- Ratatat - Cream On Chrome - Single Edit
+- Superorganism - Something For Your M.I.N.D. - el_der Remix
+- Small Black - No One Wants It to Happen to You
+- Sunnan - Cannot Get Enough
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- CCFX - The One to Wait ([Download](https://music.apple.com/us/album/the-one-to-wait/1280661472?i=1280661968&uo=4))
+- Don't Talk To The Cops! - I'm @ the Ocean Kid (feat. Ronnie Voice)
+- Helium - Pat’s Trick
+- Baxter Dury - Schadenfreude
+- Ratatat - Seventeen Years
+- Parquet Courts - He's Seeing Paths
+- The Beta Band - I Know
+- ERA C - DELIRIA - Arms and Sleepers Edit
+- Tommy Guerrero - Tone of The Blade
+- Jamie xx - All You Children
+- French 79 - Diamond Veins (feat. Sarah Rebecca)
+- DILLY DALLY - Desire
+- Yves Tumor - Licking An Orchid
+- Nation of Language - Automobile
+- Blonde Redhead - 23
+- Jam City - Do It
+- Blood Orange - Jesus Freak Lighter
+- On An On - Ghosts
+
+## Aug 5, 2025 - Ashley Stancil
+
+- The Dare - Perfume
+- Hotline TNT - The Scene
+- Sneaks - Look Like That (Ugo Banchi Remix)
+- Wet Leg - u and me at home
+- Pink Breath of Heaven - The Wind Is Calling
+- The Stone Roses - Fools Gold - Remastered
+- Four Tet - Into Dust (Still Falling)
+- TOKiMONSTA - Corazón / Death by Disco Pt. 2 - Hercules & Love Affair Remix
+- Payfone - Coffee Machine
+- Erika de Casier - You Can't Always Get What You Want
+- Husbands - Weird Curve
+- Peach Pit - Tell Me You Love Me
+- Djo - Basic Being Basic
+- Meltt - Hesitate
+- TVOD - Car Wreck
+- Slow Crush - Thirst
+- Blue Claw Jazz - Summer Fun (Caribbean Chill Lounge Upbeat Instrumental Marimba)
+- Underworld - Jumbo
+- Creams - PLZ DON'T CRY
+- Balu Brigada - What Do We Ever Really Know?
+- Massage - Daffy Duck
+- The Cords - Fabulist
+- Wet Leg - don’t speak
+- Automatic - Highway (Kevin Haskins Dub Remix)
+- Nation of Language - Inept Apollo ([Download](https://music.apple.com/us/album/inept-apollo/1807891124?i=1807891125&uo=4))
+- Allah-Las - Countryman '82
+- Then Comes Silence - I Put A Spell On You
+- Beaks - Crosswalk
+- Appliance - Pacifica
+- Mainland Break - Endlessly
+- Ok Cool - Splitting
+- Blush - T.V. Mind
+- GoldenOak - Little Light
+- Electrelane - Two For Joy
+- Grace Ives - Mirror
+- Emma Yue - letters to my exes
+- bar italia - best in show
+- Public Service Broadcasting - Gagarin
+- Metronomy - Salted Caramel Ice Cream - 1-800 GIRLS Remix
+- Oxis - Long Sardine x Mr. Brightside
+- ego apartment - mad cooking machine
+- Biig Piig - Feels Right
+
+## Jul 29, 2025 - Ashley Stancil
+
+- The Young - Metal Flake
+- Bad Bad Hats - Shame
+- Oxis - Long Sardine
+- Makthaverskan - Asleep
+- R. Missing - Let in the Night Outside
+- Tom Vek - I Ain't Saying My Goodbyes
+- Acapulco Lips - Everyday
+- Tom Vek - Aroused
+- Soulwax - All Systems Are Lying
+- Officer John - Stay
+- Emma Yue - Built for the Tropics
+- Nice As Fuck - Door
+- Blood Orange - Somewhere in Between
+- Ty Segall - Girlfriend
+- International Teachers Of Pop - The Ballad of Remedy Nilsson
+- Cruising - You Made Me Do That
+- ShitKid - 666
+- Monster Rally - Until the Sun Goes Down
+- Tame Impala - End Of Summer
+- Romare - Sunshine
+- Le Butcherettes - Demon Stuck in Your Eye
+- Soda Shop - Grow Up
+- Mecca Normal - Ribbon
+- Lala Lala - HIT ME WHERE IT HURTS
+- Sudan Archives - MY TYPE
+- alt-J - Left Hand Free
+- The Pack a.d. - Animal
+- Sorry - JIVE
+- POLIÇA - Dreams Go
+- Automatic - Mercury
+- Big Deal - Avalanche
+- Cut Off Your Hands - On the Sea
+- CLAVVS - Lay Back (bad tuner remix)
+- Grace Ives - Babyyy
+- Star Slinger - Choose Yourself
+- The Black Angels - Black Grease
+- bar italia - my little tony
+- Ela Minus - UPWARDS
+- Bleached - Kiss You Goodbye
+- Ora the Molecule - Sugar
+- Thee Oh Sees - Toe Cutter - Thumb Buster
+- Flowers - Pull My Arm
+- Nation of Language - Under the Water
+
+## Jul 22, 2025 - Bruce
+
+- Depeche Mode - Wagging Tongue (Wet Leg Remix)
+- Deeper - Bite
+- Creams - ICE
+- Hannah Jadagu - What You Did
+- Psychedelic Porn Crumpets - Incubator (V2000)
+- Moby - Stereo
+- Metronomy - Salted Caramel Ice Cream - 1-800 GIRLS Remix
+- Kinski - Gang of 3
+- Terra Pines - Dream Big
+- The Albinos - Paralyze
+- Swansea Sound - Oasis v Blur
+- Public Service Broadcasting - Spitfire
+- A Deeper Heaven - Stay
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Goldie Boutilier - Cowboy Gangster Politician
+- The Beths - Metal
+- Nilüfer Yanya - Kneel
+- Sudan Archives - YEA YEA YEA
+- Habibi - Let Me In
+- Automatic - Is It Now?
+- Film School - Ms. Connection
+- Glimmer - Sorrow Again
+- Animal Collective - Love On the Big Screen
+- My Raining Stars - For Good
+- PORNO FOR PYROS - Kimberly Austin
+- The B-52's - Debbie
+- LCD Soundsystem - Home - Tom Sharkett Edit, Instrumental
+- Gina Birch - Causing Trouble Again
+- Wet Leg - pond song
+- Evan Fong - This One's For Me
+- Destination Lonely - FULL OF SORROW
+- Steely Dan - FM
+- The Brian Jonestown Massacre - Going To Hell
+- The Dogmatics - Library Girl
+- Beach Vacation - Tearing Away
+- Catatonic Suns - Shallow Water Blackout
+- Shallow Waves - With In Tension
+- Justice - Mannequin Love - The Dare Remix
+- Pip Blom - Tiger
+- Lorde - If She Could See Me Now
+- Turtle Skull - Into The Sun
+- MOOON - You Got It All
+- Full Flower Moon Band - Scene
+
+## Jul 15, 2025 - Ashley Stancil
+
+- Uncle Acid & The Deadbeats - Shockwave City
+- Oxis - Nemus
+- Oklou - family and friends
+- Star Slinger - Truth
+- Mos Def - May-December
+- Lala Lala - I Get Cut
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- The Hives - Hate To Say I Told You So
+- Oxis - Tila
+- Hot Chip - Huarache Lights
+- Youth Lagoon - Speed Freak
+- Kisses - Friday Night
+- Wet Leg - catch these fists
+- Wet Leg - pond song
+- Wet Leg - mangetout
+- Dirty Art Club - Tea Leaves
+- bar italia - Nurse!
+- Desire - Don't Call
+- Petey - Lean Into Life
+- Mr Little Jeans - Good Mistake
+- Washed Out - New Theory
+- Oxis - Long Sardine x Mr. Brightside
+- Holy Fuck - Lost Cool
+- Kevin Morby - Harlem River After Hours Dub (Peaking Lights Remix)
+- Kate Tempest - Guts
+- The Knife - Heartbeats
+- Hana Vu - Crying on the Subway
+- Maribou State - Blackoak
+- Aphex Twin - Ageispolis
+- Sudan Archives - DEAD
+- Just Mustard - POLLYANNA
+- ego apartment - 1998
+- Ela Minus - I WANT TO BE BETTER
+- Little Simz - Free
+- Handsome Boy Modeling School - Breakdown - feat. Jack Johnson
+- LAUREL - Life Worth Living - Acoustic
+- Mindchatter - Human Shape
+- Automatic - Highway
+- Boyfriend - SERPENT (feat. Peaches)
+- Porridge Radio - Good For You
+- SAULT - W.A.L.
+- STRFKR - Golden Light
+- James Blake - I Need A Forest Fire
+- Tim Legend - When the World Ended
+
+## Jul 8, 2025 - Ashley Stancil
+
+- Hüsker Dü - Don't Want to Know If You Are Lonely
+- Say Hi - When I Think About You
+- LCD Soundsystem - x-ray eyes - extended trash can dub
+- Stereolab - Simple Headphone Mind
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Oxis - Long Sardine x Kids
+- Blonde Redhead - Snowman
+- Portugal. The Man - Big Baby Bogata
+- Cut Copy - Lights & Music
+- Ivy Lab - Daily Star
+- Show Me the Body - Spit
+- Still Corners - Summer Nights
+- Automatic - Is It Now?
+- Metronomy - Uneasy - Metronomy x spill tab
+- Little Simz - Lion
+- YULLOLA - The Girl Who Lost the World
+- Yves Tumor - Gospel For A New Century
+- Goat Girl - motorway
+- Nightmares On Wax - Nights Introlude
+- Trailer Trash Tracys - You Wish You Were Red
+- Young Fathers - Romance
+- Freedom Fry - A Farewell
+- Nilüfer Yanya - Kneel
+- Sylvan Esso - Numb
+- Wayward - Do We Die?
+- Nightmares On Wax - Waiting A Minute
+- Nightmares On Wax - Wait A Minute / Praying For A Jeepbeat
+- Bass Drum of Death - Do Nothing
+- Nicolini - Tie It Up
+- Exploded View - Orlando
+- Aphex Twin - Ageispolis
+- Baxter Dury - Return Of The Sharp Heads
+- Four Tet - Baby
+- R. Missing - Shadowist
+- Nation of Language - Inept Apollo ([Download](https://music.apple.com/us/album/inept-apollo/1807891124?i=1807891125&uo=4))
+- CCFX - The One to Wait
+- Fever Ray - Kandy
+- Cut Chemist - Work My Mind
+- Phantogram - Move In Silence
+- The Kundalini Genie - The Choice Not To Decide
+- Fade Evare - Anymore
+- Drug Store Romeos - Frame Of Reference
+- Freak Slug - Killer
+- Tim Legend - When the World Ended
+
+## Jul 1, 2025 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Queens Of The Stone Age - You Think I Ain't Worth A Dollar, But I Feel Like A Millionaire
+- Sofia Kourtesis - Unidos
+- POLIÇA - Lime Habit - Poliça
+- Nightmares On Wax - 30 Groove St. Dub
+- Pictureplane - Heaven is a State of Mind
+- Peaches - Lose You
+- HighSchool - 149
+- Nosaj Thing - Unknown
+- REAVE - Arms Length
+- Graveyard Club - Cellar Door
+- Yumi Zouma - Blister
+- New Constellations - Hot Blooded
+- Sofia Kourtesis - By Your Side
+- Fomies - Reflections
+- Roots Manuva - Witness (1 Hope)
+- Nancy and the Jam Fancys - Mirror My Melody
+- Mark Farina - The Right Way - PEZNT Remix
+- Mount Kimbie - Audition
+- bar italia - Cowbella
+- Minimal Schlager - Gloria
+- Antelope - Game Over
+- Fragrance - Mise en garde
+- Blonde Redhead - Kiss Her Before The Snow Melts (ASMR)
+- Jungle - Don't Play
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Wet Leg - CPR
+- Sakura - the end or the beginning idk - trentemøller Remix
+- Cid Rim - Is This Love
+- Dirty Art Club - Tea Leaves
+- Sune Rose - After All
+- The Raveonettes - BLACKEST
+- The Raveonettes - KILLER
+- Wolfgang Korn - Reflection and Coda
+- E.VAX - Koko
+- M.I.A. - SAFE
+- Portugal. The Man - V.I.S.
+- Discovery Zone - Remote Control
+- Sorry - JIVE
+- John Maus - Do Your Best
+- Coco - One Time Villain
+- Lammping - Never Never
+- Royel Otis - moody
+- Japanese Breakfast - My Baby (Got Nothing At All) (Materialists Original Soundtrack)
+- Stereolab - Aerial Troubles
+- Young Fathers - Promised Land
+- Tim Legend - When the World Ended
+
+## Jun 24, 2025 - Bruce
+
+- Tess Parks - Somedays
+- Unknown Mortal Orchestra - DEATH COMES FROM THE SKY
+- Dummy - Final Weapon
+- The High Water Marks - Your Stint in Art School
+- Japanese Television - Tabadaboum - Gabe Gurnsey Remix
+- Say She She - Cut & Rewind
+- The Dare - I Can’t Escape Myself
+- Nine Inch Nails - Your Touch
+- Sourmilk - Sike
+- Subsonic Eye - Being Productive
+- BRONCHO - Get Gone
+- Corridor - Topographe
+- TOKiMONSTA - Rose's Thorn
+- Peaking Lights - Dream Beat - Romare Remix ([Download](https://music.apple.com/us/album/dream-beat-romare-remix/1775778273?i=1775778656&uo=4))
+- Pip Blom - Upside Down
+- Fred again.. - i adore u
+- Biig Piig - Decimal
+- Toro y Moi - Tuesday
+- FC Kahuna - Hayling
+- Spectral Display - Cover Me
+- Cate Le Bon - Heaven Is No Feeling
+- Nation of Language - I'm Not Ready for the Change
+- The Bug Club - Cold. Hard. Love.
+- Billiam - Sylvie S Goes To Hawaii
+- The Stone Roses - Fools Gold - Remastered
+- Olivia's World - Chemlab
+- Destroyer - Bologna
+- Snazzback - Equinox
+- Indigo De Souza - Heartthrob
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- The Velvet Underground - Sunday Morning
+- Tubeway Army - You Are In My Vision
+- The B-52's - 52 Girls
+- Patti Smith - Redondo Beach
+- Joe Jackson - I'm The Man
+- Devo - Girl U Want - Remastered
+- L.A. WITCH - 777
+- Fomies - Blurred Sight
+- bar italia - Cowbella
+- Los Campesinos! - kms
+- Automatic - Is It Now?
+- Beach Fossils - Seconds ([Download](https://music.apple.com/us/album/seconds/1669579209?i=1669579992&uo=4))
+- Patio - Gold II
+- King Gizzard & The Lizard Wizard - Theia (Extended Mix)
+- Weezer - Surf Wax America
+- Public Body - Reset My Password
+
+## Jun 17, 2025 - Bruce
+
+- Automatic - New Beginning
+- Kathy Snax - Changeling
+- YACHT - Finger In Your Eye
+- Dehd - Shake
+- Olivia's World - Sourgum
+- DIIV - Brown Paper Bag
+- The B-52's - 53 Miles West Of Venus
+- L.A. WITCH - Baby in Blue Jeans
+- Habibi - Far From Right
+- Nation of Language - Too Much, Enough - Miss Grit Remix
+- Pip Blom - Temporary Love
+- audiobooks - The Doll
+- The B-52's - Theme For A Nude Beach - New Edit
+- Japanese Heart Software - Passenger
+- Trupa Trupa - No More
+- Hand Habits - Wheel of Change
+- Worlds Worst - Angus
+- Momma - Rodeo
+- The Breeders - We’re Gonna Rise
+- Perfume Genius - It's a Mirror
+- Ora Cogan - The North
+- Galore - Field Trip
+- Water From Your Eyes - Life Signs
+- Sugar For The Pill - Gold
+- Sly & The Family Stone - Sex Machine
+- Patio - Endgame
+- Yard Act - Petroleum
+- Dry Cleaning - Leafy
+- Kinski - Do You Like Long Hair?
+- The B-52's - Follow Your Bliss
+- Steve Guthrie - The Steve Guthrie Radio Show
+- Gang Of Four - Natural's Not In It
+- Le Tigre - Eau D'bedroom Dancing
+- Shonen Knife - Ice Cream City
+- Cibo Matto - Beef Jerky
+- Siouxsie And The Banshees - Peek-A-Boo
+- jennylee - Tickles
+- Ultimate Painting - Ultimate Painting
+- Pan Arcadia - Beer Shot Combo
+- New Candys - Cagehead
+- Psymon Spine - Jumprope
+
+## Jun 10, 2025 - Bruce
+
+- BRONCHO - Think I Pass
+- Eilis Frawley - Hallucinations
+- Wet Leg - CPR
+- Beaks - Clueless
+- Psychedelic Porn Crumpets - Qwik Maff
+- Sunflower Bean - Champagne Taste
+- King Gizzard & The Lizard Wizard - Grow Wings and Fly
+- Radiohead - Motion Picture Soundtrack - Catwalk
+- Radiohead - How to Disappear into Strings
+- Toro y Moi - Madonna
+- Nilüfer Yanya - Where To Look
+- Stereolab - Esemplastic Creeping Eruption
+- Plague Pits - Come Undone
+- Sneaks - Look Like That (Ugo Banchi Remix)
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Radiohead - Treefingers
+- yeule - Anthems For A Seventeen Year-Old Girl - From "I Saw the TV Glow"
+- Muzi - Mcane
+- Yaeji - For Granted
+- Azealia Banks - Miss Camaraderie
+- Radiohead - Everything In Its Right Place
+- Unknown Mortal Orchestra - BOYS WITH THE CHARACTERISTICS OF WOLVES
+- Wishy - Over and Over
+- Water From Your Eyes - Out There - The Dare Version
+- Film School - Is This A Hotel?
+- Blankenberge - Escape
+- Batbait - Boys Club
+- Subsonic Eye - My iPhone Screen
+- Primal Scream - Trainspotting
+- GOON - Pink and Orange
+- A Deeper Heaven - Stay
+- Samantha Crain - Dragonfly
+- The Dare - I Can’t Escape Myself
+- Husbands - Mexico
+- Fazerdaze - Motorway
+- Diiv - Doused
+- Hotline TNT - Break Right
+- Radiohead - Meeting In The Aisle
+- All Seeing Dolls - That's Amazing Grace
+- Anna Justen - nightmare
+- Goldie Boutilier - King of Possibilities
+- Los Palms - Cruise
+- Jehnny Beth - Let It Out
+- Nation of Language - Inept Apollo ([Download](https://music.apple.com/us/album/inept-apollo/1807891124?i=1807891125&uo=4))
+- Trashgirl - So Good
+- Winston Hightower - Hip Swayer
+- Yard Act - Dream Job
+- Lava La Rue - LOVEBITES
+- Telenova - Discothèque Inside My Head
+
+## Jun 3, 2025 - Ashley Stancil
+
+- DIIV - Under the Sun
+- Goat - Light As a Feather
+- Nilüfer Yanya - Just A Western - Boy Harsher Remix
+- Rahill - Fables
+- Opossom - Blue Meanies
+- Bowery Electric - Freedom Fighter
+- Underworld - 8 Ball
+- Miss Grit - Follow the Cyborg
+- Automatic - Suicide in Texas (Panther Modern Remix)
+- Toro y Moi - Stars And Sons
+- Big Wild - 6's to 9's - NEIL FRANCES Remix
+- Caribou - Home
+- SAULT - Free
+- Underworld - Push Downstairs
+- Sourmilk - Sick Girl
+- OK Cool - soaked in
+- Juliana Hatfield - Universal Heart-Beat
+- Gary Numan / Tubeway Army - Down In The Park
+- Amyl and The Sniffers - Born To Be Alive (Rising: Singles Club)
+- Underworld - Cups
+- Fragile Animals - Worldview
+- Sugar For The Pill - Anelia
+- Panda Bear - Virginia Tech
+- Mhaol - Pursuit
+- Winter - Just Like A Flower
+- she's green - Graze
+- Maribou State - Eko’s
+- Sudan Archives - DEAD
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Ratboys - Space Blows
+- Gina Birch - I Play My Bass Loud
+- Husbands - Liked to Party
+- Star Slinger - Hottest Day in New York
+- Roi Turbo - Dystopia
+- Royal Blood - Loose Change
+- Crows - Vision Of Me
+- Dry Cleaning - Scratchcard Lanyard
+- Peaking Lights - Mirror in the Sky
+- Wet Leg - Wet Dream
+
+## May 27, 2025 - Ashley Stancil
+
+- Japanese Heart Software - Nice one
+- Preoccupations - Ill at Ease
+- Men I Trust - Worn Down
+- Wombo - Danger in Fives
+- Frankie and the Witch Fingers - Dead Silence
+- Pan Amsterdam - Day Out
+- Vanishing Twin - Spice Level 7
+- Primal Scream - Don't Fight It, Feel It
+- BEA1991 - Wdsg?
+- Mousey - Opener
+- Tricky - Black Steel
+- Beaks - I dropped the bottle
+- Wishy - Planet Popstar
+- Car Seat Headrest - Devereaux
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Redman - Lite It Up - Instrumental
+- L.A. WITCH - The Lines
+- Plague Pits - Binary Stars
+- Ciara Lea - FEEL IT
+- BRONCHO - Get Gone
+- Deep Sea Arcade - Seen No Right
+- DIIV - Reflected
+- Dummy - Nine Clean Nails
+- The B-52's - Quiche Lorraine
+- Underworld - Jumbo
+- Pez Globo - Aerostato
+- The Limiñanas - Tu viens Marie ?
+- Go With Strangers - Misery (You'll Never Break Me)
+- Jetstream Pony - The Relativity of Wrong
+- My Raining Stars - The Cost Within
+- Stereolab - Melodie Is A Wound
+- Psymon Spine - Boys - MGMT Remix
+- Nation of Language - Inept Apollo ([Download](https://music.apple.com/us/album/inept-apollo/1807891124?i=1807891125&uo=4))
+- Pip Blom - Not Tonight
+- Barry Can't Swim - About To Begin
+- Jamie xx - Baddy On The Floor
+- Anika - Walk Away
+- dirishu6 - Pétale
+- The Chemistry Set - She's Taking Me Down
+- Automatic - Electrocution (John Dwyer Remix)
+- L7 - Monster
+
+## May 20, 2025 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Sextile - Push Ups
+- Ribbon Skirt - Wrong Planet
+- John Glacier - Emotions
+- Husbands - Santa Ana
+- Roi Turbo - Super Hands
+- Car Seat Headrest - CCF (I'm Gonna Stay With You)
+- Car Seat Headrest - The Catastrophe (Good Luck With That, Man)
+- Car Seat Headrest - True/False Lover
+- Kisses - Friday Night
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- L.A. WITCH - SOS
+- Toro y Moi - Stars And Sons
+- Goat - Nimerudi - Malcolm Catto / The Heliocentrics Remix
+- The Dare - I Can’t Escape Myself
+- Metronomy - Nice Town - Original
+- 2Pac - california love (remix) (lofi)
+- Preoccupations - Focus
+- Preoccupations - Ill at Ease
+- Preoccupations - Andromeda
+- Barry Can't Swim - The Person You’d Like To Be
+- Samantha Crain - Dart
+- Elio Ricca - They Say They Say
+- Aminé - Images (feat. 454 & Toro y Moi)
+- All Seeing Dolls - That's Amazing Grace
+- The Black Keys - No Rain, No Flowers
+- OHYUNG - no good
+- Tim Legend - Lost
+- Goldie Boutilier - The Angel And The Saint
+- J Dilla - Body Movin'
+- Wolf Alice - Moaning Lisa Smile
+- Ela Minus - ONWARDS
+- Surfbort - Lot Lizard 93
+- Jehnny Beth - Broken Rib
+- Die Antwoord - UGLY BOY - Instrumental
+- Savages - City’s Full
+- Anna Justen - Individualism
+- CIEL - Call Me Silent
+- Maribou State - All I Need
+- SMILE - Hot Friend
+- Sunflower Bean - Sunshine
+- Arcade Fire - Pink Elephant
+- Arcade Fire - Circle of Trust
+- Arcade Fire - Ride or Die
+
+## May 13, 2025 - Bruce
+
+- Miss Grit - Perfect Blue ([Download](https://music.apple.com/us/album/perfect-blue/1648580128?i=1648580129&uo=4))
+- Rahill - Tell Me
+- Creams - Need To Talk - Kordz Remix
+- Pip Blom - Not Tonight
+- Anika - Finger Pies
+- GIFT - Light Runner
+- L.A. WITCH - DOGGOD
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Four Tet - Lush
+- Soccer Mommy - She Is - stripped
+- The Brian Jonestown Massacre - Makes Me Great
+- Yukimi - Make Me Whole
+- Jeanines - That's Okay
+- Greet Death - Country Girl
+- Lilies on Mars - Shine
+- Lael Neale - Wild Waters
+- Bob Dylan - Like a Rolling Stone
+- Bob Dylan - All Along the Watchtower
+- SAULT - Glory
+- Smashing Orange - My Deranged Heart
+- Lupo Citta - Rust Belt River
+- The New Pornographers - Ballad of the Last Payphone
+- The Laissez Fairs - Living In The Summer - LP Mix
+- New Candys - Regicide
+- Emerald Comets - Soft Diary
+- The Galileo 7 - Can't Go Home
+- The Stone Roses - Fools Gold - Remastered
+- Toro y Moi - Smoke
+- BAMBII - Mirror (feat. Jessy Lanza & Yaeji)
+- Fred again.. - i adore u
+- TOKiMONSTA - Say Tell Me
+- Baxter Dury - Allbarone
+- Wylderness - Is It Summer
+- Autocamper - Again
+- Far Caspian - First Day
+- Plague Pits - Purgatory
+- Tossing Seed - Stars In Your Eyes
+- Echosalute - Trek 820
+- Say Sue Me - In This Mess
+- Kruder & Dorfmeister - Definition
+- Wishy - Fly
+- warner case - summer on the inside
+- Cola - At Pace
+- Preoccupations - Focus
+- Acid Dad - Don't Get Taken
+- Diiv - Doused
+- Urge Overkill - Sister Havana
+
+## May 6, 2025 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Sylvan Esso - Radio
+- Preoccupations - Ill at Ease
+- L.A. WITCH - DOGGOD
+- Django Django - Home
+- Stereolab - Melodie Is A Wound
+- Deep Sea Arcade - No Direction
+- Mousey - Opener
+- Aphex Twin - Ageispolis
+- Bob Dylan - Like a Rolling Stone
+- Bob Dylan - All Along the Watchtower
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Decius - Queen Of 14th St
+- The New Pornographers - Myriad Harbour
+- Hana Vu - Hammer
+- Oslo Twins - I Wake Up Slowly
+- BRONCHO - Funny
+- BRONCHO - I Swear
+- BRONCHO - Save Time
+- BRONCHO - Think I Pass
+- BRONCHO - Dreamin
+- Nightmares on Wax - Nights Introlude (Radio Edit)
+- Bon Iver - Everything Is Peaceful Love
+- Bon Iver - Day One
+- Bon Iver - From
+- Mos Def - May-December
+- 1-800 GIRLS - there 4 u - Radio Edit
+- DIIV - Fender On The Freeway - Minor Science Remix
+- Sons of Sevilla - All The While
+- Cut Copy - Solid
+- Portugal. The Man - V.I.S.
+- Urge Overkill - Dropout
+- Kids Return - Teenage Dreams
+- Kids Return - First Choice
+- Kids Return - My Hero
+- UB40 - Cherry Oh Baby
+- The Raveonettes - BLACKEST
+- Gelli Haha - Bounce House
+- Nilüfer Yanya - Cold Heart
+- Acid Dad - Real Good Dream
+- SAULT - I.L.T.S.
+- ZEP - STILLLOVEU
+- Evita - SOMETHING TO BELIEVE IN
+- TV Girl - I'm Not Real
+- Sunflower Bean - Champagne Taste
+- Reymour - A l'eternelle
+- Jessica Lea Mayfield - Advice
+- Tim Legend - When the World Ended
+
+## Apr 29, 2025 - Bruce
+
+- Habibi - Siin ([Download](https://music.apple.com/us/album/siin/1524762069?i=1524762391&uo=4))
+- Fazerdaze - In Blue
+- Jane Weaver - Is Metal
+- Brazilian Girls - Karaköy
+- Sunflower Bean - Sunshine
+- Astrid Sonne - Boost
+- Panda Bear - Ends Meet
+- Psymon Spine - Milk
+- Mode Moderne - She, Untamed
+- The Shallows - Red Shift
+- Lip Filler - Haircut
+- Pond - Giant Tortoise
+- The Laissez Fairs - Almost Got You Made
+- Deadly Spirits - I Changed My Mind
+- Thee Strawberry Mynde - Reflections
+- The Downhauls - Don't Care
+- The Demon Parade - Chameleon
+- UB40 - Cherry Oh Baby
+- Peter Kruder - High Noon
+- Peaking Lights - Mirror in the Sky
+- Psymon Spine - Modmed - Dar Disku's Balearic Touch
+- Tapeworms - Pitch Pop
+- Automatic - Venus Hour
+- Little Dragon - Slugs of Love
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- The Bug Club - How to Be a Confidante
+- Jeanines - On And On
+- The Men - At The Movies
+- BELLJARS - Mesmerized
+- The Moles - Had To Be You
+- The Galileo 7 - A Quiet Place
+- Goat Girl - motorway
+- Wet Leg - Angelica
+- The Amps - Dedicated
+- Metronomy - Nice Town - Original
+- Baxter Dury - Celebrate Me
+- Healees - Still OK
+- Les Breastfeeders - Vivre et exister
+- Corridor - Mon Argent
+- Kim Deal - Crystal Breath
+- Winston Hightower - Hip Swayer
+- Crows - Vision Of Me
+
+## Apr 22, 2025 - Bruce
+
+- L.A. WITCH - Icicle
+- Kinski - Gang of 3
+- Delivery - Deadlines
+- Preoccupations - Unconscious Melody
+- New Candys - Night Surfer
+- Elastica - Stutter
+- Underworld - 8 Ball
+- Yaeji - Pondeggi
+- Creams - Eternal
+- M.I.A. - The One
+- pecq - stronger
+- Barry Can't Swim - Different ([Download](https://music.apple.com/us/album/different-sbtrkt-sirens-remix/1822244324?i=1822244325&uo=4))
+- The Go! Team - Mayday
+- Underworld - Sola Sistim
+- Porridge Radio - Don't Want To Dance
+- Wishy - Fly
+- Lord Huron - Nothing I Need
+- Death Valley Girls - Fire and Brimstone
+- Anika - Walk Away
+- Postcards - Dust Bunnies
+- St. Vincent - Rattlesnake
+- Ultra Lights - People On The Planet
+- Mogwai - Lion Rumpus
+- Kestrels - Free Forever
+- Superchunk - Bruised Lung
+- Yukimi - Sad Makeup
+- Emerald Comets - Speaking Of...
+- Bea - Safe Ground
+- DIIV - Brown Paper Bag
+- Dayflower - Sweet Georgia Gazes - 2019 Mix
+- Psymon Spine - Be the Worm
+- Silverbacks - Selling Shovels
+- Lola Young - Messy
+- East River Pipe - Druglife
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- The B-52's - Mesopotamia
+- Jockstrap - Greatest Hits
+- Alien Boy - Changes
+- Ciara Lea - FEEL IT
+- NewDad - In My Head
+- Toro y Moi - Smoke
+
+## Apr 15, 2025 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- L.A. WITCH - 777
+- 2Touch - bunnyhop
+- Queens Of The Stone Age - Little Sister
+- dome 3000 - Butterfly
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Zap Mama - Wadidyusay?
+- Marina Zispin - Deep Blue
+- Marina Zispin - Penthouse Samba
+- Marina Zispin - The Bells (time will tell)
+- yunè pinku - Don't Stop
+- Sandhouse - Circus
+- Death Valley Girls - Sisters of the Moon
+- Cero Ismael - DRIVING ROUND LOOKING FOR UNKNOWN
+- Stereolab - Aerial Troubles
+- Reb Fountain - Come Down
+- Howler Honey - Stereo Peak
+- Broncho - Imagination
+- N NAO - Fleuron
+- Little Dragon - Ritual Union
+- Glass Animals - A Tear in Space (Airlock)
+- Doodlebug - Deliveries
+- Greentea Peng - Green
+- Biig Piig - Silhouette
+- Porridge Radio - Don't Want To Dance
+- Sextile - Crash
+- Alexandra Feusi - Hello Sunday
+- Nightmares On Wax - Nights Introlude
+- Jadu Heart - You're Dead
+- Jadu Heart - AUX
+- Jadu Heart - Lambs.exe
+- Jadu Heart - Heaven
+- Car Seat Headrest - CCF (I'm Gonna Stay With You)
+- Goat - Let it Burn
+- Jamie xx - Do Something
+- The Teenagers - French Kiss
+- Peace - Swimming with Dolphins
+- Blood Orange - Jesus Freak Lighter
+- Ibibio Sound Machine - Black Notes
+- Ellena - Searching
+
+## Apr 8, 2025 - Ashley Stancil
+
+- Preoccupations - Focus
+- IS TROPICAL - Knots
+- Youth Lagoon - Speed Freak
+- Wet Leg - catch these fists
+- Japanese Breakfast - Picture Window
+- Marina Zispin - Penthouse Samba
+- clipping. - Keep Pushing
+- Biig Piig - American Beauty
+- Yves Tumor - Lovely Sewer
+- BoomBox - I Found My Friends
+- After - 300 dreams
+- Cusp - The Alternative
+- J Lloyd - Feelin' Good
+- Milo Korbenski - Home Time
+- J Lloyd - It's No Wonder
+- Jeremy Jay - Airwalker
+- Misun - Nothing Else
+- Anika - Walk Away
+- Jadu Heart - AUX
+- NEIKED - Glide
+- of Montreal - Family Nouveau
+- Das Beat - Endstation Liebe
+- Broncho - Funny
+- Bon Iver - If Only I Could Wait
+- L.A. WITCH - The Lines
+- Purient - WBWU
+- Jade Imagine - Hot Bath - GUM & Ginoli Remix
+- Beattie - London
+- pâle regard - Lundi bleu
+- Mindchatter - The Funeral
+- TV Girl - Monday, Monday
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Black Honey - Psycho
+- Perfume Genius - Clean Heart
+- Morgan Nagler - Cradle The Pain
+- IS TROPICAL - Alabaster
+- GUM - Telescope
+- Nightmares On Wax - Nights Introlude
+- Porridge Radio - I’ve Got A Feeling (Stay Lucky)
+- Swim Surreal - Don't Call It Love
+- Japanese Breakfast - Mega Circuit
+- Tim Legend - When the World Ended
+
+## Apr 1, 2025 - Bruce
+
+- The Morning After Girls - Alone
+- New Radiant Storm King - Come on and Let Yourself Win
+- The Bats - North by North
+- Warpaint - Undertow
+- Jooqebox - Jooqebox No. 6, Bloco No. 3
+- DIIV - Under the Sun
+- Jetstream Pony - Bad Common Earth Connection
+- Payfone - I Was in New York
+- Muzi - Phuma (Bad Self)
+- Fever Ray - Looking For A Ghost - Saoirse Remix
+- Miso Extra - Certified
+- BEA1991 - I Am a Joker!
+- Saya Gray - H.B.W
+- SHYY BEATS - Red Dress
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- FKA twigs - Striptease
+- Fred again.. - just stand there
+- Flume - The Difference
+- Underworld - Dark And Long - Dark Train
+- Gnod - Run-A-Round
+- No Suits In Miami - Crying at the Club
+- R.M.F.C. - The Trap
+- Lord Huron - Nothing I Need
+- Yawners - Un día genial
+- Lael Neale - Down On The Freeway
+- Grrrl Gang - Rude Awakening
+- Viagra Boys - Man Made of Meat
+- Link Wray & The Wraymen - Deuces Wild
+- Steve Miller Band - Quicksilver Girl
+- Sonic Youth - Kool Thing
+- Bauhaus - Dark Entries
+- Siouxsie And The Banshees - Spellbound
+- Lou Reed - Sweet Jane
+- Al Stewart - Merlin's Time
+- Cop Kid - Bonsai
+- Jadu Heart - Mild To Moderate Pain
+- Passion Pit - Little Secrets
+- Parquet Courts - Walking at a Downtown Pace
+- The Tubs - Sniveller
+
+## Mar 25, 2025 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- L.A. WITCH - 777
+- Oxis - Long Sardine
+- David Shaw and The Beat - My Tongue Your Spit
+- Chinese American Bear - Take Me To Beijing (一起回北京)
+- Lord Huron - Who Laughs Last (feat. Kristen Stewart)
+- Toro y Moi - Daria
+- Mr Little Jeans - Mercy
+- The Incomplete Orchestra - Relaxation in D Saviour (feat. Indieish, Zap Mama, The Rapture & Dan The Automator)
+- FKA twigs - Girl Feels Good
+- FKA twigs - Childlike Things
+- FKA twigs - Drums of Death
+- lonelyboy - emit remmus - lofi
+- Link Wray & The Wraymen - Deuces Wild
+- Ain't - Teething
+- R. Missing - Telepolartears
+- MØ - SWEET (feat. Biig Piig)
+- Empire Of The Sun - Somebody's Son (feat. Lindsey Buckingham)
+- Jadu Heart - You're Dead
+- Saya Gray - ..THUS IS WHY ( I DON’T SPRING 4 LOVE )
+- Crooked Man - Seesaw Part 2
+- The Go! Team - Hold Yr Terror Close (The Orielles Rework)
+- Aksel & Aino - Bubbles
+- Miso Extra - Ghostly
+- Dumbhead - want light!
+- Froogle - BLUR
+- Julia & The Squeezettes - Cue Cards - Cover
+- Passion Pit - Sleepyhead 2025
+- of Montreal - Crazy For You But Not That Crazy
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Vundabar - Beta Fish
+- Ty Segall - Fantastic Tomb
+- Arc De Soleil - Sunchaser
+- Caroline Rose - Jeannie Becomes A Mom
+- Antony Szmierek - Rafters
+- Fcukers - Bon Bon - Andrew VanWyngarden Remix
+- Étienne de Crécy - Take It Back
+- Cop Kid - Drum Machine
+- DIIV - Everyone Out - Mount Kimbie Remix
+- The Incomplete Orchestra - Relaxation in D Saviour (feat. Indieish, Zap Mama, The Rapture & Dan The Automator)
+- Jadu Heart - AUX
+- Jade Imagine - Hot Bath - GUM & Ginoli Remix
+- James K - Blinkmoth (July Mix)
+- Bon Iver - Everything Is Peaceful Love
+- BRONCHO - I Swear
+
+## Mar 18, 2025 - Bruce
+
+- Japanese Breakfast - Diving Woman
+- Magdalena Bay - Image
+- The Darling Buds - If
+- Sunflower Bean - Champagne Taste
+- Primal Scream - Trainspotting
+- Miso Extra - Ghostly
+- Yaeji - Passionfruit
+- DIIV - Everyone Out - Mount Kimbie Remix
+- BEA1991 - Remina Two
+- Fred again.. - fear less
+- KAYTRANADA - Spit It Out (feat. Rochelle Jordan)
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Link Wray & The Wraymen - Deuces Wild
+- Panda Bear - Defense
+- Luna - Sideshow By The Seashore
+- Yard Act - Dream Job
+- Mode Moderne - Disco Ruff
+- The Stone Roses - Fools Gold - Remastered
+- Yukimi - Sad Makeup
+- New Candys - Regicide
+- Seapony - So Low
+- Pretty Lightning - Peek A Boo
+- Preoccupations - Focus
+- Black Market Karma - The Sour Truth
+- TVOD - Uniform
+- Mogwai - Fanzine Made Of Flesh
+- Kinski - Staircase Wit
+- Catherine Wheel - Crank
+- The Clean - Beatnik
+- Strawberry Switchblade - Go Away
+- Fuzzbox - XX Sex - 7" Mix
+- X-Ray Spex - I Am A Poseur
+- Talking Heads - New Feeling - 2005 Remastered Version
+- Kim Deal - Crystal Breath
+- Habibi - Siin ([Download](https://music.apple.com/us/album/siin/1524762069?i=1524762391&uo=4))
+- The Breeders - Full On Idle
+- Pond - America's Cup
+- Ratboys - It's Alive!
+- Andy Bell - panic attack
+- Goat Girl - ride around
+
+## Mar 4, 2025 - Bruce
+
+- U.S. Girls - So Typically Now
+- Goat - Nimerudi
+- La Sécurité - Le Kick - Malépart Remix
+- Automatic - New Beginning
+- La Femme - Sweet Babe
+- Hannah Jadagu - What You Did
+- Priceless the Kid - OTG
+- Fred again.. - light dark light
+- Toro y Moi - Madonna
+- Allah-Las - Mulberry Jam - Peaking Lights Dub
+- Jamie xx - It's So Good
+- Roska - Iron Legion
+- Champion/Four Tet/Skrillex - Talk To Me feat. Naisha
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- Sophie Thatcher - Pivot & Scrape
+- BODEGA - ATM
+- TV On The Radio - Happy Idiot
+- Yuno - Sunlight
+- Pom Pom Squad - Messages
+- Whitelands - Setting Sun
+- Payfone - A Prayer for Maya Angelou
+- Andy Bell - apple green ufo
+- Gloria - Eleusis
+- ROMO - Fireflies
+- Father John Misty - True Affection
+- Avon Dads - M.T.O. (Minor Traffic Offences)
+- Drop Nineteens - Song for J.J.
+- José Junior - Projections
+- Perfume Genius - No Front Teeth
+- Horsegirl - Switch Over
+- CATHEDRALE - The Setting Sun
+- Underworld - Twist
+- Big Audio Dynamite - The Bottom Line
+- Bauhaus - Ziggy Stardust
+- Joe Jackson - Sunday Papers
+- The Godfathers - Birth, School, Work, Death
+- Public Image Ltd. - Seattle
+- Gigi Perez - Sailor Song
+- iyah may - Karmageddon
+- Terra Pines - Pinos Altos
+- Bully - Where to Start
+- The Tubs - Sniveller
+- Cola - At Pace
+- Healees - Still OK
+
+## Feb 25, 2025 - Bruce
+
+- Mount Kimbie - Empty And Silent (feat. King Krule)
+- Toro Y Moi - Say That
+- Non Plus Temps - Warm Launderette
+- BRNDA - Service Loser ([Download](https://music.apple.com/us/album/service-loser/1637743474?i=1637743477&uo=4))
+- Silverbacks - Giving Away An Inch Of
+- LCD Soundsystem - I Can Change ([Download](https://music.apple.com/us/album/i-can-change/693387639?i=693388969&uo=4))
+- Pom Pom Squad - Crimson + Clover
+- Bully - Lose You (feat. Soccer Mommy)
+- Astrid Sonne - Staying here
+- Peel Dream Magazine - Don't Pick Up Slackers
+- The Clean - Slug Song
+- Bnny - Screaming, Dreaming
+- ParVagues - Atlantis
+- The Guy Hamper Trio - Cowboys Are Square
+- Johnny Storm - Space Age Corporation
+- June Tyson - Outer Spaceways Incorporated
+- Slow Pulp - Slugs
+- Psychedelic Porn Crumpets - Cornflake
+- The Spyrals - Danger Us
+- GOSSIP COLLAR - Moonchild
+- Gigi Perez - Sailor Song
+- iyah may - Karmageddon
+- Greentea Peng - Green
+- TOKiMONSTA - On Sum
+- VANO 3000 - Running Away - Vocal Remix
+- Delachute - Sophia
+- PawPaw Rod - Is It Magic?
+- Pan Amsterdam - Day Out
+- KAYTRANADA - Dance Dance Dance Dance
+- LCD Soundsystem - Home
+- Bloc Party - Helicopter
+- Hello Cosmos - Use the tools
+- Egg Hunt - Me and You
+- The Mudd Club - Whole Hog
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- The Clash - Should I Stay or Should I Go - Remastered
+- The Specials - A Message to You Rudy - 2015 Remaster
+- The Romantics - Love Me to the Max
+- DEVO - Gates of Steel
+- Fugazi - Bad Mouth
+- Catherine Wheel - Black metallic
+- Panda Bear - Boys Latin
+- Charlotte Adigéry - It Hit Me
+- Teddybears - Cobrastyle
+- Pond - Giant Tortoise
+- Dry Cleaning - Magic of Meghan
+- Gang Gang Dance - MindKilla
+- Men I Trust - Billie Toppy
+- False Figure - Samsara
+- La Femme - Sur La Planche 2013
+
+## Feb 18, 2025 - Bruce
+
+- Palm Ghosts - The Painful Truth - Deconstructed
+- Motrik - Streamline
+- Ex-Vöid - Pinhead
+- Shredd - Lights Out
+- Silverbacks - Selling Shovels
+- The B-52's - Theme For A Nude Beach
+- Big Wild - Empty Room - Cabu Remix
+- Young Fathers - Border Girl
+- Young Franco - Juice
+- dj.Blackoly - Radical Epoch
+- Oyubi - wrkhall
+- yaeji - passionfruit
+- Caribou - Never Come Back
+- Explosions In The Sky - Six Days At The Bottom Of The Ocean
+- Opinion - 19
+- Corridor - Domino
+- Emerald Comets - Dreamnight
+- Marry Cherry - New Direction
+- Underworld - Sola Sistim
+- Cathy Fink & Marcy Marxer - August Flower
+- Peel Dream Magazine - Due to Advances in Modern Tourism
+- SHYY BEATS - Red Dress
+- Delachute - Nausia
+- Sans Soucis - All Over This Party
+- SACRED PAWS - Turn me Down
+- dear francis - touchdown (4-track)
+- Aldous Harding - Tick Tock
+- Gigi Perez - Sailor Song
+- iyah may - Karmageddon
+- Momma - I Want You (Fever)
+- La Sécurité - Detour
+- The Spyrals - New War
+- Horsegirl - Where'd You Go?
+- Floral Image - Burning 305
+- The Living Blue - Secrets
+- The Brian Jonestown Massacre - Anemone
+- Silversun Pickups - Lazy Eye
+- The Primitives - Way Behind Me
+- L7 - Pretend We're Dead
+- Iggy Pop - Candy
+- David Bowie - Moonage Daydream - 2012 Remastered Version
+- Jockstrap - Greatest Hits
+- DAIISTAR - Clear
+- Wet Leg - Chaise Longue
+- Sunflower Bean - Champagne Taste
+- PERSONA 749 - stereo girl
+
+## Feb 11, 2025 - Bruce
+
+- audiobooks - LaLaLa It's The Good Life
+- MØ - SWEET (feat. Biig Piig)
+- Skeleten - These People
+- pecq - closer
+- 2Touch - bunnyhop
+- Kruder & Dorfmeister - King Size
+- Bright Like Stars - About It
+- The Jesus Lizard - What If?
+- The Radiation Flowers - Eyes Like Mine
+- Narrow Head - Medicine
+- Guided By Voices - Elfin Flower With Knees
+- Little Dragon - Slumber
+- GRMLN - Bus Into The City
+- The Alloy Six - Final Curtain
+- The Pooh Sticks - The World Is Turning On
+- Vibravoid - Nothing Is Wrong
+- Mekons - Mudcrawlers
+- Gigi Perez - Sailor Song
+- iyah may - Karmageddon
+- Link Wray & The Wraymen - Deuces Wild
+- The Brian Jonestown Massacre - Straight Up And Down
+- The Molting Vultures - Morning Sun
+- Deerhunter - Never Stops
+- Church Girls - Basement
+- Brilliant Beast - Scatter
+- Siouxsie And The Banshees - Spellbound
+- Joy Division - Transmission
+- The Sugarcubes - Blue Eyed Pop
+- The English Beat - Monkey Murders
+- Talking Heads - Pulled Up
+- The B-52's - Follow Your Bliss
+- Naxatras - Spacekeeper
+- Machine Girl - Frenesi - Machine Girl GabberTrap Mix
+- Parquet Courts - Black Widow Spider
+- YACHT - Multi-Family Garage Sale
+- Psychic Love Child - All 6's & 7's
+- Film School - Influencer
+- Built Like Alaska - Ran Into A Coroner
+- Motrik - Girl U Want
+- SBTRKT - Temporary View
+- Toro y Moi - Smoke
+- SRCFLP - Exhale (Mask Off)
+- Oyubi - Earnin It
+- Jamie xx - Waited All Night
+- Lola Young - Messy
+- Plastiscines - Lost in Translation
+
+## Feb 4, 2025 - Bruce
+
+- Star Slinger - Hottest Day in New York
+- Yaeji - For Granted
+- Panda Bear - Ferry Lady
+- Biig Piig - Kerosene
+- Tricky - Black Steel - Radio Edit
+- Lola Young - Messy
+- LCD Soundsystem - Someone Great
+- Baxter Dury - Celebrate Me
+- Rubblebucket - Boomerang
+- BRNDA - Aunt Linda, c. 1989
+- Youth Lagoon - Little Devil from the Country
+- Horsegirl - Julie
+- Jimmy Whoo - Devil In My Heart
+- Ratboys - Westside
+- The Shallows - White Sands
+- Delivery - Like A Million Bucks
+- Primal Scream - Trainspotting
+- Guided By Voices - I Am A Scientist
+- The Preakness - I Thought I Was in Control
+- Dead Gowns - Wet Dog
+- The Laughing Chimes - Mudhouse Mansion
+- COOL HEAT - Not My Fault
+- Aluminum - Behind My Mouth
+- Mogwai - Fanzine Made Of Flesh
+- Sigur Rós - Svefn-g-englar
+- Skeleten - Walking On Your Name
+- Humans - Sip It - Barbur remix
+- pecq - in the dark
+- JAWNY - Best Thing
+- Moon Boots - Come Back Around
+- The Spinanes - Manos
+- Sonic Youth - Catholic Block
+- The Waitresses - No Guilt
+- Patti Smith - Kimberly
+- The B-52's - Hero Worship
+- Kratzen - Nur so
+- HIGH/LOW - Slow Bends
+- Bright Like Stars - Reeling
+- Crows - Is It Better?
+- Gustaf - Design
+- Little Dragon - Slugs of Love
+- Motrik - Hazel Hall
+
+## Jan 28, 2025 - Bruce
+
+- Tricky - Overcome
+- PERSONA 749 - That's America
+- Beach House - Alien
+- EKKSTACY - i guess we made it this far
+- La Sécurité - Anyway
+- The Mudd Club - Friday Night on a Monday Morning
+- Creams - BIG MOUTH
+- Yukimi - Sad Makeup
+- alt-J - Breezeblocks
+- corn wave - new year theme 2025
+- Lunar Vacation - Sick
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- Porridge Radio - 7 Seconds
+- Appliance - Land, Sea and Air - Edit
+- Corridor - Caméra
+- The Eggmen Whoooooo! - It's Just Your Mind
+- The Penrose Web - I Dreamt I Woke Up Dead
+- Sunflower Bean - Champagne Taste
+- Mugstar - Today Is The Wrong Shape
+- Velvet Trench Vibes - Space Age Pimpin
+- Al'Tarba - Hush Little Bay
+- CocoRosie - By Your Side
+- pecq - closer
+- Goat - Ouroboros
+- Star Slinger - Game On
+- Jamie xx - The Feeling I Get From You
+- Perfume Genius - Slip Away
+- Crows - Is It Better?
+- Billiam - Animation Cel
+- Tacoblaster - Wolf Brothers
+- The Smashing Pumpkins - Crush
+- The Sugarcubes - Deus
+- Sonic Youth - Teen Age Riot (Album Version)
+- The Chameleons - Swamp Thing
+- Melody Fields - Rhymes of Goodbye
+- Beaks - I dropped the bottle
+- Patio - Endgame
+- The Spyrals - New War
+- The Vacant Lots - Night Nurse
+- Fake Palms - Heaven Scent
+- Holy Void - Too Close to the Sun
+- The Laissez Fairs - High Horse
+
+## Jan 21, 2025 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Blasé - Different Mind
+- Vundabar - Spades
+- Humans - avec mes mecs
+- Caribou - Climbing - Solomun Club Edit
+- pecq - stronger
+- Goat - Nimerudi
+- Oklou - take me by the hand (feat. Bladee)
+- CocoRosie - Cut Stitch Scar
+- Youth Lagoon - Speed Freak
+- R. Missing - Fakesnow
+- Jungle - Keep Me Satisfied
+- Desire - Can't Get You Out Of My Head
+- Rubblebucket - Anyone Else But You
+- Time Machine Club - Axel F
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- COOL HEAT - Paranoid
+- HONEYMOAN - Riff Before Work
+- Fred again.. - light dark light
+- dust - Joy (Guilt)
+- Devon Ross - Killer
+- DAIISTAR - Star Starter
+- M.I.A. - Armour
+- Mr Little Jeans - Good Mistake
+- Jimmy Whoo - Runnin' Around
+- IS TROPICAL - Some Prick
+- Jimothy Lacoste - Vibe
+- Perfume Genius - It's a Mirror
+- Still Corners - The Dream
+- Saya Gray - LIE DOWN..
+- Ela Minus - I WANT TO BE BETTER
+- Ela Minus - ONWARDS
+- Ela Minus - UPWARDS
+- Ela Minus - COMBAT
+- Mos Def - May-December
+- BICEP - CHROMA 008 TANGZ
+- veronicavon - Party
+- Star Slinger - Mornin'
+- Dee Wreck - Good Moaning
+- Suki Waterhouse - My Fun
+- Biig Piig - One Way Ticket
+- JAWNY - Honeypie
+- Glass Animals - Wonderful Nothing
+- PONY - Haunted House (Remix)
+- Maribou State - All I Need
+- Ellena - Searching
+- Tim Legend - When the World Ended
+- Incognito - Need To Know
+
+## Jan 14, 2025 - Bruce
+
+- Creams - Need To Talk - Kordz Remix
+- Patio - Routine
+- Little Dragon - Push
+- JW Francis - Orbit
+- Fred again.. - just stand there
+- Toro y Moi - Heaven
+- Tourist - +1
+- Biig Piig - Switch
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Borough Council - Strobe Lights
+- Parquet Courts - Watching Strangers Smile
+- Archers Of Loaf - Screaming Undercover
+- Car Seat Headrest - Not What I Needed
+- knitting - Heaven
+- DAIISTAR - Clear
+- Kim Deal - A Good Time Pushed
+- Sunsick Daisy - Hideaway
+- Automatic - Too Much Money
+- Yard Act - Petroleum
+- Crows - Healing
+- Kratzen - Nichts und alles
+- Naxatras - Spacekeeper
+- Waving Blue - Break my heart
+- Staring Problem - Fortitude
+- Bloom Effect - Year Zero
+- Yawners - 1 de enero
+- The Kinks - Big Sky - Mono Version
+- Public Image Ltd. - The Order Of Death
+- Television - 1880 Or So
+- Galaxie 500 - See Through Glasses
+- Mission Of Burma - Fame And Fortune
+- Blondie - Kung Fu Girls - 2001 Digital Remaster
+- Lutalo - I Figured
+- Skeleten - Walking On Your Name
+- Bent - Invisible Pedestrian
+- A Tribe Called Quest - I Left My Wallet in El Segundo
+- Cool Company - Floatin'
+- SBTRKT - OUTSPOKEN
+- Craft Spells - After the Moment
+- New Pagans - Harbour
+- bdrmm - John on the Ceiling
+- bby - hotline
+- Carsick Cars - You Can Listen, You Can Talk
+- The Diodes - Tired of Waking Up Tired
+- The Banned - You Dirty Rat
+
+## Jan 7, 2025 - Bruce
+
+- Orchestra Of Spheres - Anklung Song
+- The Moth & The Flame - The New Great Depression
+- Ora the Molecule - Løveskatt
+- Charlie Houston - Slut For Excel
+- NEIL FRANCES - dancing
+- Delachute - Disguise
+- Mos Def - May-December
+- Biig Piig - Decimal
+- Jimothy Lacoste - Night
+- KuleeAngee - Animated Love
+- Ecca Vandal - THEN THERE'S ONE
+- Shai Nowell - Touch Me
+- Pell - Flight
+- SHYY BEATS - Beautiful
+- Little Simz - Hello, Hi
+- Greentea Peng - One Foot
+- Kisses - Friday Night
+- Everything Is Recorded - Losing You
+- Skeleten - Bodys Chorus
+- bdrmm - Be Careful
+- Reptaliens - Listening
+- Cautious Clay - Cold War
+- Tricky - Brand New You're Retro - Leftfield Remix
+- R. Missing - All Alone With Seas
+- Jonathan Bree - Destiny
+- ENOLA - Looking Back
+- bby - Mush
+- Die Antwoord - UGLY BOY - Instrumental
+- Abby Sage - High Five
+- Isaw - I Wander
+- Earth Girl Helen Brown - Feed Me
+- Hachiku - Tell Your Friends You Love Them
+- E.VAX - New Words
+- Craft Spells - Our Park By Night
+- HighSchool - De Facto
+- Saya Gray - H.B.W
+- Bayonne - Right Thing
+- Cool Company - Habit
+- Lala Lala - Siren 042
+- Maribou State - Feel Good (feat. Khruangbin)
+- EKKSTACY - i walk this earth all by myself
+- Real Lies - Loverboy
+- Canty - Mirrorball
+- Blonde Redhead - 23
+- Agar Agar - It's Over
+- Tim Legend - When the World Ended
+
+## Dec 31, 2024 - Bruce
+
+- Fred again.. - glow
+- Caribou - Broke My Heart
+- Jamie xx - All You Children
+- Yaeji - booboo
+- Champion/Four Tet/Skrillex - Talk To Me feat. Naisha
+- Leonard Bernstein - Rhapsody In Blue
+- Jane Weaver - Perfect Storm
+- Kim Deal - Crystal Breath
+- Trashgirl - So Good
+- Motrik - Elektrøn
+- Psymon Spine - Milk
+- Gustaf - Starting and Staring
+- Sunflower Bean - Teach Me To Be Bad
+- Crows - Vision Of Me
+- Glimmer - Homesick
+- Grazia - Cheap
+- A Place To Bury Strangers - Plastic Future
+- Winston Hightower - Hip Swayer
+- Starflyer 59 - 909
+- Best Bets - Monster
+- Mary Timony - No Thirds
+- Goat Girl - ride around
+- Lupo Citta - Rust Belt River
+- BODEGA - Tarkovski
+- Jetstream Pony - Captain Palisade
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Abby Sage - Phantom Arm
+- 22º Halo - Ivy
+- Nilüfer Yanya - Wingspan
+- Toro y Moi - Madonna
+- Yukimi - Break Me Down
+- Dummy - Nine Clean Nails
+- Tacoblaster - I Love You Too Much To Live With You
+- YACHT - Finger In Your Eye
+- Yard Act - Dream Job
+- Billiam - Animation Cel
+- Hinds - Boom Boom Back
+- Lava La Rue - LOVEBITES
+- Beaks - White Lies
+- bar italia - The only conscious being in the universe
+- Hockey Dad - Wreck & Ruin
+- Telenova - Discothèque Inside My Head
+- Mount Kimbie - A Figure In The Surf
+
+## Dec 24, 2024 - Ashley Stancil
+
+- Mindchatter - Cash
+- NewDad - Angel
+- Bolis Pupul - Ma Tau Wai Road (with Salah Pupul)
+- Warpaint - Common Blue
+- Romare - Rising Sun
+- Mathiew Herkowitz - Bach À La Jazz - Jazz Bach
+- Kim Gordon - The Candy House
+- Paris Paloma - LABOUR - the cacophony
+- Shabazz Palaces - Myths Of The Occult
+- Peaking Lights - So Far Away From Home
+- Yard Act - Dream Job
+- Mount Kimbie - Dumb Guitar
+- Loukeman - Baby You're A Star
+- BEA1991 - SCREAKER!
+- Hana Vu - Care
+- Childish Gambino - Algorhythm
+- Ela Minus - COMBAT
+- Nightmares On Wax - Les Nuits - Hip Hop Reprise
+- St. Vincent - Big Time Nothing
+- Billie Eilish - LUNCH
+- R. Missing - Maryhead
+- gglum - Easy Fun
+- Desire - Dangerous Drug
+- Sunflower Bean - Shake
+- Kaeto - Don't Ask
+- Sad Night Dynamite - Wake Up, Pass Out
+- Doc Rhombus - Out of Patience
+- Closebye - Hammer of My Own
+- Leyya - Hundred Or More
+- Froogle - Fearless
+- Toro y Moi - Tuesday
+- Delachute - Nausia
+- Glass Animals - Wonderful Nothing
+- Four Tet - Loved
+- Jamie xx - All You Children
+- Mr. Gnome - Nothing and Everything
+- Caribou - Come Find Me
+- Oklou - family and friends
+- Bonobo - Rosewood
+- St. Vincent - Rattlesnake
+- Phantogram - It Wasn't Meant To Be
+- annie hamilton - slut era
+- Porridge Radio - God Of Everything Else
+- Sorry - Waxwing
+- Junior Varsity - Cross The Street
+- Freak Slug - Spells
+- Dog Race - The Leader
+- untitled (halo) - blunt subconscious
+- TENDER - cutting grass
+- LCD Soundsystem - x-ray eyes - extended trash can dub
+
+## Dec 17, 2024 - Bruce
+
+- Gustaf - What Does it Mean
+- Les Breastfeeders - Vivre et exister
+- Healees - Still OK
+- Jane Weaver - Is Metal
+- Fazerdaze - In Blue
+- Fred again.. - fear less
+- Jetstream Pony - Shark Tail
+- Marry Cherry - New Direction
+- Moin - Guess It's Wrecked
+- DAIISTAR - Parallel - Immersion Remix
+- Lip Filler - Tricky
+- Motrik - Hazel Hall
+- Amen Dunes - Italy Pop Punk
+- Amen Dunes - Boys
+- Ciara Lea - FEEL IT
+- Peaking Lights - Color In The Sky
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Mandrake Handshake - The Change and the Changing
+- Toro y Moi - Smoke
+- Nilüfer Yanya - Call It Love - Edit
+- Rahill - Sun
+- Sampha - Spirit 2.0
+- Major Lazer - Where's The Daddy?
+- Metronomy - Nice Town - Original
+- Pond - (I'm) Stung
+- Guided By Voices - Show Me the Castle
+- Superchunk - Fire in the Western World
+- SACRED PAWS - The Conversation
+- Canadian Brass - Here We Come A Wassailing
+- Astrid Sonne - Boost
+- Caribou - Honey
+- Kiasmos - Sailed
+- Bonobo - Expander
+- Carlo Onda - Temptation (Plague Pits Remix)
+- Bnny - Screaming, Dreaming
+- Corridor - Mon Argent
+- Habibi - Losing Control
+- Psymon Spine - Be the Worm
+- Silverbacks - Selling Shovels
+- Soccer Mommy - Driver
+- Mary Timony - Dominoes
+
+## Dec 10, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- LCD Soundsystem - x-ray eyes - extended trash can dub
+- Slothrust - Rotten Pumpkin
+- DARKSIDE - Graucha Max
+- Peaking Lights - Color In The Sky
+- The Buttress - Brutus (Instrumental)
+- PJ Harvey - Love Will Tear Us Apart
+- Hazel English - Summer Nights
+- Ela Minus - UPWARDS
+- The Go! Team - Ladyflash (Monster Rally Remix)
+- TV Girl - Fauxllennium
+- TV Girl - Butterflies
+- TV Girl - Take a Trip
+- Canadian Brass - Here We Come A Wassailing
+- Mathiew Herkowitz - Bach À La Jazz - Jazz Bach
+- Maz - Conundrums
+- untitled (halo) - that's honey
+- untitled (halo) - blunt subconscious
+- Gorillaz - Gorillaz - Gorillaz 20 Mix
+- untitled (halo) - sKill isSue
+- The Avalanches - Electricity - Harvey's Nightclub Re-Edit
+- Hot Chip - Cat Burglar
+- Devereaux - Bizboz
+- Jamie xx - Waited All Night
+- System Olympia - Shy Shy
+- Max Mignot - Run To Your Moma
+- Night Tapes - Humans
+- Kevin Morby - Harlem River After Hours Dub (Peaking Lights Remix)
+- PJ Harvey - Sheela-Na-Gig
+- Father John Misty - I Guess Time Just Makes Fools of Us All
+- TENDER - cutting grass
+- TENDER - daydreamers
+- TENDER - go steady
+- Goat Girl - gossip
+- Milk & Bone - FORGONE
+- Sweeping Promises - Eraser
+- Joey Valence - Hooligang
+- Aili - Oyasumi
+- Sorry - Starstruck
+- Kenny Segal - Down \[dub\]
+- DIIV - Raining On Your Pillow - Daniel Avery Remix
+- Swim Deep - Very Heaven
+- Tim Legend - When the World Ended
+
+## Dec 3, 2024 - Bruce
+
+- Goat - Goatbrain - Radio Edit
+- Trashgirl - So Good
+- Freak Slug - Hello
+- Psymon Spine - Be the Worm
+- Cherry Glazerr - Ohio
+- Beaks - The unreliable narrator
+- Creams - Need To Talk - Kordz Remix
+- Kiasmos - Burst
+- yaeji - passionfruit
+- Fred again.. - glow
+- Cassie and Maggie - Carol of the Bells Medley
+- Panda Bear - Defense
+- Fazerdaze - City Glitter
+- Mary Timony - Summer
+- Throwing Muses - Drugstore Drastic
+- Jane Weaver - Is Metal
+- Yukimi - Break Me Down
+- Sun Urchins - Deep Dive
+- Toro Y Moi - Half Dome
+- Hoorsees - Artschool ([Download](https://music.apple.com/us/album/artschool/1712170153?i=1712170586&uo=4))
+- New Candys - Silver Eyes Arise
+- New Candys - Tempera
+- Kratzen - Vielleicht
+- Healees - Waterslide
+- Martial Arts - Defector
+- The Laughing Chimes - A Promise To Keep
+- The Sound - Unwritten Law
+- The Ergs - Hey Jealousy
+- The Residents - The Booker Tease
+- Galaxie 500 - Crazy
+- The Brian Jonestown Massacre - Don't Look At Me
+- Otha - Club 20
+- Poppy - Girls In Bikinis
+- A Tribe Called Quest - Oh My God (feat. Busta Rhymes)
+- bar italia - miracle crush
+- jennylee - Tickles
+- Tombstones in Their Eyes - In Your Eyes
+- SACRED PAWS - Brush Your Hair
+- Starcleaner Reunion - Moss on my Brick Wall
+- Film School - Is This A Hotel?
+- Momma - Bang Bang
+
+## Nov 26, 2024 - Bruce
+
+- Biig Piig - Switch
+- Jamie xx - Waited All Night
+- Yaeji - booboo
+- Junior Varsity - Do You Really Like Me?
+- Psymon Spine - A Day Is A Long Time
+- Pond - Neon River
+- Phantogram - Attaway
+- Les Breastfeeders - Les pieds chez toi
+- We Are Wolves - Attention
+- Corridor - Phase IV
+- Palm Ghosts - Through The Grove
+- Wussy - Inhaler
+- 93MillionMilesFromTheSun - Sleep
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Amen Dunes - Rugby Child
+- Ducks Ltd. - Grim Symmetry
+- Mondaze - Son of the Rambling Dawn
+- Beacon - Ostrich
+- E.Vax - The Process of Leaving
+- Toro y Moi - Heaven
+- Homer - Rollin'
+- Miso Extra - Great Taste
+- Rahill - Sun
+- TOKiMONSTA - On Sum
+- SBTRKT - BET YOU NEVER
+- Champion/Four Tet/Skrillex - Talk To Me feat. Naisha
+- Moon Boots - Come Back Around - Mixed
+- The Jon Spencer Blues Explosion - Greyhound
+- Barcelona - Why Do You Have so Much Fun Without Me?
+- Modest Mouse - Convenient Parking
+- Mission Of Burma - That's When I Reach For My Revolver
+- The Smithereens - Blood And Roses
+- The B-52's - Quiche Lorraine
+- Kim Deal - Crystal Breath
+- Kim Deal - Disobedience
+- Kim Deal - Bats In The Afternoon Sky
+- Kim Deal - A Good Time Pushed
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- TRAAMS - Two Sides
+- Scruffy The Cat - Mybabyshe'sallright
+- Wire - Ex Lion Tamer - 2006 Remastered Version
+- Oral Habit - Music Man
+- La Sécurité - Try Again
+- Fazerdaze - Distorted Dreams
+- Aziya - crush (tom verlaine)
+
+## Nov 19, 2024 - Ashley Stancil
+
+- The Black Keys - Sin City
+- MEMORIALS - Lamplighter
+- clipping. - Keep Pushing
+- Du Blonde - Metal Detector
+- Silverbacks - Something I Know
+- Screaming Females - Ripe
+- Screaming Females - Glass House
+- Screaming Females - I'll Make You Sorry
+- Burning Desire - Swallow The World
+- Screaming Females - Brass Bell
+- Jack White - You Got Me Searching
+- Miso Extra - Good Kisses feat. Metronomy
+- J Dilla aka Jay Dee - Body Movin'
+- Screaming Females - On My Radio
+- Red Hot Org - Get Me Away From Here, I'm Dying
+- Deep Sea Diver - Stockholm Syndrome
+- Gus Dapperton - Everything She Wants
+- Lucius - Take A Picture
+- Mos Def - May-December
+- FC Kahuna - Hayling (Sfa Dunk! Dunk! Dunk! Remix)
+- Aziya - party's over
+- Creams - Need To Talk - Kordz Remix
+- E.VAX - What About You
+- Junior Varsity - Cross The Street
+- Junior Varsity - New York
+- Junior Varsity - Little Luck
+- E.VAX - New Words
+- FKA twigs & Koreless - Drums of Death
+- Georgia Gets By - Madeline
+- Freak Slug - Ya Ready
+- Freak Slug - Sexy Lemon
+- Freak Slug - Spells
+- Freak Slug - Piece Of Cake
+- Sego - MOM
+- Caroline Says - Faded and Golden
+- Jackie Hayes - beauty
+- Nilüfer Yanya - Mutations - Empress Of Remix
+- Winn Winn - No Candy
+- We Are Wolves - Seul au cinéma
+- Homer - Racecar Driver
+- Sneaks - Future
+- Jesper Munk - Tiny Heart
+- Tiny Deaths - Us
+- Katie Gavin - As Good As It Gets
+- Tim Legend - When the World Ended
+- Ellena - Searching
+
+## Nov 12, 2024 - Ashley Stancil
+
+- Lala Lala - I Get Cut
+- 박혜진(Park Hye Jin) - Y DON'T U (Feat. Clams Casino, Take A Daytrip)
+- Still Corners - The Creeps
+- The Avalanches - Electricity
+- Dog Race - The Leader
+- U.S. Girls - Pearly Gates
+- Maribou State - Bloom
+- Florence + The Machine - Rabbit Heart (Raise It Up)
+- Yves Tumor - Echolalia
+- Thao & The Get Down Stay Down - Temple
+- TTSSFU - Studio 54
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- Pip Blom - Get Back - Maximum Security Remix
+- Daffodils - Where Do You Go
+- Youth Lagoon - Cannons
+- V - Avventura
+- Sylvan Esso - H.S.K.T. - Hercules & Love Affair's Bleep's And Vox Mix
+- Big Joanie - Fall Asleep
+- Vanishing Twin - Afternoon X
+- Mecca Normal - Ribbon
+- Moon Duo - Stars Are the Light
+- Die Antwoord - UGLY BOY - Instrumental
+- Deap Vally - Baby I Call Hell
+- J Lloyd - If I Fall Under
+- Safe Mind - 6' Pole
+- Miso Extra - 1013
+- E.VAX - New Words
+- Sudan Archives - #513
+- Suzi Wu - Taken Care Of
+- Knife Wife - Dreamland
+- Psychemagik - Mink & Shoes Feat. Navid Izadi - Original Mix
+- Porridge Radio - 7 Seconds
+- Radkey - St. Elwood
+- Pixies - I Bleed
+- Vicky Sometani - known by you
+- Petite Noir - Blurry
+- bar italia - Nurse!
+- Thelonious Monk - Stuffy Turkey
+- KUNZITE - SATURN
+- Sneaks - The Way It Goes
+- The Knife - Heartbeats
+- Cool Company - Habit
+- TOKiMONSTA - Corazón / Death by Disco Pt 2
+- Grace Ives - Mirror
+- TT - The Dream
+- Tim Legend - When the World Ended
+
+## Nov 5, 2024 - Bruce
+
+- Latroit - Fate Or Faith - Chill Edit
+- Automatic - Skyscraper (GUM & Ginoli Remix)
+- Jamie xx - All You Children
+- Rahill - Fables
+- Danny Dwyer - System Overload
+- Courtney Barnett - Avant Gardener
+- Sunflower Bean - Come For Me
+- BODEGA - DOERS™
+- Panda Bear - Boys Latin
+- Laundromat - Slow Clap
+- Motrik - Hazel Hall
+- Bonobo - Cirrus
+- Nightmares on Wax - Da Feelin
+- Biig Piig - Favourite Girl
+- JW Francis - Mississippi
+- Toro y Moi - Smoke
+- Toro y Moi - Tuesday
+- Toro y Moi - Madonna
+- Twen - Infinite Sky
+- Cosmopaark - Pure Intention
+- Deeper - Bite
+- Kratzen - Reichtum
+- Magic Wands - Armour
+- Madder Rose - If I Drift Away
+- Astrid Sonne - Do you wanna - Fine & Molina Edit
+- Mary Timony - Dominoes
+- Lola Young - Conceited
+- Amen Dunes - Feel Nothing
+- LOBSTERBOMB - Run
+- Swiss Portrait - Worries
+- Little Dragon - Slugs of Love
+- Glimmer - So Numb
+- Interpol - Slow Hands
+- Snoozer - Behave
+- Sorry - Cigarette Packet
+- lovetempo - The Sun - Yuksek Remix
+
+## Oct 29, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Letting Up Despite Great Faults - Powder
+- Saya Gray - AA BOUQUET FOR YOUR 180 FACE
+- Mindchatter - Said & Done
+- Baby Berserk - Blush
+- CASTLEBEAT - Looking For Something
+- Camera Obscura - Baby Huey (Hard Times) - Demo
+- Mobb Deep - Dont Play Instrumental
+- Rubblebucket - Moving Without Touching
+- Rubblebucket - Rattlesnake
+- Rubblebucket - Go All The Way With Me
+- lonelyboy - home - lofi
+- Goat - Goatbrain - Radio Edit
+- Mark Farina - Dream Machine - DownTempo Mix
+- Sea Lemon - Crystals (feat. Benjamin Gibbard)
+- E.VAX - New Words
+- Only Real - Good Morning
+- Warpaint - Common Blue
+- spirit blue - desire machine
+- Samantha Crain - Dragonfly
+- E.VAX - What About You
+- Porridge Radio - A Hole In The Ground
+- Porridge Radio - God Of Everything Else
+- Porridge Radio - Sick Of The Blues
+- Aphex Twin - Ageispolis
+- Jack J - Wrong Again
+- Japanese Breakfast - Be Sweet
+- Elke - Enchanté
+- lovetempo - Maybe In Another Life
+- St. Vincent - Rattlesnake
+- Beacon - Feel Something
+- Nilüfer Yanya - Just A Western
+- Perfume Genius - Fool
+- Bon Iver - THINGS BEHIND THINGS BEHIND THINGS
+- Phantogram - It Wasn't Meant To Be
+- Phantogram - Feedback Invisible
+- Phantogram - Running Through Colors
+- Phantogram - Move In Silence
+- lonelyboy, 2Pac - ambitionz az a ridah - lofi
+- Biig Piig - Favourite Girl
+- Sorry - Waxwing
+- Freak Slug - Sexy Lemon
+- lonelyboy - singularity - lofi
+- Shigeto - Ready. Set. Flex.
+- Shigeto - The Punch!
+- Shigeto - Nothing Simple
+- Subculture Sage - Hooligan
+- Otha - Club 20
+- Snoozer - Love's Permission
+- KNEECAP - 3CAG
+- Ellena - Searching
+- Tim Legend - When the World Ended
+
+## Oct 22, 2024 - Bruce
+
+- Astrid Sonne - Boost
+- Nilüfer Yanya - Just A Western
+- Sega Bodega - Deer Teeth
+- Ela Minus - megapunk
+- La Femme - Sweet Babe
+- Motrik - Hazel Hall
+- Public Service Broadcasting - The Fun of It
+- Pond - America's Cup
+- Fazerdaze - Take It Slow
+- Telehealth - Bitter Melody
+- Automatic - New Beginning
+- Sunflower Bean - This Kind of Feeling
+- L7 - Shove - Remastered
+- St. Vincent - Rattlesnake
+- JW Francis - Orbit
+- Caribou - Come Find Me
+- La Sécurité - Detour
+- UV-TV - Only Kind Words
+- Shark Toys - Negativity
+- Office Dog - Nancy
+- Outer World - Forms of Knowing
+- Tacoblaster - Sex Drive
+- Librarians With Hickeys - No More Goodbyes
+- The Hard Quartet - Our Hometown Boy
+- Silverbacks - Something I Know
+- Slippers - XTC 1000
+- Smoke Bellow - Fall Fall
+- Wussy - The Great Divide
+- Helicon - Higher
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Temples - Day of Conquest
+- Temples - Ankh
+- Temples - Shelter Song - S.L.P. Remix
+- Shonen Knife - Parrott Polynesia
+- The Soft Boys - Kingdom of Love
+- Pylon - Volume - Remastered
+- Gary Numan - Films
+- Bauhaus - Ziggy Stardust
+- Beat Happening - Indian Summer
+- Box Elders - Hole in My Head
+- Rubblebucket - Boomerang
+- Sharp Pins - Every Time I Hear
+- Men I Trust - Billie Toppy
+
+## Oct 15, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Agar Agar - The visit
+- Prom - Shadows
+- Casiokids - Brunsniggelen
+- Nilüfer Yanya - Ready for Sun (touch)
+- Mobb Deep - Dont Play Instrumental (Bonus Track)
+- Caribou - Come Find Me
+- Caribou - Climbing
+- Caribou - Got To Change
+- E.VAX - Karst
+- The Black Keys - Mi Tormenta (feat. DannyLux)
+- Vlossom - Burn3r
+- Goldie Boutilier - The Actress
+- Oklou - family and friends
+- lonelyboy - filter - lofi
+- Biig Piig - Decimal
+- Sego - Shame
+- Bicep - Just
+- Suzanne Sheer - Two Graves
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- Freak Slug - Spells
+- annie hamilton - slut era
+- Cecile Believe - Blink Twice
+- Aphex Twin - Ageispolis
+- Sunflower Bean - Serial Killer
+- Sega Bodega - Teenage Dirtbag
+- Ela Minus - BROKEN
+- Franc Moody - Going Through the Motions
+- Saint Jude - Boys Choir
+- Cutouts - Cowgirl
+- E.VAX - What About You
+- Vundabar - Life Is A Movie
+- Hot Chip - I Feel Better
+- Jake & Spike Music - Nature & Beats 29 Ocean Waves
+- ZuluEngine Composer - Phoenix
+- The Kills - Doing It To Death
+- Cassius - Action
+- Du Blonde - I'm Glad That We Broke Up
+- Billie Eilish - I Didn't Change My Number
+- Mos Def - May-December
+- Hank - DYLM
+- Calalloo - Vicious Circle
+- La Femme - Venus
+- R-Lley - Sunrise
+- YACHT - Wake Me Up
+- LosDaSavage - Birkin
+- SELL EVERYTHING - WEEDKILLER
+- Half Waif - Big Dipper
+- Ellena - Searching
+
+## Oct 8, 2024 - Bruce
+
+- Sans Soucis - All Over This Party
+- Goat - Goatbrain - Radio Edit
+- Lande Hekt - Cut My Hair
+- Soccer Mommy - Driver
+- DAIISTAR - Say It To Me
+- Motrik - Elektrøn
+- Yard Act - The Trench Coat Museum
+- Tacoblaster - I Love You Too Much To Live With You
+- St. Vincent - Rattlesnake
+- Chappell Roan - Good Hurt
+- Astrid Sonne - Give my all - Blood Orange Edit
+- Biig Piig - 4AM
+- Porches - Joker
+- Dreamend - Magnesium Light
+- JW Francis - Mississippi
+- Koteri - Karnaby
+- Tess Parks - California's Dreaming
+- Gum Country - I Don't Stay Up
+- PERSONA 749 - stereo girl
+- Habibi - Losing Control
+- Habibi - On The Road
+- Healees - Waterslide
+- Best Bets - Pensacola
+- LAKE - Accidentally In Love
+- Ex-Vöid - Swansea
+- SPRINTS - Feast
+- Crows - Is It Better?
+- Wussy - Cellar Door
+- Frankie and the Witch Fingers - Bonehead
+- Palm Ghosts - This Side Of Heaven
+- Models - Hold On
+- Echo And The Bunnymen - Do It Clean
+- Le Tigre - Get Off the Internet
+- Divinyls - Science Fiction
+- Pixies - Here Comes Your Man
+- Fred again.. - i adore u
+- MADMADMAD - Do You
+- Lutalo - Ganon
+- Aluminum - Behind My Mouth
+- Jetstream Pony - Into the Sea
+- Opposite Sex - Hamish and Chips
+
+## Oct 1, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- A Place To Bury Strangers - Bad Idea
+- Sunflower Bean - Lucky Number
+- SBTRKT - ALL THE TIME
+- Junior Varsity - Cross The Street
+- Mindchatter - Corporate Shakespeare
+- Cold Cave - Hourglass
+- Labyrinth Ear - Navy Light
+- Bodysync - Back Of My Mind
+- Sensible Shoes and Friends - Funky Dust
+- Thee Headcoatees - Ca Plane Pour Moi
+- Lana Del Rey - Doin' Time
+- Ariel Pink - Baby
+- Agness - wonderwall - lofi
+- Blue Hawaii - Feelin' Celebrated
+- St. Vincent - Rattlesnake
+- Mr. Gnome - Fader
+- Mr. Gnome - The Importance of Being Cool
+- Mr. Gnome - Nothing and Everything
+- Kisses - Text Me via Excel
+- Froogle - Fearless
+- Paul Spring - Losin Control
+- Class Actress - Journal of Ardency
+- Biig Piig - 4AM
+- Love Spells - Dope Sick
+- Justice - Afterimage
+- E.VAX - What About You
+- Kaeto - DISTANCE
+- Sad Night Dynamite - Wake Up, Pass Out
+- MC Lyte - Kick Back Relax
+- Miso Extra - 1013
+- Swim Deep - How Many Love Songs Have Died In Vegas?
+- E.VAX - Koko
+- Jamie xx - All You Children
+- Jamie xx - Waited All Night
+- Jamie xx - Baddy On The Floor
+- Jamie xx - Still Summer
+- girl in red - we fell in love in october
+- Phantogram - It Wasn't Meant To Be
+- Vundabar - I Got Cracked - Yot Club Version
+- Mos Def - May-December
+- The Kills - New York
+- Baby's Berserk - Accessories
+- Noble Son - girls!
+- Father John Misty - I Guess Time Just Makes Fools of Us All
+- Ellena - Searching
+
+## Sep 24, 2024 - Bruce
+
+- Appliance - Ex4
+- Sunflower Bean - Teach Me To Be Bad
+- La Sécurité - Le Kick
+- Psymon Spine - Milk
+- Hinds - The Bed, The Room, The Rain and You
+- L7 - Monster
+- yaeji - raingurl
+- Caribou - Honey
+- Automatic - Signal (JooJoo Remix)
+- Aphex Twin - 180db_ \[130\]
+- Mellie - Flaw
+- Borough Council - Prescribed
+- Public Service Broadcasting - Spitfire
+- Gustaf - I Won
+- Beach Vacation - Stuck Here
+- Nilüfer Yanya - Call It Love - Edit
+- Toro y Moi - Madonna
+- Fazerdaze - Cherry Pie
+- Still Corners - The Dream
+- The Guy Hamper Trio - The First Creature is Jealousy
+- The Veras - Ladies First
+- Brian Damage - Things Get Ugly
+- Les Breastfeeders - Vivre et exister
+- Soft Kill - Roseland
+- Temples - Day of Conquest
+- The Beatpack - Wednesday's Calling
+- Shellac - WSOD
+- Brief Candles - Murky
+- flu flu - Momo
+- Nine Inch Nails - Sin
+- Peter Murphy - Deep Ocean Vast Sea
+- The Wombats - Let's Dance To Joy Division
+- Joy Division - She's Lost Control - 2007 Remastered Version
+- Talking Heads - Uh-Oh, Love Comes to Town - 2005 Remaster
+- Yoo Doo Right - Spirit's Heavy, But Not Overthrown, Part 2
+- Tacoblaster - Shitty Job
+- Waves Crashing - Comatose
+- Jockstrap - Greatest Hits
+- Pond - Sweep Me Off My Feet
+- Dry Cleaning - Magic of Meghan
+- Shadow Show - Your Fantasy
+- SCARLET - BITEFOOT.
+
+## Sep 17, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Radkey - Cat & Mouse
+- Porches - Bread Believer
+- Jungle - Let's Go Back
+- Mindchatter - Here I Go Again
+- L7 - Pretend We're Dead
+- Sans Soucis - Visible
+- 2Pac - california love (remix) (lofi)
+- Ty Segall - Every 1's a Winner
+- Chromatics - Girls Just Wanna Have Some
+- Delvon Lamarr Organ Trio - Careless Whisper
+- SEES00000 - RAL2222
+- Nilüfer Yanya - Just A Western - Edit
+- Generationals - Put a Light On
+- Delachute - Nausia
+- Leon Bridges - Laredo
+- Toro y Moi - Tuesday
+- Toro y Moi - Undercurrent
+- Toro y Moi - Heaven
+- Toro y Moi - Smoke
+- Mos Def - May-December
+- Froogle - Way You Move
+- Mazzy Star - Be My Angel
+- Jiggyvango - Brighter Days
+- Bronski Beat - Smalltown Boy (feat. Perfume Genius)
+- Koteri - Fortune Green
+- Lana Del Rey - Pretty When You Cry
+- YACHT - Wake Me Up
+- B Spinz - New York State Of Mind 2021
+- 10k Jayy - Trap Phone
+- YACHT - We’re Blowing Out (feat. Jennifer Vanilla)
+- YACHT - Shut Up
+- Lucius - Old Tape (feat. Adam Granduciel)
+- Glass Animals - Wonderful Nothing
+- Glass Animals - A Tear in Space (Airlock)
+- Glass Animals - On the Run
+- Khruangbin - Todavía Viva
+- Bailey Talamasina - PSILOVYBIN
+- Skeleten - Deep Scene
+- Tamino - Cigar
+- Fred again.. - just stand there
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- SCARLET - howemptyofmetobesofullofyou
+- La Femme - Clover Paradise
+- ANMLPLNET - All the Butterflies
+- Upupayāma - Moon Needs The Owl
+- Ela Minus - COMBAT
+- Ellena - Searching
+- Tim Legend - When the World Ended
+
+## Sep 10, 2024 - Bruce
+
+- Automatic - Calling It (Peaking Lights Disco Rerub)
+- The Low Frequency In Stereo - Axes ([Download](https://music.apple.com/us/album/axes/260733523?i=260734797&uo=4))
+- Barcelona - West Coast Radio
+- Superchunk - The First Part
+- Jets To Brazil - Chinatown
+- Money Mark - Push The Button
+- Kid Koala - Stompin' at Le Savoi
+- Coldcut - True Skool (feat. Roots Manuva)
+- Sampha - Satellite Business 2.0
+- Caribou - Can't Do Without You
+- SBTRKT - OUTSPOKEN
+- Bonobo - Expander
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- The Epoxies - Synthesized
+- Patio - Boy Scout
+- Mount Kimbie - Fishbrain
+- Wipers - So Young
+- Borough Council - Strobe Lights
+- Abstract Crimewave - Flyga Fram
+- The Guy Hamper Trio - Dog Jaw Woman
+- Office Dog - Intact
+- The Downhauls - The Tower
+- Mo Dotti - lucky boy
+- Tacoblaster - Sunglasses
+- The Bug Club - Lonsdale Slipons ([Download](https://music.apple.com/us/album/lonsdale-slipons/1749665294?i=1749665695&uo=4))
+- Dog Day - I Messed It Up
+- Arcwelder - All Mixed Together
+- The Smashing Pumpkins - Snail - Remastered 2011
+- Morphine - Buena
+- Sonic Youth - Kool Thing
+- Fugazi - Waiting Room
+- Public Image Ltd. - Seattle
+- Romeo Void - Never Say Never - Single Version
+- The Wombats - Moving to New York
+- Yot Club - Japan
+- Froogle - Three More Wishes
+- TV Girl - Cigarettes out the Window
+- Du Blonde - Blame
+- Leyya - Hundred Or More
+- Aphex Twin - Pulsewidth
+- Jamie xx - Treat Each Other Right
+
+## Sep 3, 2024 - Ashley Stancil
+
+- Royal Blood - Lights Out
+- Caribou - Come Find Me
+- Still Corners - Far Rider
+- Bonobo - Expander
+- Closebye - Hammer of My Own
+- Desire - Don't Call
+- The Cleaners From Venus - I Can't Stop Holding On
+- Kim Deal - Crystal Breath
+- Kim Gordon - The Candy House
+- The Cliffords - Sleeping with Ghosts
+- Fever Ray - Kandy
+- Peaking Lights - So Far Away From Home
+- Lorde - Tennis Court
+- Leyya - Superego
+- Leyya - I've Been Down
+- Leyya - Song For Everyday
+- Leyya - I Don't Hug So Well
+- Aphex Twin - Ageispolis
+- Jamie xx - All You Children
+- Jamie xx - Dafodil
+- Domenique Dumont - Deux Paradis
+- Stephen Pastel - We Have Sex
+- Froogle - Come Take A Ride
+- Yot Club - down bad - fanclubwallet, preloved Remix
+- Doc Rhombus - Out of Patience
+- The Holydrug Couple - The Snail
+- Chet Faker - No Diggity
+- Sega Bodega - Fade Into You
+- Slothrust - Pony (Instrumental)
+- Herb Alpert & The Tijuana Brass - Love Potion No. 9
+- Sunflower Bean - Teach Me To Be Bad
+- Patrick Holland - Left At The Table
+- Portraits Of Tracy - The Party
+- Trentemøller - Dreamweavers
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- TV Girl - Take a Trip
+- Yaeji - Drink I’m Sippin On
+- School Of Seven Bells - Iamundernodisguise - Vocal Mix I
+- Angel Haze - Moonrise Kingdom
+- Ellena - Searching
+
+## Aug 27, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- A Place To Bury Strangers - Keep Slipping Away
+- Psymon Spine - Jumprope
+- TOPS - Petals
+- La Sécurité - Anyway
+- Dale Crover - Spoiled Daisies
+- Moonchild Sanelly - Scrambled Eggs
+- Brijean - Roller Coaster
+- Rubblebucket - Moving Without Touching
+- Phantogram - Come Alive
+- Hazel English - Nine Stories
+- Hedwig And The Angry Inch - Tear Me Down
+- SBTRKT - OUTSPOKEN
+- Peaking Lights - Conga Blue - Vocal
+- Leon Bridges - Peaceful Place
+- Tour-Maubourg - Floating on Silence
+- NewDad - Angel
+- Reymour - On A Pulse
+- Nilüfer Yanya - Mutations
+- Bicep - Just
+- Du Blonde - TV Star
+- Blondshell - What's Fair
+- Slow Pulp - Slugs - yeule & Kin Leonn Remix
+- Die Antwoord - UGLY BOY - Instrumental
+- Mura Masa - We Are Making Out
+- Sad Night Dynamite - Wake Up, Pass Out
+- Jorge Ben Jor - Oba, Lá Vem Ela
+- Esbe - Darling - Remastered
+- Say She She - Forget Me Not
+- Kaeto - Don't Ask
+- Martha Rose - Come on Over
+- Generationals - In Green (feat. Sarah Quintana)
+- Machinedrum - Center Your Love
+- Sego - OH MY
+- Leyya - I Don't Hug So Well
+- obli - Change
+- Jack White - Old Scratch Blues
+- Desire - Under Your Spell
+- LUCI - 11:11
+- Sleater-Kinney - Hurry On Home
+- SPIRIT OF THE BEEHIVE - 1/500
+- Jam City - Do It
+- Wombo - RVW
+- topparr - Outro
+- Mr. Gnome - Mind's Gone
+- Ellena - Searching
+- Tim Legend - When the World Ended
+
+## Aug 20, 2024 - Bruce
+
+- Sunflower Bean - Come On
+- bar italia - skylinny
+- Los Campesinos! - kms
+- Barcelona - Studio Hair Gel
+- Jetstream Pony - Trapped in Amber
+- Courtney Barnett - Elevator Operator
+- Weezer - Surf Wax America
+- Al Stewart - Merlin's Time
+- Little Dragon - Slugs of Love
+- Lip Filler - Haircut
+- Hinds - The Bed, The Room, The Rain and You
+- Bnny - Screaming, Dreaming
+- Hockey Dad - Wreck & Ruin
+- Patio - New Reality
+- Solids - Blank Stare
+- The Rogers Sisters - Never Learn To Cry
+- Eugene Blacknell - The Trip
+- Lime Garden - Clockwork
+- MAITA - happy with you
+- Divine Fits - Civilian Stripes
+- Silversun Pickups - Booksmart Devil
+- Grace Ives - Babyyy
+- Payfone - Coffee Machine
+- Kid Koala - "Was He Slow?" - Music From The Motion Picture Baby Driver
+- Lava La Rue - LOVEBITES
+- Cibo Matto - Beef Jerky
+- Money Mark - Robo Dancing
+- Buffalo Daughter - Socks, Drugs and Rock'n'roll
+- Nectar - Too Much
+- Peel Dream Magazine - Lie In the Gutter
+- Outer World - The Drum the Beat
+- knitting - Spirit Gum
+- Letting Up Despite Great Faults - Swirl
+- Telenova - Discothèque Inside My Head
+- Sml - Rubber Tree Dance
+- Silverbacks - Selling Shovels
+- Cults - Crybaby
+- Chimers - 3AM
+- The B-52's - Party Out Of Bounds
+- Shonen Knife - Ice Cream City
+- Le Tigre - Eau D'bedroom Dancing
+- The Sugarcubes - Delicious Demon
+- The Primitives - Way Behind Me
+- The Beths - Expert In A Dying Field
+- Wet Leg - Angelica
+- Automatic - Calling It
+- Deeper - Everynight
+- Pond - America's Cup
+
+## Aug 13, 2024 - Bruce
+
+- Sleaford Mods - So Trendy
+- Best Bets - Olympic Sprinter
+- Patio - Gold II
+- bar italia - The only conscious being in the universe
+- Allah-Las - Mulberry Jam - Peaking Lights Dub
+- Miss Grit - The End - mmph Remix
+- Toro y Moi - 5-11-15_outdated_hifi_v3
+- Caribou - Home
+- Machinedrum - H0N3Y
+- Lutalo - Ocean Swallows Him Whole
+- STRFKR - Together Forever
+- Christian Vieussens - Arc 96
+- Hedwig And The Angry Inch - Tear Me Down
+- Soccer Mommy - Lost
+- Kim Deal - Are You Mine?
+- Nilüfer Yanya - Call It Love - Edit
+- Beaks - The unreliable narrator
+- six string servant - Real Bad
+- Mary Timony - Summer
+- Skylar Gudasz - Mother's Daughter
+- King Krule - Whaleshark
+- 22º Halo - Bird Sanctuary
+- Painted Vein - Lay Down
+- Winston Hightower - TF
+- Starflyer 59 - 909
+- illuminati hotties - The L
+- Hiding Places - Actin' Ugly
+- Grazia - Speed Freak
+- Jetstream Pony - It's Fine
+- Slowdive - Star Roving
+- Ringo Deathstarr - Stare at the Sun
+- The Velvet Underground - I'll Be Your Mirror
+- Guided By Voices - I Am A Scientist (30th Anniversary Version)
+- The Godfathers - Birth, School, Work, Death
+- Gang Green - LDSB
+- Big Dipper - Ron Klaus Wrecked His House
+- Nathan Lane - Overture
+- Non Plus Temps - Continuous Hinge
+- Sunflower Bean - I Was Home
+- Elisa Ambrogio - Stopped Clocks
+- DAIISTAR - Tracemaker
+- MJ Lenderman - She's Leaving You
+- Courtney Barnett - Turning Green
+- Habibi - In The City
+- Goat - Under No Nation - Radio Edit
+- Magazine - Shot By Both Sides
+
+## Aug 6, 2024 - Ashley Stancil
+
+- Sunflower Bean - Shake
+- BIG SIS - The Most Important Banger (Of Our Lives)
+- Dry Cleaning - Dog Proposal
+- R. Missing - Maryhead
+- Die Antwoord - UGLY BOY - Instrumental
+- Aphex Twin - Ageispolis
+- Goat - Ouroboros (Radio Edit)
+- Magdalena Bay - Image
+- The Dare - Perfume
+- Machinedrum - ORACLE
+- Acopia - Disengage
+- Franky Wah - Stolen Glances (feat. Låpsley)
+- Heartworms - Jacked
+- SBTRKT - CLASSIC THEME
+- gglum - Easy Fun
+- Mindchatter - Cash
+- Kiasmos - Bound
+- Mr. Gnome - Fader
+- Is Tropical - Crawl
+- Tanukichan - City Bus
+- lonelyboy - warriors - lofi
+- The Kills - List of Demands (Reparations)
+- Tkay Maidza - Where Is My Mind?
+- ANMLPLNET - Ride
+- Lava La Rue - Better ft. Cuco
+- Lava La Rue - Aerial Head
+- Lava La Rue - Poison Cookie ft. AUDREY NUNA
+- J Dilla - So Far To Go feat. Common & D'Angelo
+- Childish Gambino - Real Love
+- Childish Gambino - Dadvocate
+- Childish Gambino - A Place Where Love Goes
+- Childish Gambino - Happy Survival
+- Deap Vally - Grunge Bond
+- Deerhoof - I Will Spite Survive
+- Santigold - Run the Road ([Download](https://music.apple.com/us/album/run-the-road/1669525510?i=1669525512&uo=4))
+- Milk & Bone - Vision. Colour.
+- Death Valley Girls - Breakthrough
+- KUNZITE - JUPITER
+- Khruangbin - Todavía Viva
+- jennylee - Tickles
+- Blonde Redhead - Snowman
+- Tim Legend - When the World Ended
+
+## Jul 30, 2024 - Bruce
+
+- Caribou - Silver
+- Nilüfer Yanya - the dealer
+- Miss Grit - Like You
+- Lava La Rue - Hi-Fidelity
+- YACHT - Psychic City - Classixx Remix
+- Ratboys - Space Blows
+- Dragged Up - Young Person's Guide to Going Backwards in the World
+- Toro y Moi - Tuesday
+- Automatic - Calling It
+- audiobooks - The English Manipulator
+- Main Era - Miracle Whip
+- Las Robertas - The Feel
+- Hedwig And The Angry Inch - Tear Me Down
+- The Chameleons - Where Are You?
+- The Folk Implosion - The Day You Died
+- Slumber Party - New Trouble
+- Galaxie 500 - Shout You Down
+- Billiam - Maid Dress
+- Best Bets - Monster
+- St. Vincent - Rattlesnake
+- SBTRKT - Wildfire (feat. Little Dragon)
+- Sampha - Only
+- The Internet - Ode To A Dream
+- Gold Panda - You
+- Peaness - How I'm Feeling (The Orielles Remix)
+- Bonobo - Heartbreak
+- Eugene Blacknell - The Trip
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Ultimate Painting - Ultimate Painting
+- Batbait - Babysteps
+- Warpaint - Disco//very
+- Flasher - Love Is Yours
+- Kratzen - Klug und kühl
+- Atlantics - One Last Night
+- The Nomads - Call off Your Dogs
+- Interpol - PDA
+- Peter Murphy - Cuts You Up
+- Artichoke - The Market of Farms
+- Viagra Boys - ADD
+- Toro y Moi - Magazine
+- Parquet Courts - Walking at a Downtown Pace
+
+## Jul 23, 2024 - Bruce
+
+- Nilüfer Yanya - Hey
+- BODEGA - Images
+- ESG - You Make No Sense
+- SBTRKT - VOLCA
+- Ice Cube - Check Yo Self - Edited
+- Metronomy - Nice Town - Original
+- Beaks - The unreliable narrator
+- Gang Of Four - Natural's Not In It
+- Negative Gears - Ants
+- swan•seas - frosted glass
+- Fazerdaze - Thick of the Honey
+- Pencil Legs - Morning Light
+- Peaking Lights - So Far Away From Home
+- Four Tet - 31 Bloom
+- Colin Francis - Workin On It
+- Crows - Bored
+- Lame Drivers - State of Mind
+- Los Campesinos! - kms
+- Stomp Talk Modstone - B.D. (Manic)
+- A Place To Bury Strangers - Disgust
+- What Are People For? - criminals r snoozing
+- Film School - Defending Ruins - A Place To Bury Strangers Remix
+- bar italia - Hi fiver
+- Glom - I Wanted the Real Thing
+- Mission Of Burma - Academy Fight Song
+- Patio - Gold II
+- The Linda Lindas - All In My Head
+- The Vovos - Ernie
+- The B-52's - Hero Worship
+- Motorbaby - So High
+- Iggy Pop - I'm a Conservative
+- David Bowie - Panic in Detroit - 2013 Remastered Version
+- The Sugarcubes - Motorcrash
+- Talking Heads - Don't Worry About the Government
+- Skinned Teen - Ex-Boyfriend Beat
+- Dry Cleaning - Her Hippo
+- Froth - On My Chest
+- Swervedriver - Duel - 2008 Remastered Version
+- Hazy Sour Cherry - Strange World
+- Swervedriver - Blowin' Cool
+- The Breeders - Invisible Man
+- Cola - At Pace
+- Bully - Days Move Slow
+- Miss Grit - Nothing's Wrong
+
+## Jul 16, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Ty Segall - Feel
+- Lip Filler - followup
+- Clothesline From Hell - Open Up!
+- Du Blonde - Blame
+- Gang Of Four - Damaged Goods
+- Curses - Elegant Death
+- Die Antwoord - UGLY BOY - Instrumental
+- Aphex Twin - Ageispolis
+- Gretel Hänlyn - It's The Future, Baby
+- Nation of Language - Spare Me the Decision
+- Lime Garden - Love Song
+- Abstract Crimewave - The Gambler
+- Musical Creations Karaoke - Show Off (Originally Performed by the Drowsy Chaperone) \[Instrumental Version\]
+- Teilz - Angel in the Darkness
+- Telenova - Teardrop - Telenoir Version
+- J Dilla - Body Movin'
+- Various Artists - White Horse
+- Bnny - Take That Back
+- Pavement - Summer Babe - Winter Version
+- Jane's Addiction - Jane Says
+- Toro y Moi - Heaven
+- Nilüfer Yanya - Like I Say (I runaway)
+- Kid Cudi - DREAMS I SEE
+- Melenas - 1986
+- Four Tet - Loved
+- John Maus - Hey Moon
+- Molly Nilsson - Excalibur
+- Molly Nilsson - The Communist Party
+- Molly Nilsson - The Beauty of the Duty
+- Four Tet - Loved
+- Johnny "Hammond" Smith - Y'all
+- Fishbone - Black Flowers - Single Version
+- Cults - Crybaby
+- The Jesus and Mary Chain - Just Like Honey
+- Farah - Anhedonia
+- Cocteau Twins - Lorelei
+- Rubblebucket - Rattlesnake
+- Peaking Lights - So Far Away From Home
+- Money Mark - Seven, Seven, Seven
+- June Tyson - Outer Spaceways Incorporated
+- Octembuary - The Endless Storm over Jupiter
+- Grace Ives - On The Ground
+- Glom - Glass
+- Labyrinth Ear - Snow White
+- 2Pac - california love (remix) (lofi)
+- Daft Punk - Emotion
+- Subculture Sage - 1=1=1
+- Ellena - Searching
+- Tim Legend - When the World Ended
+
+## Jul 9, 2024 - Ashley Stancil
+
+- Archers Of Loaf - Web in Front
+- SBTRKT - BACK ON
+- OHYUNG - Huele a Fraude
+- Lana Del Rey - West Coast
+- The Go! Team - Everyone's A V.I.P. To Someone
+- Yo La Tengo - From a Motel 6
+- Kim Gordon - ECRP
+- Blue Mena - Jewels
+- Eugene Blacknell - The Trip
+- ProSource Karaoke - Show Off (I Don't Wanna Show Off) \[In the Style of Drowsy Chaperone\] - Karaoke Version
+- Melenas - K2
+- Nilüfer Yanya - Method Actor
+- Caribou - Can't Do Without You
+- Juniore - Méditerranée
+- DARGZ - Lou's Tune
+- BALTHVS - Aguacero
+- Mr. Gnome - House of Circles
+- Mr. Gnome - Melted Rainbow
+- Mr. Gnome - Be Here Now
+- Mr. Gnome - Psychonaut
+- Mr. Gnome - Nothing and Everything
+- Childish Gambino - Algorhythm
+- Swim Deep - So Long, So Far (Marble-Bellied Baby)
+- Magic Shoppe - Coda
+- Joey Valence & Brae - NO HANDS (feat. Z-Trip)
+- Gina X Performance - Nice Mover
+- Nightmares On Wax - Les Nuits
+- Portugal. The Man - The Sun
+- They Are Gutting a Body of Water - whatever it takes
+- A Tribe Called Quest - Buggin' Out
+- SPIRIT OF THE BEEHIVE - LET THE VIRGIN DRIVE
+- Butter Bath - My Love
+- Khruangbin - Todavía Viva
+- Little Simz - Gorilla
+- Little Simz - Point and Kill
+- Little Simz - Mood Swings
+- Little Simz - I Ain't Feelin It
+- Little Simz - Far Away
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Hot Chip - Huarache Lights
+- King Krule - Time For Slurp
+- Kaeto - Don't Ask
+- LCD Soundsystem - Someone Great
+- Another Sky - The Cracks
+- Tim Legend - When the World Ended
+
+## Jul 2, 2024 - Bruce
+
+- Pan Amsterdam - Duck Wok
+- Baxter Dury - Crowded Rooms
+- Sleaford Mods - B.H.S.
+- Santigold - Run the Road ([Download](https://music.apple.com/us/album/run-the-road/1669525510?i=1669525512&uo=4))
+- M.I.A. - Time Traveller
+- Marlowe - Lost Arts
+- SBTRKT - Pharaohs
+- The Blessed Madonna - Happier (feat. Clementine Douglas)
+- Róisín Murphy - You Knew (Payfone Remix)
+- ProSource Karaoke - Show Off (I Don't Wanna Show Off) \[In the Style of Drowsy Chaperone\] - Karaoke Version
+- Lutalo - Ocean Swallows Him Whole
+- Fazerdaze - Come Apart
+- bar italia - Nurse!
+- Pond - Boys Don't Crash
+- Bottomless Pit - Winterwind
+- UV-TV - Back to Nowhere
+- Parquet Courts - Stoned and Starving
+- Goat Girl - ride around
+- Glimmer - Homesick
+- The Derevolutions - Automate Your Soul
+- Habibi - Do You Want Me Now
+- Bodega - How Did This Happen !?
+- Veruca Salt - Number One Blind
+- Liz Phair - Help Me Mary
+- The Donnas - Take It Off
+- Painted Vein - Lay Down
+- Chime School - Give Your Heart Away
+- Dog Party - White Walls
+- Pulse Park - Briars
+- The Stranglers - (Get A) Grip (On Yourself)
+- Unrest - Can't Sit Still
+- Public Image Ltd. - Public Image - 2005 Remastered Version
+- The Jam - In The City
+- Courtney Barnett - Turning Green
+- Lupo Citta - Gallup to El Paso
+- Corridor - Et Hop
+- Automatic - Strange Conversations
+- Gustaf - What Does it Mean
+- DAIISTAR - Star Starter
+- The Pushtwangers - BOYFRIEND
+- The Soundtrack Of Our Lives - The Ego Illusion
+
+## Jun 25, 2024 - Ashley Stancil
+
+- The Bacon Brothers - Dreams Of The San Joaquin
+- Anders Osborne - Reckless Heart
+- Tab Benoit - Gold On the Ceiling
+- Jesse Dayton - Baby's Long Gone
+- Chris Smither - Down in Thibodaux
+- M.I.A. - Bad Girls
+- Al Stewart - Merlin's Time
+- Ruth Moody - Comin' Round The Bend
+- Justin Townes Earle - Far from Me
+- Justin Townes Earle - Graceland
+- The Mavericks - A Guitar and a Bottle of Wine
+- The Mavericks - The Name of the Game
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Khruangbin - A Love International
+- Orchestra Of Spheres - Anklung Song
+- Gurriers - Approachable
+- Jamie xx - Life
+- A Place To Bury Strangers - Chasing Colors
+- Franky Wah - Stolen Glances (feat. Låpsley)
+- lonelyboy - i'm happy - lofi
+- Honeyblood - (I'd Rather Be) Anywhere But Here
+- youbet - Carsick
+- Deka Sul - Mezmer
+- Various Artists - Salmon - Original Mix
+- Bicep - Just
+- Nilüfer Yanya - Like I Say (I runaway)
+- Courtney Barnett - History Eraser
+- Fatima Yamaha - Dawn (Mixed)
+- Melenas - Bang
+- Toro y Moi - Tuesday
+- Medan creator music - love girl
+- Future Utopia - Your Love
+- Kaif khan - NO MORE
+- TurtleTyrant - Class
+- DJ RUDI LENTU - Dj sakura
+- Farhan Avrilianto - Ocean dark
+- TrippleX - Child Hood
+- I$RÆL DIE! - CITY
+- Otha - You're the Best
+- The Primitives - Spin-O-Rama
+- Nightmares On Wax - Les Nuits
+- Goat Girl - Country Sleaze
+- Goat Girl - motorway
+- Goat Girl - words fell out
+- Goat Girl - play it down
+- Goat Girl - tonight
+- Goat Girl - take it away
+- Goat Girl - sleep talk
+- cumgirl8 - quite like love
+- Sad Night Dynamite - Sugabby
+- SBTRKT - BET YOU NEVER
+- Swim Deep - Glitter
+- LonelyBoy - narcissistic cannibal - lofi
+- Thandii - Big Boys Don't Cry
+- Liz Lawrence - Big Machine
+- CMYK - Let Her Know
+- Kygo - Wait - Kygo Remix (2024 Edit)
+- Folk Implosion - Natural One
+- HONEYMOAN - Too Much
+- La Femme - Elle ne t'aime pas
+- Rubblebucket - Stella The Begonia
+- Paris Paloma - the fruits
+- Swapmeet - Ceiling Fan
+
+## Jun 18, 2024 - Bruce
+
+- Caribou - Broke My Heart
+- Toro Y Moi - Half Dome
+- Hinds - Boom Boom Back
+- Alice Russell - Gravity - Payfone Remix
+- PERSONA 749 - Let Em' Out
+- Beaks - I dropped the bottle
+- Corridor - Domino
+- The B-52's - 53 Miles West Of Venus
+- Eugene Blacknell - The Trip
+- Land Of The Loops - Multi-Family Garage Sale (Bargain-Bin Mix)
+- Automatic - On the Edge
+- Aluminum - Smile
+- French Toast - Protest Sign
+- The dB's - That Time Is Gone
+- Redd Kross - Born Innocent
+- Dead Horse One - Raindrops
+- Amen Dunes - Ian
+- bar italia - sounds like you had to be there
+- Nilüfer Yanya - Method Actor
+- Soccer Mommy - Lost
+- Pond - Neon River
+- Habibi - Do You Want Me Now
+- BODEGA - Territorial Call of the Female
+- The Courtneys - Lost Boys
+- Radiator Hospital - Cut Your Bangs
+- Ballboy - Donald In The Bushes With A Bag Of Glue
+- Temples - Shelter Song
+- Experimental Aircraft - Stellar
+- Jockstrap - Greatest Hits
+- Rahill - I Smile for E
+- Kid Cudi - All My Life
+- Panda Bear - Boys Latin
+- KAYTRANADA - Dance Dance Dance Dance
+- Biig Piig - Kerosene
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- sunnbrella - kiss on credit
+- illuminati hotties - Didn't (feat. Cavetown)
+- Sacred Shrines - Trail To Find
+- Female Gaze - Severance
+- Le Tigre - Eau D'bedroom Dancing
+- Bow Wow Wow - Do You Wanna Hold Me?
+- Shonen Knife - Miracles
+- PJ Harvey - Down By The Water
+- Elastica - Connection
+- L7 - Monster
+- Sleater-Kinney - Call the Doctor
+- Fuzzbox - Love Is The Slug
+
+## Jun 11, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Club 8 - Daylight
+- Caribou - Broke My Heart
+- Orion - Cambodia
+- Opus Kink - I Wanna Live With You
+- Kiasmos, Ólafur Arnalds, Janus Rasmussen - Sailed
+- Washed Out - The Hardest Part
+- Sofia Kourtesis - Madres
+- IAN SWEET, Porridge Radio - Everyone's A Superstar
+- bar italia - The only conscious being in the universe
+- Lala Lala - HIT ME WHERE IT HURTS
+- Deka Sul, The Polish Ambassador - Sunscraper
+- Poolside - Harvest Moon
+- The Octopus Project - Reading Rainbow Theme Song
+- Master Peace - Santiladang
+- Phantogram - All A Mystery
+- Delachute - Nausia
+- lonelyboy - ambitionz az a ridah - lofi
+- Swim Deep - How Many Love Songs Have Died In Vegas?
+- Swim Deep - First Song
+- Swim Deep - Very Heaven
+- Nightmares On Wax - Les Nuits - Hip Hop Reprise
+- Screaming Females - Brass Bell
+- Crooked Man - The Girl With Better Clothes
+- Ghostpoet - Oh Lord!
+- Bass Drum of Death - you were right
+- Crooked Man - YowYow
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Cults - Crybaby
+- Jimmy Whoo - Runnin' Around
+- Father John Misty - Real Love Baby
+- 2Pac - california love (remix) (lofi)
+- Goat Girl - words fell out
+- Nightmares On Wax - Survival
+- Dj Charles Francisco - Sunset In Minas
+- William G Tee - Defend Me
+- MarioGrey - Blooming Flower
+- William G Tee - Defend Me
+- vincenzo89 - Unik Paradise
+- Sorry - Screaming In The Rain Again
+- James Blake - Thrown Around
+- Casiokids - Fot i hose
+- veronicavon - Party
+- Otha - One of the Girls
+- We Are Wolves - Transition
+- PONY - Haunted House (Remix)
+- Jamie xx - Baddy On The Floor
+- New Age Healers - The Spin Out
+- Khruangbin - Todavía Viva
+- Ela Minus - COMBAT
+
+## Jun 4, 2024 - Bruce
+
+- Kübler-Ross - Bridges
+- Pip Blom - Is This Love? - Anna Prior Remix
+- Beaks - Crosswalk
+- Lola Young - Conceited
+- Vati - Tiger
+- Yard Act - Petroleum
+- PERSONA 749 - stereo girl
+- The Bug Club - Marriage
+- BODEGA - Webster Hall
+- Silver Car Crash - Crime
+- Au Pairs - Shakedown
+- Amen Dunes - Boys
+- Little Dragon - Slumber
+- NEIL FRANCES - High Notes
+- Mount Kimbie - Dumb Guitar
+- Mount Kimbie - Boxing
+- Mount Kimbie - A Figure In The Surf
+- MILLY - Drip From The Fountain
+- Ratboys - I Go Out at Night
+- Trash Girl - Break Ur Fall
+- Daughter of the Vine - Cosmic Eye
+- Les Breastfeeders - Les pieds chez toi
+- Lunchbox - Summer's Calling
+- Sports Coach - Momentum
+- Half Waif - Keep It Out
+- Rival Schools - Wring it Out
+- Aluminum - Beat
+- Pond - So Lo
+- Null - Old Gods
+- Softcult - Spiralling Out
+- The Sight Below - New Dawn Fades (feat. Tiny Vipers)
+- Merge - Wagging Tongue
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Kiasmos - Blurred
+- Casiokids - Ein levende linjal
+- Plague Pits - Sleep of the Just
+- Gustaf - Design
+- Gulfer - Clean
+- Mala Vista - Don't Owe You
+
+## May 28, 2024 - Ashley Stancil
+
+- Sprints - Adore Adore Adore
+- Purient - Sagittarius
+- PERSONA 749 - Billy
+- Pip Blom - Get Back - Maximum Security Remix
+- Anna Erhard - Botanical Garden
+- Nightmares on Wax - Les Nuits - Hip Hop Reprise
+- Billie Eilish - LUNCH
+- Green Romania - Black Uruguay
+- Billie Eilish - BITTERSUITE
+- 2Pac - california love (remix) (lofi)
+- Link Wray & The Wraymen - Deuces Wild
+- Bobby Darin - Beyond The Sea
+- Dean Martin - Ain't That A Kick In The Head - from Ocean's 11
+- Vintage Culture - Weak
+- DIIV - Raining On Your Pillow
+- Porches - Joker
+- Casiokids - Brunsniggelen
+- Casiokids - Fot i hose
+- Toro Y Moi - Genius of Love
+- Black Honey - Wild Thing - from the Prime Video Original Series, My Lady Jane
+- Deap Vally - I Put a Spell on You
+- Natalie Bergman - You've Got a Woman
+- fanclubwallet - This Must Be the Place
+- NewDad - Just Like Heaven - Live at BBC Maida Vale
+- Kiasmos - Burst
+- Kid Cudi - Mr. Rager
+- Les Amazones d'Afrique - Kuma Fo (What They Say)
+- Kowloon - Come Over
+- Giant Party - Winning At Losing The Game - Oli Middleton Remix
+- Leyya - Sometimes You're Lonely
+- Vanishing Twin - Magician's Success
+- lonelyboy - ambitionz az a ridah - lofi
+- St. Vincent - Big Time Nothing
+- bby - BREATHE
+- Slum Village - Since 92
+- 박혜진 Park Hye Jin - Foreigner
+- Eugene Blacknell - The Trip
+- Aili - Oyasumi
+- Sad Night Dynamite - Who Do You Think You Are?
+- Deap Vally - Cotton Candy
+- Lionlimb - Dream of You
+- Beaks - I dropped the bottle
+- Stephen Pastel - We Have Sex
+- Jungle - Happy Man
+- The Range - Regular
+- Interpol - Rest My Chemistry
+- Sega Bodega - Deer Teeth
+- Toro y Moi - Said Goodbye to Rock n Roll
+- Tim Legend - When the World Ended
+- Ellena - Searching
+
+## May 21, 2024 - Bruce
+
+- Habibi - On The Road
+- Automatic - Electrocution
+- Hether - dirty claws
+- Grace Ives - Icing on the Cake
+- Public Body - Driven By Data
+- The Baptist Generals - Dog That Bit You
+- Tom Tom Club - Dogs In The Trash
+- Brian Eno - The Jezebel Spirit
+- Link Wray & The Wraymen - Deuces Wild
+- Eugene Blacknell - The Trip
+- Corridor - Mon Argent
+- Nada Surf - In Front of Me Now
+- Nap Eyes - Ice Grass Underpass
+- Amy O - Almost Fall
+- Greg Saunier - Yeah You, Person
+- MADDAM - (Maverick) Can't stop beating
+- Royal Blood - My Sharona - Recorded at Abbey Road Studios, London
+- Vanishing Twin - Magician's Success
+- Fever Ray - When I Grow Up
+- Folly Group - Nest
+- Moon Duo - Lost Heads
+- Phoebe Bridgers - Nothing Else Matters
+- The Ophelias - Neil Young on High
+- Girlpool - Before The World Was Big
+- Ancient Forest - Trust a 3
+- Angel Olsen - Safety Dance
+- Amen Dunes - Rugby Child
+- Parquet Courts - One Man No City
+- Silver Car Crash - Interference
+- Little Dragon - Slugs of Love
+- Breakfast In Fur - Whisper
+- Silverbacks - Dunkirk
+- DAIISTAR - Star Starter
+- Cheatahs - The Swan
+- Flat Worms - Motorbike
+- Mark Farina - Dream Machine - Downtempo Mix
+- Emmit Fenn - Hips
+- Pan Amsterdam - Twit Coin
+- The Internet - Roll (Burbank Funk)
+- The Modern Lovers - She Cracked
+- Violent Femmes - Color Me Once
+- Cocteau Twins - Pitch The Baby
+- Le Tigre - Mediocrity Rules ([Download](https://music.apple.com/us/album/mediocrity-rules/507019561?i=507019631&uo=4))
+- Modest Mouse - Out Of Gas
+- The Dogmatics - Drop That Needle
+- Mission Of Burma - Academy Fight Song
+
+## May 14, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- dust - Joy (Guilt)
+- liam douglas - Fallout
+- Devon Ross - Killer
+- Mindchatter - Corporate Shakespeare
+- Sailor Honeymoon - Bad Apple
+- Obongjayar - I Wish It Was Me - Louke Man Remix
+- CASTLEBEAT - Looking For Something
+- Moon King - Up To Me
+- Uncle Acid & The Deadbeats - Vendetta (tema)
+- Uncle Acid & The Deadbeats - Tortura al telefono
+- Uncle Acid & The Deadbeats - Il ritorno del chiamante silenzioso
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Nightmares On Wax - Les Nuits
+- Hana Vu - Look Alive
+- Hana Vu - Hammer
+- Hana Vu - Care
+- Upchuck - Crashing
+- O FINESS - Flyest Palaces
+- Peaking Lights - Young Ones
+- Fine - A/B
+- BEA1991 - SCREAKER!
+- Yaya Bey - on the pisces moon
+- System Olympia - Sanctified (feat. Working Men's Club)
+- Crumb - AMAMA
+- The Go! Team - Air Raid GTR - lilien rosarian Remix
+- Half Waif - Big Dipper
+- Jadu Heart - Cocoon
+- Eugene Blacknell - The Trip
+- Dj Charles Francisco - Sunset In Minas
+- Royco - BRAGA
+- Yard Act - Dream Job
+- Yard Act - When the Laughter Stops
+- Yard Act - Grifter's Grief
+- 2Pac - california love (remix) (lofi)
+- Childish Gambino - Algorhythm
+- Childish Gambino - Why Go To The Party
+- Childish Gambino - Human Sacrifice
+- Childish Gambino - Little Foot Big Foot (feat. Young Nudy)
+- Bob & Earl - Harlem Shuffle
+- lonelyboy - ain't hard 2 find - lofi feat. 2pac
+- Grace Ives - Mirror
+- Negative Gemini - You Never Knew
+- Heaters - Chili Cheese
+- Moon Duo - Planet Caravan
+- Mdou Moctar - Imouhar
+- William G Tee - Defend Me
+- Dj Charles Francisco - Sunset In Minas
+- Dauerwelle - Entspannung
+- Girlpool - Like I'm Winning It
+- Glass Animals - Gooey
+- Saint Jude - Boys Choir
+- Keshavara - Tableau Vivant
+- Doug Blair - Michael's Lesson
+- Ellena - Searching
+- Tim Legend - When the World Ended
+
+## May 7, 2024 - Bruce
+
+- ALASKALASKA - Still Life
+- DAIISTAR - Repeater ([Download](https://music.apple.com/us/album/repeater/1737000186?i=1737000720&uo=4))
+- CFCF - Indiesong
+- Built Like Alaska - Random Car
+- This Is The Kit - Moonshine Freeze
+- St. Vincent - Big Time Nothing
+- Jane Weaver - Perfect Storm
+- Underworld - Cups
+- Astrid Sonne - Boost
+- Jane Paknia - Alice in Orchidverse
+- Machine Girl - Glass Ocean
+- Star Slinger - Hottest Day in New York
+- Automatic - Calling It (Peaking Lights Disco Rerub)
+- Teenage Fanclub - Star Sign
+- Appliance - Food Music - Single Mix
+- Jespfur - strapped
+- Miss June - Twitch
+- Habibi - My Moon
+- Nilüfer Yanya - Like I Say (I runaway)
+- Palm Ghosts - Up the Down Escalator
+- The Laughing Chimes - The Apologist Effigy
+- Chester Remington - Shake It
+- ME REX - Canada Water
+- Beans - Groove
+- Cathedral Bells - Overdrive
+- Supermilk - Sweat
+- Bad Moves - Let the Rats Inherit the Earth
+- Softcult - One Of The Pack
+- Underworld - Fen Violet
+- Pencil Legs - Dull
+- Pencil Legs - Rag Doll
+- Pencil Legs - Old Room
+- Pencil Legs - Now Run
+- Underworld - Surfboy - Remastered
+- Little Dragon - Frisco
+- Poolside - Where Is The Thunder - NEIL FRANCES Remix
+- Lava La Rue - Humanity
+- Sports Coach - Stretching
+- Meditations on Crime - Crime Seed
+- The Go! Team - Junior Kickstart
+- Au Pairs - We're So Cool
+- Sleater-Kinney - Call the Doctor
+- Bikini Kill - Rebel Girl
+- Bow Wow Wow - C30 C60 C90 Go
+- Elastica - Waking Up
+- L7 - Pretend We're Dead
+
+## Apr 30, 2024 - Ashley Stancil
+
+- Sports Coach - Lost in the Sauce
+- Caribou - Honey
+- Leyya - Half Asleep
+- Moon King - Too Good To Be True - Club - Less Vocals
+- Golden Bug - L'effet domino
+- Magon - Right Here
+- Big Scary - Something To Remember
+- HighSchool - August 19
+- Bob & Earl - Harlem Shuffle
+- Computer Kill - Haunted
+- WineMom - Blood Moon
+- Porches - Mood
+- Momma - Bang Bang
+- DIIV - Frog In Boiling Water
+- Miss Grit - Follow the Cyborg
+- Khruangbin - Pon Pón
+- Mr Little Jeans - Mercy
+- This Is The Kit - Moonshine Freeze
+- Mary Jane Dunphe - Stage of Love
+- The Cleaners From Venus - I Can't Stop Holding On
+- Khruangbin - A Love International
+- Cults - Crybaby
+- Knife Wife - Dreamland
+- Ela Minus - dominique
+- Sensible Shoes and Friends - Eclipse
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Goat Girl - motorway
+- SPIRIT OF THE BEEHIVE - really happening
+- Baxter Dury - Crowded Rooms
+- Star Slinger - Mornin'
+- a.s.o. - Rain Down
+- Loukeman - Baby You're A Star
+- Vampire Weekend - Capricorn
+- Blood Orange - CALL ME (Freestyle)
+- Khruangbin - Todavía Viva
+- Jamie xx - Baddy On The Floor
+- Blonde Redhead - More Coda
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- James Blake - Asking To Break
+- Caroline Polachek - Spring Is Coming With A Strawberry In The Mouth
+- Róisín Murphy - The Universe
+- Amen Dunes - Purple Land
+- Khruangbin - Hold Me Up (Thank You)
+- Cherry Glazerr - Dosed
+- Aili - Oyasumi
+- RAT BOY - SUBURBIA CALLING
+- Lemaitre - Forever
+- Jespfur - nil
+- Belle & Sebastian - The Stars of Track and Field
+- Tim Legend - When the World Ended
+
+## Apr 23, 2024 - Bruce
+
+- M.I.A. - Boyz
+- Batbait - Quiet Smile
+- Dry Cleaning - Magic of Meghan
+- Public Body - Naughty On My Bike
+- Panda Bear - Go On
+- Big Thief - Time Escaping
+- Frankie Cosmos - Caramelize
+- Pan Amsterdam - Duck Wok
+- Yves Tumor - Meteora Blues
+- Rahill - Futbol
+- Sudan Archives - Confessions
+- Lutalo - Push Back Baby
+- Charlotte Adigéry - Blenda
+- Caribou - Honey
+- St. Vincent - Rattlesnake
+- Link Wray & The Wraymen - Deuces Wild
+- Nation of Language - Stumbling Still
+- Nation of Language - Surely I Can't Wait
+- Nation of Language - Weak In Your Light
+- Nation of Language - Sole Obsession
+- Nation of Language - Sightseer
+- Primal Scream - Gentle Tuesday
+- Wire - Dot Dash
+- The Brian Jonestown Massacre - It Girl
+- Joy Division - She's Lost Control - 2007 Remastered Version
+- The Velvet Underground - I'll Be Your Mirror
+- Eugene Blacknell - The Trip
+- Melts - WLDNG
+- BODEGA - G.N.D. Deity
+- Pencil Legs - Now Run
+- Soft Kill - Escape Forever
+- Beach Vacation - Unique Routine
+- MILLY - Drip From The Fountain
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Latroit, Supreme Beings of Leisure - Fate Or Faith - Chill Edit
+- Mark Farina - Back 2 The Groove
+- Joris Voorn - Too Little Too Late - Little Late Edit
+- Telepathique - I'm Not the Man You Think I Am
+- audiobooks - The Doll
+- Kratzen - Klug und kühl
+- False Figure - Samsara
+- LCD Soundsystem - Someone Great
+
+## Apr 16, 2024 - Bruce
+
+- Vanishing Twin - The Conservation of Energy
+- Pan Amsterdam - Pricey Nacho
+- Beans - Melt - Radio Edit
+- Deeper - This Heat
+- Pond - Giant Tortoise
+- Neil Young & Crazy Horse - Cinnamon Girl - Remastered
+- Holly Golightly - Hold Me Baby
+- The Apples In Stereo - Strawberryfire
+- Calexico / Iron and Wine - Red Dust
+- Khruangbin - White Gloves
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- St. Vincent - Rattlesnake
+- Link Wray & The Wraymen - Deuces Wild
+- Vanishing Twin - It Sends My Heart into a Spin
+- Vanishing Twin - Tub Erupt
+- Vanishing Twin - Big Moonlight (Ookii Gekkou)
+- Vanishing Twin - Afternoon X
+- Vanishing Twin - The Age of Immunology - Version
+- Vanishing Twin - You Are Not An Island
+- Goldfrapp - Happiness
+- Neil Young - If I Could Have Her Tonight - Remastered
+- Eugene Blacknell - The Trip
+- BODEGA - Tarkovski
+- BODEGA - ATM
+- BODEGA - City Is Taken
+- BODEGA - Webster Hall
+- BODEGA - Cultural Consumer III
+- Bob & Earl - Harlem Shuffle
+- Lupo Citta - Onde
+- Wye Oak - Hot as Day
+- Chester Remington - Love
+- Royal Blood - Lights Out
+- aluminum - Beat
+- Bakermat - Infatuation
+- Jockstrap - Greatest Hits
+- King Gizzard & The Lizard Wizard - Theia
+- Duvall - Standing At The Door
+- Freak Slug - Radio
+- Goat Girl - motorway
+- Flasher - Love Is Yours
+- Non Plus Temps - Continuous Hinge
+- Spiritual Cramp - Talkin' On The Internet
+
+## Apr 9, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Humans - avec mes mecs
+- Mindchatter - It's Ok (It's Not Ok)
+- audiobooks - Burnt Pictures
+- Sweeping Promises - Walk in Place
+- Meduulla - Limbo
+- Khruangbin - A Love International
+- Shai Nowell - Touch Me
+- Mr Little Jeans - Good Mistake
+- Billylildove - I Love You
+- MF_SK8S - Faded Jewls
+- TY in the Building - Feel It Again - Demo
+- LOCST4 - Özgem
+- Blouse - Into Black
+- Thao & The Get Down Stay Down - Meticulous Bird
+- Sneaks - Faith
+- Leyya - Superego
+- Khruangbin - Pon Pón
+- The Octopus Project - Whitby
+- Peaking Lights - Mental
+- Slothrust - New Red Pants
+- Khruangbin - Hold Me Up (Thank You)
+- STRFKR - Together Forever
+- bar italia - my little tony
+- Drahla - Godstar
+- Star Slinger - Truth - Extended Version
+- Vanishing Twin - Afternoon X
+- The Go! Team - Ladyflash
+- Khruangbin - Three From Two
+- Anne Stott - Born Under a Full Moon
+- Generationals - Put a Light On
+- The Kills - Future Starts Slow
+- JAWNY - Honeypie
+- Young Fathers - Sink Or Swim
+- Khruangbin - Todavía Viva
+- Still Corners - Today is the Day
+- Still Corners - The Dream
+- Still Corners - Secret World
+- Khruangbin - A Love International
+- Mount Kimbie - Dumb Guitar
+- Mount Kimbie - Yukka Tree
+- Mount Kimbie - Empty And Silent (feat. King Krule)
+- Khruangbin - Todavía Viva
+- Yard Act - Dream Job
+- Four Tet - Loved
+- Jordana - Jump the Turnstile
+- Σtella - Charmed
+- Khruangbin - Hold Me Up (Thank You)
+- KUNZITE - SATURN
+- Sorry - Starstruck
+- Porridge Radio - Good For You
+- Ellena - Searching
+
+## Apr 2, 2024 - Ashley Stancil
+
+- Psymon Spine - Jumprope
+- Sego - FIRE AWAY
+- M83 - Fantasy - Sofia Kourtesis Remix
+- RAC - A3 S28
+- Bolis Pupul - Frogs
+- Bolis Pupul - Ma Tau Wai Road (with Salah Pupul)
+- Bolis Pupul - Kowloon
+- Khruangbin - Pon Pón
+- Tanya Davis - Eulogy for You and Me
+- Joywave - Tongues
+- Bad Bad Hats - My Heart Your Heart
+- Grimes - Rosa (Nightcore Mix)
+- Eugene Blacknell - The Trip
+- Moon King - Roses (7am Mix)
+- Warpaint - Common Blue
+- NEIL FRANCES - High - Remix
+- The Jam - Town Called Malice
+- Kim Gordon - BYE BYE
+- Kim Gordon - I’m A Man
+- Kim Gordon - The Candy House
+- Kiasmos - Flown
+- Bob & Earl - Harlem Shuffle
+- Fenix Lights - Don't Wanna Give It Away
+- Paris Paloma - LABOUR
+- Still Corners - Today is the Day
+- Kiasmos - Flown
+- Hozier - Too Sweet
+- Blondshell - Docket (feat. Bully)
+- Porij - My Only Love
+- The Brian Jonestown Massacre - Anemone
+- Tara Clerkin Trio - The Turning Ground
+- Shabazz Palaces - Exotic BOP
+- Shabazz Palaces - Angela
+- Shabazz Palaces - Myths Of The Occult
+- Fujiya & Miyagi - New Body Language
+- Romare - Wolf's Teeth
+- Romare - Dagger In The Mind
+- Romare - Rising Sun
+- Sneaks - The Way It Goes
+- DIIV - Everyone Out
+- The Sea and Cake - Sound & Vision
+- Drug Store Romeos - Frame Of Reference
+- Mount Kimbie - Empty And Silent (feat. King Krule)
+- Warpaint - Billie Holiday
+- Doug Blair - Michael's Lesson
+
+## Mar 26, 2024 - Bruce
+
+- Lewis OfMan - Attitude
+- Parquet Courts - Plant Life
+- De Lux - What's Life
+- Metronomy - Nice Town - Original
+- Baxter Dury - Almond Milk
+- Sofi Tukker - Hold
+- Mega Funk SC - MEGA FUNK VEM JOGANDO
+- Chris Lake - Turn off the Lights
+- Royal Blood - Loose Change
+- Sneaks - X.T.Y.
+- Gina Birch - I Play My Bass Loud
+- Ratboys - Space Blows
+- Bully - Where to Start
+- Dead Horse One - Static King
+- Lupo Citta - White Bracelet
+- The Go! Team - The Power Is On
+- Chester Remington - Love
+- Chastity Belt - Chemtrails
+- Motrik - Hazel Hall
+- Aluminum - Behind My Mouth
+- Mhaol - Pursuit
+- Beans - Groove
+- DAIISTAR - Clear
+- Melenas - 1986
+- Big Boss Man - Das Freak
+- Fuzzbox - XX Sex - 7" Mix
+- The Jesus and Mary Chain - April Skies
+- Gang Of Four - Natural's Not In It
+- Sego - UNFRIENDING IS TRENDING
+- Rich Girls - The Fighter
+- Folly Group - Strange Neighbour - Mandy, Indiana Remix
+- TV Star - TV Revelation
+- The Family Rain - Gasoline
+- The Comas - Tonight on the WB
+- The Low Frequency In Stereo - Astro Kopp
+- Eugene Blacknell - The Trip
+- Vanishing Twin - You Are Not An Island
+- Abby Sage - Milk
+- Mary Timony - Looking for the Sun
+- It Hugs Back - Look Out
+- Thank You, I'm Sorry - Sneaking Off
+- Aldous Harding - Lawn
+- Habibi - Gypsy Love
+- Rahill - Note To Self
+- Sudan Archives - Come Meh Way
+
+## Mar 19, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Death From Above 1979 - Trainwreck 1979
+- The Cure - Inbetween Days
+- Jenn Champion - Well Played (3knives Remix)
+- Francesca Marcilio - You Shine
+- Grace Ives - Icing on the Cake
+- Melenas - K2
+- Sylvan Paul - Cool Girls
+- Masters - Party Time
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Summer Moon - Dancing On A Moonbeam
+- Lewis OfMan - Highway
+- Desert Mambas - It’s Been a While
+- Hazel English - Jesse
+- Pavement - Summer Babe - Winter Version
+- Alice Ivy & Låpsley - Popstar
+- Black Moth Super Rainbow - DVD Sweetener
+- The Black Keys - This Is Nowhere
+- Kenny Mason - SLIP (feat. Toro Y Moi)
+- Found Space - never find the answer (sunset)
+- Hinds - Castigadas En El Granero
+- Bolis Pupul - Ma Tau Wai Road (with Salah Pupul)
+- Stereolab - Metronomic Underground - LP- Wagon Christ Mix
+- Eugene Blacknell - The Trip
+- Sego - MALIBU MARY
+- Spectrum - How You Satisfy Me
+- Mount Kimbie - Fishbrain
+- Fitz and The Tantrums - Out of My League - Chill AF
+- RIP Swirl - Love Song
+- Yard Act - The Trench Coat Museum
+- Maribou State - Feel Good (feat. Khruangbin) - Edit
+- The Family Rain - Machete Western
+- Talib Kweli - One For Biz
+- Astoria - CLOUD 9
+- Shabazz Palaces - Take Me To Your Leader
+- Cults - I Took Your Picture
+- Bob & Earl - Harlem Shuffle
+- Portraits Of Tracy - The Party
+- Caroline Rose - The Doldrums
+- bby - shhh
+- lonelyboy, Machine Gun Kelly - drunk face - lofi
+- LYR - Theodolite! Pt III
+- Zimmer Grandioso - angry baby statue
+- dayaway - a brief dream of sun
+- enigma37 - Chimichangas
+- Oryn The Rebel - Shackle Free Relationships (feat. Cleo)
+- Lovage - To Catch a Thief
+- The Serfs - Club Deuce
+- Good Sad Happy Bad - Shades
+- Tim Legend - When the World Ended
+
+## Mar 12, 2024 - Bruce
+
+- Astrid Sonne - Say you love me
+- Abby Sage - Phantom Arm
+- See See Rider - She Sings Alone
+- NewDad - Let Go
+- Habibi - On The Road
+- Patio - Inheritance
+- Ratboys - It's Alive!
+- The Vovos - Beth Needs A Girlfriend
+- Sleater-Kinney - Small Finds
+- Agar Agar - The visit
+- Masters - Party Time
+- Dead Horse One - Raindrops
+- The Bevis Frond - Wrong Way Round
+- Savak - Up With The Sun
+- Mary Timony - Looking for the Sun
+- Rural France - Packhorse
+- The Third Sound - Another Time, Another Place
+- Link Wray & The Wraymen - Deuces Wild
+- Eugene Blacknell - The Trip
+- La Luz - Strange World
+- Grazia - Speed Freak
+- Lupo Citta - Machine Operator
+- Mope Grooves - In the Center
+- Peaking Lights - Mental
+- See Through Dresses - Lucy's Arm
+- Glimmer - Buried
+- Bob & Earl - Harlem Shuffle
+- Pond - Sweep Me Off My Feet
+- Deeper - Feels
+- Star Ghost Dog - Holiday
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- De Lux - New Summers
+- Vanishing Twin - Life Drummer
+- COOL HEAT - Real Life
+- Tancred - Pens
+- Bully - How Will I Know
+- Pavement - Nail Clinic
+- The B-52's - Lava
+- Mission Of Burma - Secrets
+- The Atlantics - Pop Shivers
+- Mope Grooves - Small Fit
+- Dehd - Light On
+- Pip Blom - I Can Be Your Man ([Download](https://music.apple.com/us/album/i-can-be-your-man/1680509812?i=1680510664&uo=4))
+- Rahill - Gone Astray - Peanut Butter Wolf remix
+- Tsuwavii - Take Me Higher
+- Nabihah Iqbal - Sunflower
+
+## Mar 5, 2024 - Bruce
+
+- Gary Numan - Down in the Park
+- Flamin' Groovies - Shake Some Action
+- The Sugarcubes - Delicious Demon
+- Wet Leg - Angelica
+- Gina Birch - Wish I Was You
+- topographies - 1959
+- Wye Oak - Logic of Color
+- Plague Pits - Velvet Glove
+- Warpaint - Common Blue
+- Link Wray - Batman Theme
+- Mary Timony - No Thirds
+- Mary Timony - I Fire Myself
+- Mary Timony - Tiger Rising
+- Mary Timony - Summer
+- Mary Timony - 13 Bees
+- Mary Timony - Dominoes
+- Lui Collins - Wildflower Song
+- MGMT - Little Dark Age
+- The Ophelias - Black Ribbon
+- Ciara Lea - FEEL IT
+- Still Corners - Secret World
+- Paws - Sore Tummy
+- Kissing Party - The Swimming Pool
+- The Notwist - Pilot
+- NewDad - In My Head
+- Heaters - Lowlife
+- Sunflower Bean - I Was Home
+- Quivers - You're Not Always on My Mind
+- Catherine Wheel - I Want To Touch You
+- Parquet Courts - Walking at a Downtown Pace
+- Bob & Earl - Harlem Shuffle
+- Loreena McKennitt - Sacred Shabbat
+- DIIV - Brown Paper Bag
+- BODEGA - City Is Taken
+- Huron John - 3D PICTURES
+- Main Era - Nausea
+- plaaaato - Sam na Sam
+- Lupo Citta - Rust Belt River
+- Beeef - Observational Eros
+- Meltway - What Might Have Been
+- Peaking Lights - Dream Beat - Romare Remix ([Download](https://music.apple.com/us/album/dream-beat-romare-remix/1775778273?i=1775778656&uo=4))
+- Glass Beams - Kong
+- Deka Sul - Belle
+- BLACKPINK - Pink Venom
+- The Internet - La Di Da
+- (G)I-DLE - Queencard
+- Red Velvet - Peek-A-Boo
+
+## Feb 27, 2024 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Burning Desire - Swallow The World
+- Courting - Popshop!
+- Yves Tumor - Lovely Sewer
+- Pip Blom - Is This Love?
+- Mindchatter - Brain Pills
+- Nation of Language - Spare Me the Decision
+- Romare - Discotheque
+- Drahla - Second Rhythm
+- Jamie xx - It's So Good
+- Poolside - Ride With You
+- Melenas - Bang
+- Khruangbin - A Love International
+- Kim Gordon - BYE BYE
+- COOL HEAT - Paranoid
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- Låpsley - Blue Monday
+- Rob Astor - Janet Jetson
+- Luna - Starman
+- Leon Bridges - Redemption Song - Bob Marley: One Love - Music Inspired By The Film
+- Four Tet - Loved
+- Juan Power/Juan Maclean/Man Power - Another's Wings (Instrumental)
+- Rahill - Futbol
+- Moon King - Go To My Head
+- Deka Sul - Ladyship
+- NewDad - Blue
+- NewDad - Let Go
+- NewDad - Angel
+- NewDad - White Ribbons
+- Fakear - Elysium
+- Sylvan Esso - Look At Me - Live At Electric Lady
+- David Pettersson Eklundh - Say You Love Me
+- Ciara Lea - FEEL IT
+- Senseless Optimism - lost my mind (in yours)
+- Goat Girl - ride around
+- Robert Glasper Experiment - I Stand Alone
+- Agar Agar - It's Over
+- Eugene Blacknell - The Trip
+- Shabazz Palaces - Angela
+- Helado Negro - Wish You Could Be Here
+- Σtella - Charmed
+- Mount Kimbie - Dumb Guitar
+- Joey Valence & Brae - WHERE U FROM
+- Still Corners - Secret World
+- Greentea Peng - Look To Him
+- John Maus - Hey Moon
+- X Techno - 31
+- Tim Legend - When the World Ended
+
+## Feb 20, 2024 - Bruce
+
+- Skinned Teen - Ex-Boyfriend Beat
+- Cosey Mueller - Dog salon
+- Nation of Language - Weak In Your Light
+- Lutalo - Warned Her
+- Gustaf - Starting and Staring
+- Pip Blom - Not Tonight
+- Goat Girl - ride around
+- Eugene Blacknell - The Trip
+- The Dandy Warhols - Good Morning
+- Allah-Las - Ferus Gallery
+- Winter - the lonely girl
+- Nightshift - Spray Paint The Bridge
+- Patio - Split
+- Telehealth - Mindtrap
+- Luna - Sideshow By The Seashore
+- Elbow - neat little rows
+- Weezer - Surf Wax America
+- Appliance - Ex4
+- Silversun Pickups - Booksmart Devil
+- DAIISTAR - Say It To Me
+- Wye Oak - Dogs Eyes
+- Wye Oak - Glory
+- Wye Oak - Despicable Animal
+- Wye Oak - Fortune
+- Wye Oak - Spiral
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- St. Vincent - Rattlesnake
+- The Vovos - Pink Milk
+- Lupo Citta - Shwano Pickup
+- Guitar - Baying of Dogs
+- Split System - Alone Again
+- Dumb Numbers - Redrum
+- Grazia - Cheap
+- M.I.A. - Sunshowers (Acapella)
+- Cibo Matto - The Candy Man
+- The Internet - Ode To A Dream
+- NewJeans - Attention (250 Remix) (Instrumental)
+- U.S. Girls - Rosebud
+- Flwr Chyld - Lucky Me
+- Wavedash - All Ur Luv
+- The Go! Team - Mayday
+
+## Feb 13, 2024 - Bruce
+
+- Caribou - Silver
+- Charlotte Adigéry - Thank You
+- Lava La Rue - G.O.Y.D.
+- ALASKALASKA - The Dots
+- Biig Piig - Feels Right
+- audiobooks - Beekeeper
+- Mellie - Flaw
+- St. Vincent - Rattlesnake
+- Bruce Cockburn - Train In The Rain
+- Pond - Giant Tortoise
+- Pylon - Cool - Extra
+- Chisel - On Warmer Music
+- Wine Lips - Eyes
+- Jeff Rosenstock - Hey Allison!
+- Au Pairs - You
+- Link Wray & The Wraymen - Deuces Wild
+- Eugene Blacknell - The Trip
+- The Smile - The Opposite
+- Acetone - All The Time
+- Laundromat - Humans
+- Folly Group - Fashionista
+- Joy Division - Transmission
+- Liz Phair - Go West
+- Iggy Pop - Candy
+- Talking Heads - This Must Be The Place (Naive Melody) - Remastered
+- Magic Wands - Time
+- Corvair - Shady Town
+- bar italia - Nurse!
+- Acid Wave Band - Summer Moon
+- Landowner - Witch Museum
+- The Downhauls - Blindside
+- Cathedral Bells - Clinging to the Ground
+- Tombstones in Their Eyes - Numb
+- Guardian Singles - Manic Attraction
+- Blur - The Narcissist
+- Belle and Sebastian - When You're Not With Me
+- Batbait - Quiet Smile
+- common goldfish - Shout Louder
+- Wet Leg - Angelica
+- Ice Cube - Wicked
+- M.I.A. - Double Bubble Trouble
+- Skinned Teen - Ex-Boyfriend Beat
+- Teddybears - Cho Cha - feat. CeeLo Green & The B-52's
+- Flasher - Love Is Yours
+- Automatic - Electrocution
+
+## Feb 6, 2024 - Bruce
+
+- Batbait - Babysteps
+- Deeper - Pink Showers
+- Nation of Language - The Wall & I
+- Fever Ray - When I Grow Up
+- Vanishing Twin - The Conservation of Energy
+- Blonde Redhead - Melody Experiment
+- We Melt Chocolate - Holy Ramen
+- boygenius - Not Strong Enough ([Download](https://music.apple.com/us/album/not-strong-enough/1666138312?i=1666138718&uo=4))
+- Gina Birch - I Play My Bass Loud
+- Bully - Too Tough
+- Payfone - A Prayer for Maya Angelou
+- chemical-x - hard for cash
+- Love Battery - Out Of Focus
+- Royal Blood - Little Monster
+- Desert Mountain Tribe - Runway
+- ShitKid - Alright
+- Zerb - Mwaki
+- Motrik - Streamline
+- Telehealth - Taliesin Grid
+- Overmono - Blow Out
+- FC Kahuna - Glitterball
+- Mary Timony - Summer
+- Office Dog - The Crater
+- Softcult - Shortest Fuse
+- The Rising Waters - Doomed by the Narrative
+- The KVB - Labyrinths
+- Holy Ship - Hail Haze
+- Pan Amsterdam - Hungry Hippo
+- bdrmm - Be Careful
+- Vessel - Game
+- Lutalo - Warned Her
+- Allah-Las - The Stuff
+- MEUTE - Anti Loudness
+- Pip Blom - Is This Love?
+- Wye Oak - Spiral
+- Sarah Keys - Seaside
+
+## Jan 30, 2024 - Bruce
+
+- Jockstrap - Greatest Hits
+- Laundromat - Humans
+- Charlotte Adigéry - It Hit Me
+- Automatic - Calling It (Peaking Lights Disco Rerub)
+- Fujiya & Miyagi - Serotonin Rushes
+- Underworld - Jumbo
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- Habibi - Nice
+- Habibi - Gypsy Love
+- The Stone Roses - Fools Gold - Remastered
+- Miss Grit - Nothing's Wrong
+- Bnny - Time Walk
+- Plague Pits - The Light ([Download](https://music.apple.com/us/album/the-light/1674335016?i=1674335018&uo=4))
+- Sunsick Daisy - Underwater
+- Soccer Mommy - Feel It All The Time
+- Eugene Blacknell - The Trip
+- Zero 7 - In The Waiting Line
+- Yellow Days - The Way Things Change
+- Rahill - Note To Self
+- Young Franco - Like That
+- Flwr Chyld - Lucky Me
+- Hiatus Kaiyote - Everything’s Beautiful
+- Blood Orange - Uncle ACE
+- Tom Tom Club - Wordy Rappinghood
+- Holiday Ghosts - Sublime Disconnect
+- Arcwelder - Borrowed
+- Swiss Portrait - Dust
+- Whitelands - Tell Me About It
+- Chemtrails - Mushroom Cloud Nine
+- Holy Ship - Comprehend The End
+- Link Wray - Batman Theme
+- The B-52's - Mesopotamia
+- Appliance - Ex4
+- The Tubs - Sniveller
+- Nation of Language - Stumbling Still
+- Wombo - Ida Mae
+- Baxter Dury - Celebrate Me
+- Swell - At Long Last
+- Chalk Talk - Newspaper
+- Deeper - Lake Song
+- No Joy - Wrack Attack
+- Ultimate Painting - Ultimate Painting
+- New Candys - Tempera
+
+## Jan 23, 2024 - Bruce
+
+- MADMADMAD - Gwarn
+- Toro y Moi - The Medium
+- STRFKR - While I'm Alive
+- Cherry Glazerr - Bad Habit
+- Little Dragon - Slugs of Love
+- Psychic Love Child - All 6's & 7's
+- Biig Piig - Feels Right
+- alt-J - Left Hand Free
+- Robyn Hitchcock - The Shuffle Man
+- Beastie Boys - Paul Revere
+- Tom Tom Club - Wordy Rappinghood \[Remix\]
+- TV21 - Playing With Fire
+- TV21 - Through Different Eyes ([Download](https://music.apple.com/us/album/through-different-eyes/317757915?i=317758144&uo=4))
+- TV21 - Ambition
+- TV21 - Shattered By It All
+- TV21 - It Feels Like It's Starting to Rain
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Link Wray - Batman Theme
+- BODEGA - Bodega Birth
+- Archers Of Loaf - Screaming Undercover
+- Ride - Peace Sign
+- Johnny Marr - Somewhere
+- DAIISTAR - Tracemaker
+- DAIISTAR - Repeater ([Download](https://music.apple.com/us/album/repeater/1737000186?i=1737000720&uo=4))
+- DAIISTAR - Parallel
+- DAIISTAR - Star Starter
+- New Candys - Aphrodite In Leather
+- Habibi - Siin ([Download](https://music.apple.com/us/album/siin/1524762069?i=1524762391&uo=4))
+- ShitKid - Likeagurl
+- Goat Girl - Throw Me a Bone
+- Warpaint - Undertow
+- Limp Bizkit - Nookie
+- The Breeders - Saints ([Download](https://music.apple.com/us/album/saints/1251495447?i=1251496243&uo=4))
+- Hoorsees - Artschool ([Download](https://music.apple.com/us/album/artschool/1712170153?i=1712170586&uo=4))
+- Cola - At Pace
+- Rahill - Gone Astray
+- Lala Lala - Siren 042
+- Hannah Jadagu - Six Months
+- Sudan Archives - Come Meh Way
+- M.I.A. - Boyz
+- Gabriels - Love and Hate in a Different Time
+- Nick Hakim - Feeling Myself
+- Caribou - Never Come Back
+- Peaking Lights - Innerterrestrial ([Download](https://music.apple.com/us/album/innerterrestrial/1509024763?i=1509024771&uo=4))
+- Underworld - Born Slippy Nuxx (Paul Oakenfold Remix)
+- Machine Girl - Cyan Hardcore
+
+## Jan 16, 2024 - Bruce
+
+- Momma - Bang Bang
+- Bully - Days Move Slow
+- Royal Blood - Figure It Out
+- DAIISTAR - Star Starter
+- Cherry Glazerr - Ready For You
+- The Linda Lindas - Rebel Girl
+- ShitKid - Sugar Town
+- Goat Girl - The Man
+- The Go! Team - Look Away, Look Away
+- Japanese Breakfast - Everybody Wants to Love You
+- Link Wray - Batman Theme
+- Eugene Blacknell - The Trip
+- Johnny Mafia - Vomit Candy
+- BODEGA - Tarkovski
+- Hoorsees - Ikea Boy
+- Torrey - No Matter How
+- Ride - Peace Sign
+- Doz Ladon - Trajik Love Affair
+- Dead Best - Murderer
+- Teens in Trouble - Playlist
+- St. Vincent - Rattlesnake
+- Peaking Lights - Dream Beat - Romare Remix ([Download](https://music.apple.com/us/album/dream-beat-romare-remix/1775778273?i=1775778656&uo=4))
+- Payfone - Last Night in Sant Celoni - Radio Edit
+- Jungle - Candle Flame
+- Little Dragon - Frisco
+- Sofi Tukker - Mon Cheri
+- Charlotte Adigéry - Blenda
+- NEIL FRANCES - Let's Break It Down
+- Rahill - I Smile for E
+- Hannah Jadagu - Lose
+- Arlo Parks - Blades
+- Lola Young - Conceited
+- X Techno - Good Vibes
+- Sadie D - Operators are standing by
+- Young Fathers - Rice
+- The Derevolutions - I Wanna Be a Gangsta
+- Soft Science - Kerosene
+- Lala Lala - Destroyer
+- Acid Wave Band - Summer Moon
+- Deeper - Tele
+- Porridge Radio - 7 Seconds
+- New Candys - Tempera
+- Mono Taxi - The Sound of You
+- Craft Spells - Party Talk
+- Radiator Hospital - Sweetness Of Yr Vision
+- mary in the junkyard - Tuesday
+- Madder Rose - City Rain
+- Strange Ranger - Dream
+- bar italia - my little tony
+
+## Jan 9, 2024 - Ashley Stancil
+
+- BRONCHO - Sandman
+- Peaking Lights - Suitcase - M. Pagliara Vocal Dub
+- Together Pangea - How the Story Ends
+- PJ Harvey - The Sky Lit Up
+- Shai Nowell - Touch Me
+- Royal Blood - Supermodel Avalanches
+- Pell - Flight
+- MADMADMAD - Do You
+- R. Missing - All Alone With Seas
+- Brian Meyers - Corfu
+- KNEECAP - Better Way To Live
+- Reptaliens - Listening
+- Jonathan Bree - Destiny
+- STRFKR - Together Forever
+- The World of Birds - Cannonball
+- Paw - School
+- Patti Smith - Smells Like Teen Spirit - Radio Edit
+- Charlie Hunter Trio - Come As You Are
+- Sinead O'Connor - All Apologies
+- Glass Animals - Heart-Shaped Box
+- Robert Glasper - Smells Like Teen Spirit
+- Tanya Tagaq - Rape Me
+- Tori Amos - Smells Like Teen Spirit - 2015 Remastered Version
+- Eugene Blacknell - The Trip
+- ENOLA - Looking Back
+- Payfone - Day & Night - Extended Mix
+- Cautious Clay - Cold War
+- Schwervon! - Wrath of Angels
+- Yellow Days - Soul Smile
+- Earth Girl Helen Brown - Feed Me
+- PWR BTTM - I Wanna Boi
+- Nate Mercereau - Of Course That's Happening
+- lonelyboy, Machine Gun Kelly - drunk face - lofi
+- Link Wray & The Wraymen - Deuces Wild
+- Larry Carlton - Closed Door Jam ([Download](https://music.apple.com/us/album/closed-door-jam/1443869638?i=1443870049&uo=4))
+- Craft Spells - Our Park By Night
+- Issy Wood - Looking Back
+- Bayonne - Right Thing
+- Grace Ives - Babyyy
+- Cool Company - Habit
+- Lala Lala - Siren 042
+- Folk Implosion - Natural One
+- Mazzy Star - Halah
+- X Techno - 31
+- Tiny Deaths - When I Fall
+- Tim Legend - When the World Ended
+
+## Jan 2, 2024 - Ashley Stancil
+
+- Joey Valence - Hooligang
+- Jenn Champion - Good News Bad News (we're all gonna die)
+- bby - hotline
+- Mindchatter - It's Ok (It's Not Ok)
+- La Femme - Sur La Planche 2013
+- Goat - Fill My Mouth
+- ERAAN - ENOUGH
+- Ela Minus - el cielo no es de nadie - Edit
+- STRFKR - Waited For It - Skeletron Mix
+- Habibi - Nice
+- Big Stink - body glass
+- Prince Innocence - Forever & Ever
+- All Good Funk Alliance - Let's Move
+- Crushed Stars - Haters
+- Abby Sage - High Five
+- Slothrust - Electric Funeral
+- The Cardigans - Iron Man
+- Fred again.. - Baby again..
+- L7 - Cooler Than Mars
+- bdrmm - Be Careful
+- Gang Starr - Step In The Arena
+- Deaton Chris Anthony - Shed Head
+- Drug Store Romeos - Wondrous Place
+- Pan Amsterdam - Hungry Hippo
+- Aldous Harding - Tick Tock
+- Jadu Heart - I Shimmer
+- Midwife - Anyone Can Play Guitar
+- Dry Cleaning - Scratchcard Lanyard
+- ScHoolboy Q - Man Of The Year
+- Chromatics - Cherry
+- Chromatics - TOY
+- Chromatics - Into The Black (Instrumental)
+- Chromatics - On The Wall
+- Ruth Radelet - Stranger
+- Ruth Radelet - Crimes
+- Ruth Radelet - Shoot Me Down
+- Eric Mayer - Mondlandung mit der Apollo 11 (WOW-Wissen von Eric erforscht) #09 - Mondlandung mit der Apollo 11 (WOW-Wissen von Eric erforscht) #09
+- Thelonious Monk - Misterioso - Live \[It Club\]
+- June Tyson - Outer Spaceways Incorporated
+- bar italia - Missus Morality
+- Massive Attack - Take It There
+- Kae Tempest - Love Harder
+- Tomberlin - happy accident
+- Tim Legend - When the World Ended
+
+## Dec 26, 2023 - Ashley Stancil
+
+- Screaming Females - Brass Bell
+- Caroline Polachek - Welcome To My Island
+- Jadu Heart - Cocoon
+- Vagabon - Carpenter
+- Death Valley Girls - I Am a Wave
+- audiobooks - Burnt Pictures
+- Portugal. The Man - Champ (feat. Edgar Winter)
+- U.S. Girls - Only Daedalus
+- Handsome Boy Modeling School - How Does It Feel?
+- Biig Piig - Kerosene
+- Youth Lagoon - Prizefighter
+- bar italia - Nurse!
+- Fazerdaze - Bigger
+- Petite Noir - Blurry
+- Sorry - Screaming In The Rain Again
+- Rivers and Streams - Pure Ripples
+- bar italia - my little tony
+- Mindchatter - Cash
+- Cherry Glazerr - Bad Habit
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Lana Del Rey - A&W
+- Esquivel - Sun Valley Ski Run
+- The Octopus Project - Vikram Vikram
+- JAWNY - adios
+- Sofia Kourtesis - Madres
+- The Hives - Bogus Operandi
+- Sweeping Promises - Walk in Place
+- STRFKR - Always / Never
+- Jungle - You Ain't No Celebrity
+- HighSchool - Colt
+- YULLOLA - The Girl Who Lost the World
+- common goldfish - Low Lights and Throwback Tunes
+- Queens of the Stone Age - Paper Machete
+- De Lux - Heart
+- Blonde Redhead - Snowman
+- Overmono - Good Lies
+- Fever Ray - Kandy
+- Yves Tumor - Echolalia
+- Pip Blom - Tiger
+- Urban Heat - Goodbye Horses
+- Gina Birch - I Play My Bass Loud
+- Vanishing Twin - Afternoon X
+- Slothrust - Maybe Maybe
+- Lala Lala - HIT ME WHERE IT HURTS
+- ShitKid - Alright
+- The Kills - New York
+- Nation of Language - Weak In Your Light
+
+## Dec 19, 2023 - Bruce
+
+- Lola Young - Money
+- NEIL FRANCES - Head Straight
+- Cherry Glazerr - Ready For You
+- Rahill - Fables
+- BAMBII - WICKED GYAL
+- Jungle - Every Night
+- Link Wray & The Wraymen - Deuces Wild
+- Young Fathers - Sink Or Swim
+- Subculture - HYRDO
+- BODEGA - Images
+- Yves Tumor - Echolalia
+- Hannah Jadagu - What You Did
+- boygenius - $20
+- bar italia - Nurse!
+- Wombo - Slab
+- Bleach Lab - All Night
+- Eugene Blacknell - The Trip
+- Silver Car Crash - Pleasure Zone
+- ME REX - Infinity Worm
+- Geese - Cowboy Nudes
+- Beach Fossils - Seconds ([Download](https://music.apple.com/us/album/seconds/1669579209?i=1669579992&uo=4))
+- TVOD - Poppies
+- Deeper - Build a Bridge
+- Little Dragon - Slugs of Love
+- Spiritual Cramp - Talkin' On The Internet
+- Madder Rose - If I Drift Away
+- Arlo Parks - Pegasus (ft. Phoebe Bridgers)
+- Mary Timony - Dominoes
+- Fazerdaze - Bigger
+- Gray Uzbekistan - Black Paraguay
+- The Linda Lindas - Little Bit 'O Soul \[From The Amazon Original Movie “Totally Killer”\]
+- Two Door Cinema Club - Sure Enough
+- Film School - Is This a Hotel?
+- King Gizzard & The Lizard Wizard - Theia
+- bar italia - Hi fiver
+- DAIISTAR - Tracemaker
+- Animal Ghosts - Everything
+- Biig Piig - Watch Me
+- Pip Blom - Tiger
+- The Dare - Sex
+- ShitKid - Alright
+- Momma - Sunday
+- Flasher - Eastern Ave
+- Slow Pulp - Slugs
+- Automatic - Venus Hour (Peanut Butter Wolf Remix)
+- Flat Worms - Time Warp in Exile
+
+## Dec 12, 2023 - Ashley Stancil
+
+- Gretel Hänlyn - Drive
+- Eyedress - Jealous
+- J4 - Medicine
+- STRFKR - Armatron
+- Crumb - Le Temple Volant
+- Car Seat Headrest - Something Soon
+- The Marías - Hush
+- Sorelle - You Said It
+- Julia, Julia - Fever In My Heart - N8NOFACE Remix
+- Black Honey - All My Pride
+- crushed - waterlily
+- Eugene Blacknell - The Trip
+- cumgirl8 - cicciolina
+- Freedom Fry - Shaky Ground
+- Khruangbin - Maria También
+- Mhaol - Gender Studies
+- Mhaol - Asking For It
+- Jockstrap - Greatest Hits
+- Prima Queen - Chew My Cheeks
+- CASTLEBEAT - Research
+- Mindchatter - It's Ok (It's Not Ok)
+- The Black Angels - My Tornado
+- Antony Szmierek - The Hitchhiker's Guide to the Fallacy
+- Chairlift - Bruises
+- TSHA - Time
+- Le Tigre - Deceptacon (DFA remix)
+- Blouse - Into Black
+- Jessica Winter - Like A Knife
+- Deka Sul - Aurora
+- The Breeders - Saints ([Download](https://music.apple.com/us/album/saints/1251495447?i=1251496243&uo=4))
+- St. Vincent - Rattlesnake
+- Jenn Champion - Push
+- Coco - Last of the Loving
+- De Lux - New Summers
+- Yaya Bey - meet me in brooklyn
+- Kid Cudi - Pursuit Of Happiness (nightmare)
+- Sleaford Mods - West End Girls
+- Black Canada - Green Ireland
+- Chromatics - Girls Just Wanna Have Some
+- lonelyboy - candy - lofi
+- The Knife - Heartbeats
+- Hana Vu - Crying on the Subway
+- Kevin Morby - Harlem River After Hours Dub (Peaking Lights Remix)
+- All Good Funk Alliance - Sunshine Today
+- The Pogues - Fairytale of New York (feat. Kirsty MacColl) - Edit
+- Vince Guaraldi Trio - Linus And Lucy
+- ShitKid - Alright
+- HighSchool - August 19
+- Fazerdaze - Come Apart
+- Chastity Belt - Hollow
+- Blondshell - Olympus
+- Yo La Tengo - Our Way to Fall
+- Ellena - Searching
+- Tim Legend - When the World Ended
+
+## Dec 5, 2023 - Bruce
+
+- A Guy Called Gerald - Voodoo Ray
+- Young Fathers - Holy Ghost
+- Yves Tumor - Gospel For A New Century
+- Jockstrap - Greatest Hits
+- Automatic - Venus Hour (Peanut Butter Wolf Remix)
+- Water From Your Eyes - Out There - The Dare Version
+- Biig Piig - Watch Me
+- Ellie - Best mistake
+- Link Wray - Batman Theme
+- Stereolab - Metronomic Underground - LP- Wagon Christ Mix
+- Stereolab - Wow And Flutter
+- Stereolab - Miss Modular
+- St. Vincent - Rattlesnake
+- boygenius - Not Strong Enough ([Download](https://music.apple.com/us/album/not-strong-enough/1666138312?i=1666138718&uo=4))
+- boygenius - Satanist
+- boygenius - Anti-Curse
+- boygenius - $20
+- Hannah Jadagu - Warning Sign
+- Hannah Jadagu - Your Thoughts Are Ur Biggest Obstacle
+- Hannah Jadagu - Say It Now
+- Hannah Jadagu - What You Did
+- Young Fathers - Tell Somebody
+- Young Fathers - Rice
+- Young Fathers - Sink Or Swim
+- Young Fathers - I Saw
+- bar italia - changer
+- bar italia - NOCD
+- bar italia - my kiss era
+- bar italia - F.O.B.
+- Soul Swingers - Brighter Tomorrow
+- ME REX - Infinity Worm
+- ME REX - Oliver
+- ME REX - Halley
+- ME REX - Giant Giant Giant
+- Silver Car Crash - Interference
+- Silver Car Crash - Sun Dried Tomatoes
+- Silver Car Crash - Crime
+- Silver Car Crash - Pleasure Zone
+- King Krule - Seaforth
+- Beach Fossils - Don't Fade Away
+- Wombo - Snakey
+- Deeper - Everynight
+- Wild Nothing - Dial Tone
+- Momma - Bang Bang
+- Echo Upstairs - All the Stars
+- Scowl - Psychic Dance Routine
+
+## Nov 28, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Mindchatter - Cash
+- TV Girl - Average Guy (Blame)
+- Yo La Tengo - Stockholm Syndrome
+- U.S. Girls - Pearly Gates
+- ShitKid - Get jealous
+- Romare - L.U.V
+- Warpaint - Champion
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- The Knife - High School Poem
+- Blonde Redhead - More Coda
+- Half Waif - Turn Me Around
+- lonelyboy - forget me too - lofi
+- Emily Haines - I Will Remember You
+- Chromatics - Into The Black (Instrumental)
+- lonelyboy - drunk face - lofi
+- Water From Your Eyes - Out There - The Dare Version
+- Liv.e - Wild Animals
+- Biig Piig - Watch Me
+- Hazel English - Heartbreaker
+- All Good Funk Alliance - Face the Polls
+- uh - attention
+- Little Simz - Gorilla
+- Cloud Management - Electric CD Version 2
+- Lana Del Rey - Taco Truck x VB
+- Andrew Ashong - Washed in You - Wu-Lu Remix feat. Lex Amor
+- Tyzo Bloom - Lucky
+- Milk & Bone - Ride or Die
+- NOT THE TWOS - PARADISE
+- DAIISTAR - Tracemaker
+- YACHT - Two Heads
+- lonelyboy - the kids aren't alright - lofi
+- Just Mustard - Frank
+- Just Mustard - Deaf
+- Just Mustard - I Am You
+- ill peach - BLOOM
+- Kemba - The Feels (feat. Portugal. The Man)
+- Pravz - Missed Calls
+- Tricky - Brand New You're Retro - Leftfield Remix
+- The Dare - Sex
+- Jouska - Why'd You Leave Me in the Red?
+- lonelyboy, 2pac, nom de plume - california love - lofi
+- Peaking Lights - Dreams
+- Automatic - Highway
+- Marta Del Grandi - Snapdragon
+
+## Nov 21, 2023 - Bruce
+
+- Sneaks - PBNJ
+- Folly Group - Strange Neighbour
+- Silver Car Crash - Pleasure Zone
+- ME REX - Giant Giant Giant
+- Tiger Castle - Buyer's Market
+- Holy Ship - Godless You
+- Radiator Hospital - Sweetness Of Yr Vision
+- bar italia - glory hunter
+- Two Door Cinema Club - Sure Enough
+- Explosions In The Sky - Ten Billion People
+- Eugene Blacknell - The Trip
+- Link Wray & The Wraymen - Deuces Wild
+- Man of Moon - Sign
+- The Thermals - Test Pattern
+- Contra Party - Sinking a Feeling
+- Ringo Deathstarr - Acid Tongue
+- Car Seat Headrest - Cosmic Hero
+- Crystal Canyon - Catatonia (Single)
+- Ceruleum - Frayed
+- Animal Ghosts - Everything
+- Grace Jones - Walking In The Rain
+- Kool & The Gang - Life Is What You Make It
+- SAULT - Free
+- Greentea Peng - Downers
+- Sudan Archives - Nont For Sale
+- Young Fathers - Ululation
+- Nabihah Iqbal - Dreamer
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Beach Fossils - Out in the Way (feat. Wild Nothing)
+- Beach Fossils - Down the Line
+- Beach Fossils - This Year
+- Beach Fossils - Seconds ([Download](https://music.apple.com/us/album/seconds/1669579209?i=1669579992&uo=4))
+- Beach Fossils - Tough Love
+- GIFT - When You Feel It Come Around - Peel Dream Magazine Remix
+- Brian Damage - Miserable Schemes
+- Richard Normal Valentine - Alive
+- Mary Timony - Dominoes
+- The Reds, Pinks and Purples - What Will Heaven Be Like
+- Plague Pits - The Dignity Of Serfdom
+- Sleater-Kinney - Say It Like You Mean It
+- Yves Tumor - Echolalia
+- Stereolab - Super-Electric
+- Machine Girl - Cyan Hardcore
+
+## Nov 14, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Descartes A Kant - After Destruction
+- Paramore - C’est Comme Ça (Re: Wet Leg)
+- U.S. Girls - Rosebud
+- obli - Another Man - Sego Remix
+- bar italia - worlds greatest emoter
+- bar italia - twist
+- bar italia - my little tony
+- Interpol - Obstacle 1
+- Interpol - Evil
+- Interpol - Rest My Chemistry
+- Interpol - Everything Is Wrong
+- Interpol - The Rover
+- lonelyboy - trainstation
+- Sneaks - Money Don’t Grow on Trees
+- NEIL FRANCES - Gimme
+- Siouxsie And The Banshees - Dear Prudence
+- Sorcha Richardson - Somebody Told Me
+- Swim Deep - King City - Jennylee's Version
+- Slothrust - Pony
+- Fakear - Inner Forest
+- Lala Lala - HIT ME WHERE IT HURTS
+- Nirvana - Rape Me
+- Girl Ray - Hurt So Bad
+- The Beaches - Blame Brett
+- Reptaliens - Listening
+- Cloud Management - 0rten Pitch
+- The Kills - New York
+- The Kills - 103
+- The Kills - Bullet Sound
+- S. Work - Questionable
+- St. Vincent - Rattlesnake
+- Cocteau Twins - Lorelei
+- Night Tapes - Humans
+- Lola Young - Conceited
+- STRFKR - Golden Light
+- EKKSTACY - i walk this earth all by myself
+- George Clanton - Justify Your Life
+- Palace - Gravity - Bullion Remix
+- Ultraísta - Smalltalk - Four Tet remix - Bonus Track
+- I Monster - Daydream In Blue
+
+## Nov 7, 2023 - Bruce
+
+- Non Plus Temps - Continuous Hinge
+- Shopping - The Hype
+- bar italia - Nurse!
+- Flasher - Love Is Yours
+- King Gizzard & The Lizard Wizard - Theia
+- Yves Tumor - Gospel For A New Century
+- Fazerdaze - Little Uneasy
+- Deeper - Tele
+- Folly Group - Big Ground
+- Wombo - Slab
+- Amyl and The Sniffers - Security
+- The Breeders - Divine Mascis
+- Joy Division - Love Will Tear Us Apart
+- Fine Young Cannibals - Good Thing
+- SAULT - Don't Waste My Time
+- Jockstrap - Greatest Hits
+- Dumbo Tracks - Always Something - Indra Dunis Vocal Version
+- M.I.A. - Bad Girls
+- Queen Latifah - Wrath Of My Madness
+- Beastie Boys - Hey Ladies
+- Ice Cube - Check Yo Self
+- Link Wray & The Wraymen - Deuces Wild
+- Eugene Blacknell - The Trip
+- Young Fathers - I Heard
+- Young Fathers - Still Running
+- Young Fathers - Holy Ghost
+- Young Fathers - Border Girl
+- Young Fathers - I Saw
+- Young Fathers - Sink Or Swim
+- The Dandy Warhols - The Summer Of Hate
+- Ducks Ltd. - The Main Thing
+- Career Woman - Passing
+- Soft Science - Grip
+- ME REX - Infinity Worm
+- ME REX - Slow Worm
+- ME REX - Giant Giant Giant
+- Metallica - The Four Horsemen (Remastered)
+- Hazel English - Nine Stories
+- Two Door Cinema Club - Sun
+- Car Seat Headrest - Devil Moon
+- Subculture - Down in the Bowery
+- The Joy Formidable - Austere
+- bby - hotline
+- Spiritual Cramp - Talkin' On The Internet
+- Mhaol - Asking For It
+- Payfone - Day & Night
+
+## Oct 31, 2023 - Ashley Stancil
+
+- Uncle Acid & The Deadbeats - I'll Cut You Down
+- Agent Orange - Bloodstains (Original Version)
+- The Cure - The Hanging Garden
+- Death From Above 1979 - Right On, Frankenstein!
+- Pixies - Wave Of Mutilation
+- Pete And The Pirates - Blood Gets Thin
+- Joy Division - Disorder - 2007 Remastered Version
+- Metallica - The Four Horsemen (Remastered)
+- Radkey - Feed My Brain
+- Interpol - Evil
+- The Smiths - Pretty Girls Make Graves - 2011 Remastered Version
+- Metronomy - Trick or Treatz
+- My Bloody Valentine - Only Shallow - Remastered Version
+- Siouxsie And The Banshees - The Passenger
+- Starcrawler - Pet Sematary
+- Lana Del Rey - Season Of The Witch
+- Frankie Rose - A Forest
+- Slothrust - Rotten Pumpkin
+- Talking Heads - Psycho Killer
+- Bloc Party - Hunting For Witches
+- Bauhaus - Bela Lugosi's Dead (Official Version)
+- Black Sabbath - Children of the Grave
+- The Cure - Play For Today (Remastered LP Version)
+- The Kills - Superstition
+- Ministry - Every Day Is Halloween
+- Dead Man's Bones - Pa Pa Power
+- Echo And The Bunnymen - The Killing Moon
+- Arctic Monkeys - Perhaps Vampires Is A Bit Strong But…
+- Band of Horses - The Funeral
+- girl in red - October Passed Me By
+- The White Stripes - Blue Orchid
+- TV On The Radio - Wolf Like Me
+- Queens Of The Stone Age - My God Is The Sun
+- Metric - Help I'm Alive
+- Butthole Surfers - Sweat Loaf
+- Orbital - Satan - 30 Something Years Later Mix
+- Stars - I Died So I Could Haunt You
+
+## Oct 24, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Dry Cleaning - Magic of Meghan
+- Jockstrap - Good Girl
+- Two Door Cinema Club - Sure Enough
+- King Gizzard & The Lizard Wizard - Set
+- Jenn Champion - Good News Bad News (we're all gonna die)
+- Catching Flies - Satisfied (Ambient Reprise)
+- Hazel English - There She Goes
+- Slothrust - Somewhere Over the Rainbow
+- Yo La Tengo - Can't Forget
+- lonelyboy - strugglin' - lofi
+- NEIL FRANCES - Gimme
+- The Orwells - The Consumer
+- Spiritual Cramp - Herberts On Holiday
+- One Touch - Steppin' Out For More - Original Mix
+- Slothrust - Maybe Maybe
+- The Breeders - Saints - 2023 Remaster
+- Yeah Yeah Yeahs - Y Control
+- Yeah Yeah Yeahs - Date With The Night
+- Yeah Yeah Yeahs - Hysteric
+- Yeah Yeah Yeahs - Sacrilege
+- Yeah Yeah Yeahs - Burning
+- RIP Swirl - Love Song
+- Cherry Glazerr - Bad Habit
+- Cherry Glazerr - Touched You With My Chaos
+- Cherry Glazerr - Soft Like a Flower
+- Cherry Glazerr - Sugar
+- Sleep walker krow - Weekend
+- The Joy Formidable - Share My Heat
+- Drugdealer - Pictures of You
+- Metallica - The Four Horsemen (Remastered)
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Monster Rally - Sister Owls
+- Lala Lala - HIT ME WHERE IT HURTS
+- STRFKR - Always / Never
+- lonelyboy - guess who's back - lofi
+- bar italia - Jelsy
+- BEA1991 - Peachy Free
+- PACKS - Dishwater
+- Subculture - HYRDO
+- bby - money body
+- The Kills - 103
+- Car Seat Headrest - Vincent
+- Youth Lagoon - Prizefighter
+- Tim Legend - When the World Ended
+
+## Oct 17, 2023 - Bruce
+
+- Crasher - Whatever Dude
+- Deeper - This Heat
+- Folly Group - Sand Fight
+- Coalfalls - Stephenson Street
+- The Breeders - Go Man Go
+- DAIISTAR - Tracemaker
+- Metallica - The Four Horsemen (Remastered)
+- Fazerdaze - Bigger
+- Cherry Glazerr - Soft Like a Flower
+- Speedy Ortiz - Plus One
+- Terra Pines - Pinos Altos
+- Frankie and the Witch Fingers - Futurephobic
+- SIZ - What Does Moon Think
+- King Gizzard & The Lizard Wizard - Gila Monster
+- Primal Scream - Trainspotting
+- Lola Young - Conceited
+- Goat Girl - Badibaba
+- Dry Cleaning - New Job
+- Flasher - Little Things
+- Ultimate Painting - Ultimate Painting
+- Silverbacks - Fad '95
+- Soccer Mommy - Shotgun
+- Pip Blom - I Know I'm Not Easy To Like
+- Maritime - German Engineering
+- Frazier Chorus - Dream Kitchen
+- Johnny Marr - Somewhere
+- Soft Punch - My Head
+- Waves Crashing - Rose Hue
+- Letting Up Despite Great Faults - Cherry Splits
+- Flat Worms - Time Warp in Exile
+- The Epoxies - Need More Time
+- The Linda Lindas - Little Bit 'O Soul \[From The Amazon Original Movie “Totally Killer”\]
+- Bleach Lab - Nothing Left To Lose
+- Link Wray & The Wraymen - Deuces Wild
+- SAULT - Glory
+- Iniko - Jericho - LMR Pro Dancehall Mix
+- Lady Aicha & Pisko Cranes Original Fulu Mziki of Kinsasha - Mesami
+- BAMBII - WICKED GYAL
+- Young Fathers - Border Girl
+- Sleigh Bells - Rill Rill
+- Rahill - Fables
+- Mark Ronson - Late Night Feelings (feat. Lykke Li)
+- Biig Piig - Kerosene
+- Jungle - Back On 74
+
+## Oct 3, 2023 - Bruce
+
+- Peaking Lights - Mirror in the Sky
+- Young Fathers - Sink Or Swim
+- Jungle - Truth
+- Cherry Glazerr - Rabbit Hole
+- NEIL FRANCES - Head Straight
+- The Heavy Heavy - Real Love Baby
+- Lola Young - Money
+- Beacon - I'm the Answer
+- The CUSP - I See Faces
+- Metallica - The Four Horsemen (Remastered)
+- Atlantics - Television Girl
+- The Plimsouls - Now
+- Fine Young Cannibals - Johnny Come Home
+- The Specials - Concrete Jungle - 2015 Remaster
+- Joy Division - Transmission
+- Alvvays - After The Earthquake
+- Freak Slug - Radio
+- Flasher - Damage
+- Deeper - Transmogrified
+- Deeper - Feels
+- Deeper - Pink Showers
+- Deeper - Spray Paint
+- Deeper - Lake Song
+- Deeper - Everynight
+- Deeper - Build a Bridge
+- Eugene Blacknell - The Trip
+- TVOD - Poppies
+- The Bug Club - Marriage
+- Ratboys - Crossed that Line
+- Echo Ladies - Coming Home
+- Human Colonies - AIR 909
+- SIZ - Illuminated
+- Frankie and the Witch Fingers - Burn Me Down
+- Pale Sun - Blood Red
+- Julien Baker - Bite The Hand
+- shame - Baldur's Gate
+- Menomena - TAOS
+- Dry Cleaning - Magic of Meghan
+- Goat Girl - The Man
+- Home Counties - Dad Bod
+- Wombo - Snakey
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- Tender Trap - Train from King's Cross Station
+- bar italia - Nurse!
+- De Lux - Cool Up ([Download](https://music.apple.com/us/album/cool-up/6786665018?i=6786665020&uo=4))
+- Automatic - Electrocution
+- Bedlocked - All Over Again
+- Folly Group - Butt No Rifle
+- Goat - Join The Resistance - Edit
+- The Breeders - Saints ([Download](https://music.apple.com/us/album/saints/1251495447?i=1251496243&uo=4))
+
+## Sep 26, 2023 - Ashley Stancil
+
+- bby - hotline
+- De Lux - New Summers
+- bar italia - my little tony
+- TSHA - Time
+- Deap Vally - Baby I Call Hell - Deap Vally's Version
+- N'Dekho - Exile - Edit
+- Link Wray & The Wraymen - Deuces Wild
+- Eugene Blacknell - The Trip
+- Vanishing Twin - Afternoon X
+- Khruangbin - Maria También
+- Pollena - Away
+- L7 - Cooler Than Mars
+- Doctor Flake - Saya
+- The Breeders - Divine Mascis
+- The Breeders - Go Man Go
+- Metallica - The Four Horsemen (Remastered)
+- One Touch - Makin' Music
+- Lala Lala - Dream Song
+- Freak Slug - Kiss the Devil
+- Freedom Fry - Rescue
+- Fakear - About You
+- Beacon - Feel Something
+- Fazerdaze - Friends
+- Jockstrap - 50/50
+- Lipphead - Midnight Brain to Georgia
+- Cherry Glazerr - Sugar
+- Goat - Join The Resistance - Edit
+- NEIL FRANCES - dancing
+- Royal Blood - Shiner In The Dark
+- obli - Change
+- Slothrust - Pony
+- Soccer Mommy - Soak Up The Sun
+- The Moth & The Flame - Fade into You
+- lonelyboy - young black male - lofi
+- St. Vincent - Rattlesnake
+- Cults - I Took Your Picture
+- The Go! Team - Look Away, Look Away
+- JIM - Phoenix (Crooked Goth)
+- The Hives - Two Kinds Of Trouble
+- Maribou State - Feel Good (feat. Khruangbin) - Edit
+- Casino Versus Japan - It's Very Sunny
+- Elder Island - We Are the Water
+- Mitski - I'm Your Man
+- Ellena - Searching
+- Tim Legend - When the World Ended
+
+## Sep 19, 2023 - Bruce
+
+- Peaking Lights - Hey Sparrow
+- Bent - British Summertime
+- Jungle - Dominoes
+- Young Fathers - Border Girl
+- Panda Bear - Boys Latin
+- Spectrum - How You Satisfy Me
+- Wire - Mannequin - 2006 Remastered Version
+- The Clean - Point That Thing
+- Link Wray & The Wraymen - Deuces Wild
+- Julien Baker - Favor
+- boygenius - $20
+- Dry Cleaning - Gary Ashby
+- Baxter Dury - Celebrate Me
+- Parquet Courts - Walking at a Downtown Pace
+- The Prize - First Sight
+- Primal Scream - Trainspotting
+- Lauryn Hill - Doo Wop (That Thing)
+- Cibo Matto - Beef Jerky
+- M.I.A. - Go Off
+- A Tribe Called Quest - Check the Rhime
+- Arrested Development - I Wont Let You Down
+- YACHT - Overboogie
+- Moon Boots - Come Back Around
+- Metallica - The Four Horsemen (Remastered)
+- The B-52's - Give Me Back My Man
+- Siouxsie and the Banshees - Happy House
+- L7 - Shove - Remastered
+- Elastica - Stutter
+- Plastiscines - Ooh La La
+- The Linda Lindas - Growing Up
+- The Go! Team - Mayday
+- Fuzzbox - Rules And Regulations - 7" Mix
+- Peter Kruder - High Noon
+- How Horror Movies Should Sound - My Iron Lung
+- Aldous Harding - Revival
+- Juliana Hatfield - Roxanne
+- Weezer - Enter Sandman
+- Nilüfer Yanya - Rid Of Me
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- NEIL FRANCES - Music Sounds Better with You
+- Portugal. The Man - Steal My Sunshine (feat. Cherry Glazerr)
+- Gang Gang Dance - MindKilla
+- LCD Soundsystem - new body rhumba (from the film White Noise)
+- Foals - Late Night - Solomun Remix
+- Metric - Just The Once
+
+## Sep 12, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Peaking Lights - Mirror In The Sky
+- Goat - Unemployment Office
+- Mindchatter - Pull Me Back
+- PWR BTTM - Ugly Cherries
+- Dina Ögon - Pumpan
+- Metallica - The Four Horsemen (Remastered)
+- Romy - The Sea
+- Alvvays - Pharmacist
+- Shamir - Obsession ([Download](https://music.apple.com/us/album/obsession/1881538162?i=1881538474&uo=4))
+- Rozi Plain - Agreeing For Two - Maria Uzor Remix ([Download](https://music.apple.com/us/album/agreeing-for-two-maria-uzor-remix/1703588756?i=1703588768&uo=4))
+- NoSo - Suburbia ([Download](https://music.apple.com/us/album/suburbia/1783175530?i=1783175690&uo=4))
+- Plague Vendor - Keep It Up ([Download](https://music.apple.com/us/album/saturday-night-shakes/1485062969?i=1485063010&uo=4))
+- Courtney Barnett - Different Now ([Download](https://music.apple.com/us/album/different-now-feat-chastity-belt/1697488054?i=1697488059&uo=4))
+- Gina Birch - I Play My Bass Loud
+- Tiny Deaths - The Gardener ([Download](https://music.apple.com/us/album/the-gardener/1182495019?i=1182495175&uo=4))
+- Deka Sul - Scion ([Download](https://music.apple.com/us/album/scion/1760021042?i=1760021046&uo=4))
+- Blonde Redhead - Swing Pool ([Download](https://music.apple.com/us/album/swing-pool/1049031706?i=1049032235&uo=4))
+- Blonde Redhead - Futurism vs. Passeism Part 2 ([Download](https://music.apple.com/us/album/futurism-vs-pass%C3%A9ism-pt-2/1120056844?i=1120057117&uo=4))
+- TreDay - Suicide Letter
+- Blonde Redhead - For the Damaged Coda ([Download](https://music.apple.com/us/album/for-the-damaged-coda-extra-track/40702141?i=40702139&uo=4))
+- Blonde Redhead - Equus ([Download](https://music.apple.com/us/album/equus/1027461699?i=1027463168&uo=4))
+- Blonde Redhead - 23
+- Blonde Redhead - Here Sometimes ([Download](https://music.apple.com/us/album/here-sometimes/384912545?i=384912550&uo=4))
+- Blonde Redhead - Dripping ([Download](https://music.apple.com/us/album/dripping/880642460?i=880642463&uo=4))
+- Blonde Redhead - Big Song ([Download](https://music.apple.com/us/album/big-song/1136094385?i=1136094710&uo=4))
+- Blonde Redhead - Before ([Download](https://music.apple.com/us/album/before/1783170731?i=1783170961&uo=4))
+- Blonde Redhead - Snowman
+- Technology + Teamwork - Big Blue ([Download](https://music.apple.com/us/album/big-blue/1659711682?i=1659711683&uo=4))
+- Pleasure Chest - Radar ([Download](https://music.apple.com/us/album/radar/1656589777?i=1656589778&uo=4))
+- Delilah Holliday - Silent Streets ([Download](https://music.apple.com/us/album/silent-streets/1753779457?i=1753779461&uo=4))
+- Empress Of - I'm Your Empress Of ([Download](https://music.apple.com/us/album/im-your-empress-of/1647279266?i=1647279267&uo=4))
+- PAINT - Rokc Muzik ([Download](https://music.apple.com/us/album/rokc-muzik/1775761632?i=1775761638&uo=4))
+- Jungle - Us Against The World ([Download](https://music.apple.com/us/album/us-against-the-world/1676151993?i=1676151998&uo=4))
+- Jungle - You Ain't No Celebrity
+- Jungle - Holding On ([Download](https://music.apple.com/us/album/holding-on/1676151993?i=1676152262&uo=4))
+- Jungle - Coming Back ([Download](https://music.apple.com/us/album/coming-back/1676151993?i=1676152490&uo=4))
+- Maral - setar rock ([Download](https://music.apple.com/us/album/setar-rock/1691784799?i=1691784810&uo=4))
+- Eugene Blacknell - The Trip
+- Fazerdaze - Come Apart
+- Biig Piig - In the Dark ([Download](https://music.apple.com/us/album/in-the-dark/1653494535?i=1653495242&uo=4))
+- Rubblebucket - Abbreviation
+- Air - Blade ([Download](https://music.apple.com/us/album/blade/1695971559?i=1695971868&uo=4))
+- FILLY - Piece of Art ([Download](https://music.apple.com/us/album/piece-of-art/1680965317?i=1680965519&uo=4))
+- Shabazz Palaces - Chocolate Souffle ([Download](https://music.apple.com/us/album/chocolate-souffle/1494246347?i=1494246352&uo=4))
+- U.S. Girls - Only Daedalus
+- Lucius - Two of Us On the Run ([Download](https://music.apple.com/us/album/two-of-us-on-the-run/1881659005?i=1881659152&uo=4))
+- Tim Legend - When the World Ended
+
+## Sep 5, 2023 - Bruce
+
+- Non Plus Temps - Continuous Hinge
+- Peaking Lights - Dream Beat - Romare Remix ([Download](https://music.apple.com/us/album/dream-beat-romare-remix/1775778273?i=1775778656&uo=4))
+- The Orb - Little Fluffy Clouds
+- Diamond Day - Fiction Feel ([Download](https://music.apple.com/us/album/fiction-feel/1718617013?i=1718617197&uo=4))
+- Automatic - Skyscraper (GUM & Ginoli Remix)
+- Art Of Noise - Paranoimia (feat. Max Headroom) ([Download](https://music.apple.com/us/album/paranoimia-feat-max-headroom-7-mix-2017-remastered-version/1227792054?i=1227792191&uo=4))
+- Nightmares On Wax - Typical
+- St. Vincent - Rattlesnake
+- Link Wray & The Wraymen - Deuces Wild
+- M.I.A. - Finally ([Download](https://music.apple.com/us/album/finally/1443271634?i=1443271652&uo=4))
+- Sudan Archives - FLUE ([Download](https://music.apple.com/us/album/flue/1631632022?i=1631632422&uo=4))
+- Greentea Peng - Free My People (feat. Simmy & Kid Cruise) ([Download](https://music.apple.com/us/album/free-my-people-feat-simmy-kid-cruise/1562003202?i=1562003223&uo=4))
+- SAULT - Don't Waste My Time
+- Jungle - Back On 74
+- Santigold - Chasing Shadows ([Download](https://music.apple.com/us/album/chasing-shadows/1054734475?i=1054734485&uo=4))
+- Warpaint - Undertow
+- The Railway Children - A Pleasure ([Download](https://music.apple.com/us/album/a-pleasure/714598785?i=714600101&uo=4))
+- CVC - Good Morning Vietnam - Single Mix
+- Gaadge - Oh Wonder ([Download](https://music.apple.com/us/album/oh-wonder/1685994384?i=1685994390&uo=4))
+- The Shivas - It's All In Your Head ([Download](https://music.apple.com/us/album/its-all-in-your-head/1476302574?i=1476303238&uo=4))
+- Yard Act - The Trench Coat Museum
+- Metallica - The Four Horsemen (Remastered)
+- Eugene Blacknell - The Trip
+- Mindchatter - It's Been You ([Download](https://music.apple.com/us/album/referees-dont-fall-in-love/1767145668?i=1767145831&uo=4))
+- La Luz - T.V. Dream
+- Reptaliens - I Feel Fine
+- Deeper - Build a Bridge
+- Men I Trust - Billie Toppy
+- Swiss Portrait - Paralyzed
+- Christopher Young - Shipping News
+- Parquet Courts - Freebird II
+- Sleigh Bells - Rill Rill
+- CSS - Alala ([Download](https://music.apple.com/us/album/alala/202930093?i=202930107&uo=4))
+- Archers Of Loaf - Wrong
+- Batbait - Talk
+- Pond - Sweep Me Off My Feet
+- Tenacious D - Wicked Game
+- Horse Jumper of Love - Singing by the Sink ([Download](https://music.apple.com/us/album/singing-by-the-sink/1680255472?i=1680256134&uo=4))
+- Yeah Yeah Yeahs - Spitting Off the Edge of the World - Lush Version
+- Bong Wish - Hazy Road ([Download](https://music.apple.com/us/album/hazy-road/1827617896?i=1827617899&uo=4))
+- Far Caspian - Arbitrary Task ([Download](https://music.apple.com/us/album/arbitrary-task/1671540622?i=1671540627&uo=4))
+- Tony Molina - I'm Not Down
+- Bully - Hard to Love
+- Private Lives - Hit Record
+- Spunsugar - It Never Gave Me Anything
+- How Strange It Is - Control ([Download](https://music.apple.com/us/album/control/1689599115?i=1689599297&uo=4))
+- The Linda Lindas - Too Many Things
+- Woolbright - Thursday ([Download](https://music.apple.com/us/album/thursday/1586538145?i=1586538147&uo=4))
+
+## Aug 29, 2023 - Ashley Stancil
+
+- The Breeders - Cannonball ([Download](https://music.apple.com/us/album/cannonball/1251495447?i=1251496094&uo=4))
+- L7 - Pretend We're Dead
+- Wet Leg - Angelica
+- Bikini Kill - Rebel Girl
+- Sleater-Kinney - I Wanna Be Your Joey Ramone
+- Limp Bizkit - Nookie
+- Le Tigre - TKO
+- The Linda Lindas - Oh! ([Download](https://music.apple.com/us/album/oh/1573740650?i=1573740651&uo=4))
+- Japanese Breakfast - Everybody Wants to Love You
+- Link Wray & The Wraymen - Deuces Wild
+- Miss Grit - Don't Wander
+- Lava La Rue - Widdit
+- Cibo Matto - 10th Floor Ghost Girl
+- The Go! Team - Whammy-O
+- warner case - summer on the inside
+- De La Soul - Buddy (Native Tongue Decision Version)
+- Jockstrap - Greatest Hits
+- Dry Cleaning - Strong Feelings
+- audiobooks - The English Manipulator
+- Laundromat - Humans
+- Automatic - New Beginning
+- The Derevolutions - Bad King Kong
+- YACHT - Psychic City - Classixx Remix
+- Metallica - The Four Horsemen (Remastered)
+- John Gorka - I'm From New Jersey ([Download](https://music.apple.com/us/album/im-from-new-jersey/254949939?i=254951497&uo=4))
+- Mainland Break - One Way Ticket to Midnight ([Download](https://music.apple.com/us/album/one-way-ticket-to-midnight/1681799279?i=1681799282&uo=4))
+- Death Valley Girls - I Am a Wave
+- Sunflower Bean - I Don’t Have Control Sometimes ([Download](https://music.apple.com/us/album/i-dont-have-control-sometimes/1886492532?i=1886492724&uo=4))
+- The Courtneys - Lost Boys
+- Public Body - Reset My Password
+- Gustaf - Book ([Download](https://music.apple.com/us/album/book/1574926092?i=1574926097&uo=4))
+- Nation of Language - Gouge Away
+- Eugene Blacknell - The Trip
+- The Mighty Lemon Drops - Inside Out
+- The Chameleons - Swamp Thing
+- The Stone Roses - Fools Gold - Remastered
+- Depeche Mode - Wagging Tongue - Wet Leg Remix
+- Treeboy & Arc - Midnight Mass
+- Diners - From My Pillow
+- hey i'm outside - Wrong
+- Versing - Circles
+- Faith Healer - I'm A Dog
+- Shady Bug - favor ([Download](https://music.apple.com/us/album/favor/1684300390?i=1684300739&uo=4))
+- Hurry - Around My Heart
+- Say Sue Me - Mind is Light
+
+## Aug 22, 2023 - Bruce
+
+- Hiatus Kaiyote - Blood And Marrow - Stro Elliot Remix
+- Little Dragon - Rush - Lil Silva Remix
+- Janelle Monáe - Dance or Die - feat. Saul Williams
+- Pussy Riot - PUNISH
+- The Derevolutions - Automate Your Soul
+- Dijon - Talk Down
+- Supershy - Feel Like Makin' Love (feat. Roberta Flack)
+- Céu - Teju Na Estrada
+- Link Wray - Batman Theme
+- Kid Fears - Lemon
+- Say She She - Astral Plane
+- Lija Fonner - Girl Who Can't Say No
+- Dressy Bessy - Baby Six String
+- Girl Ray - Show Me More
+- José González - Head On - Miss Grit Remix
+- YACHT - Finger In Your Eye
+- HARMONY'S CUDDLE PARTY - BOSTON LOVERS
+- Hannah Jadagu - Say It Now
+- Arlo Parks - Devotion
+- Metallica - The Four Horsemen (Remastered)
+- The Mighty Lemon Drops - Like An Angel
+- The Primitives - Crash
+- The Darling Buds - Long Day In The Universe (Remix)
+- That Petrol Emotion - Swamp
+- Nathan Lane - Overture
+- The Lemon Twigs - What You Were Doing
+- CVC - Sophie
+- Swiss Portrait - Cassette
+- JW Francis - Swooning
+- Mainland Break - Split Time
+- Yard Act - The Trench Coat Museum
+- Baxter Dury - Aylesbury Boy
+- Ian Dury & The Blockheads - Reasons To Be Cheerful, Part 3
+- Panda Bear - Go On
+- Venera's Kiss - Starfall
+- Helios - Fainted Fog
+- Nation of Language - Wounds of Love
+- Nation of Language - Across That Fine Line
+- Nation of Language - On Division Street
+- Nation of Language - Weak In Your Light - Daniel Avery Remix
+- Nation of Language - Stumbling Still
+- Flasher - Love Is Yours
+
+## Aug 15, 2023 - Bruce
+
+- The Go! Team - Apollo Throwdown (Star Slinger Remix)
+- Rahill - Aht Uh Mi Hed
+- Rahill - Fables
+- The Meters - Cissy Strut - Single Version
+- Rosemary Martins - Love to Love You Baby
+- BAMBII - WICKED GYAL
+- Yehudit Ravitz - Hakol Beseder - Omri Smadar Remix
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Hether - When U Loved Me
+- Nilüfer Yanya - Keep on Calling
+- Pond - The Weather
+- Sudan Archives - Limitless
+- Jack Johnson - Better Together - Nightmares On Wax Mix
+- 79.5 - Club Level - Eli Escobar Remix
+- Walter ME - Fruit Om - Original Mix
+- The Luyas - Too Beautiful to Work
+- Gang Gang Dance - Lotus
+- Kiwi - I Feel Better
+- Hazy Sour Cherry - Strange World
+- Little Dragon - Slugs of Love
+- Wolf Parade - I'll Believe In Anything
+- Squid - Swing (In A Dream)
+- Metallica - The Four Horsemen (Remastered)
+- Wall Of Voodoo - Ring of Fire
+- Robyn Hitchcock - The Shuffle Man
+- Film School - Don't You Ever
+- Soccer Mommy - Soak Up The Sun
+- Beach Fossils - Seconds ([Download](https://music.apple.com/us/album/seconds/1669579209?i=1669579992&uo=4))
+- Teenage Fanclub - Catholic Education
+- Link Wray & The Wraymen - Deuces Wild
+- LCD Soundsystem - Someone Great
+- Wednesday - Bath County
+- Sonny & The Sunsets - Waiting
+- Lawn - Down
+- Maggie Gently - Don’t Have Time
+- Fazerdaze - Flood Into
+- The Shivas - Love Buzz
+- Locate S,1 - Danielle
+- Girl Ray - Up
+- Extra Medium Pony - truly nervous
+- Deeper - Build a Bridge
+- Being Dead - Treeland
+- Airhockey - Always Late
+
+## Aug 8, 2023 - Ashley Stancil
+
+- Shirley Bassey - Spinning Wheel - DJ Spinna Remix
+- Propellerheads - Spybreak
+- Sarah Vaughan - Whatever Lola Wants - Gotan Project Remix
+- Gladys Knight & The Pips - I Heard It Through The Grapevine - The Randy Watson Experience Sympathy For The Grapes Mix
+- Uncle Acid & The Deadbeats - I'll Cut You Down
+- Mindchatter - Day Dreams
+- Girl Ray - Tell Me
+- Spiritual Cramp - Smash The Phone
+- Bonobo - Fold
+- Peaking Lights - Peace
+- Meduulla - Limbo
+- Blood Cultures - Best for You
+- Reptaliens - Listening
+- Royal Blood - Pull Me Through
+- Cherry Glazerr - Had Ten Dollaz
+- The CUSP - Money - Peaking Lights Flying Faders Dub
+- U.S. Girls - 4 American Dollars
+- Nightmares On Wax - Yeah You!
+- Metallica - The Four Horsemen (Remastered)
+- Fever Ray - Kandy
+- Jurassic 5 - Quality Control
+- Campdogzz - Weighty Mist
+- Eugene Blacknell - The Trip
+- Nightmares On Wax - Come On Then
+- Generationals - Put a Light On
+- Sego - MALIBU MARY
+- Blaketheman1000 - Ibuprofen
+- Alvvays - Dreams Tonite
+- E.VAX - What About You
+- Death Valley Girls - I Am a Wave
+- Yard Act - The Trench Coat Museum
+- Phoenix - Holdin' on Together
+- The Poets Of Rhythm - Smilin' (While You're Crying)
+- Urban Heat - Goodbye Horses
+- E.VAX - Karst
+- Earth Girl Helen Brown - Feed Me
+- Eyes of Others - Once, Twice, Thrice
+- A Giant Dog - A Daydream
+- lonelyboy - california love - lofi
+- Tim Legend - When the World Ended
+
+## Aug 1, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Queens of the Stone Age - Paper Machete
+- Agar Agar - The visit
+- Holy Fuck - Deleters - Palms Trax Remix
+- McKinley Dixon - Run, Run, Run
+- Jungle - Back On 74
+- Kobretti - After Midnight - Phaze Dee Remix
+- The Hives - Rigor Mortis Radio
+- Sylvan Esso - Sunburn
+- Decisive Pink - Haffmilch Holiday
+- A Giant Dog - I Believe
+- Le Tigre - Deceptacon (DFA remix)
+- Metallica - The Four Horsemen (Remastered)
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Sweeping Promises - Walk in Place
+- Leyya - Superego
+- Spookystack - The Chambermaid
+- Marta - Moving Through Water
+- Free The Birds - Baby's Gone
+- Tristen - Dream Within a Dream
+- Joywave - Tongues
+- Ghost Car - Basta - Remix
+- Local Natives - Dark Days \[Feat. Sylvan Esso\]
+- Blonde Redhead - Snowman
+- A Beacon School - Jon
+- Weezer - Enter Sandman
+- Tkay Maidza - Where Is My Mind?
+- Dr. Dog - Here Comes the Hotstepper
+- Lou Hayter - My Baby Just Cares for Me - Edit
+- Jenn Champion - Owner of a Lonely Heart
+- E.VAX - New Words
+- Psychemagik - Mink & Shoes Feat. Navid Izadi - Original Mix
+- The Kills - New York
+- Holy Fuck - Lost Cool
+- Jordana - Jump the Turnstile
+- Dirty Art Club - Lux Obscura
+- Pip Blom - Tiger
+- K*ners - Do What I Wanna Do
+- Knife Wife - Dreamland
+- KEYAH/BLU - til bliss
+- E.VAX - Karst
+- Suzi Wu - Taken Care Of
+- Ela Minus - dominique
+- Beacon - Feel Something
+- Cool Company - Habit
+- Billie Eilish - Therefore I Am
+- obli - Change
+- Khruangbin - So We Won't Forget
+- X Techno - 31
+- Tim Legend - When the World Ended
+
+## Jul 25, 2023 - Bruce
+
+- Appliance - Flf (Precious Bodily Fluids) - Edit
+- Kruder & Dorfmeister - King Size
+- Inter B - Trip to 016
+- DJ Black Low - Drive Through
+- Falle Nioke - Leywole - Edit
+- Ali's Archive - Whammesi
+- Machine Girl - Frenesi - Machine Girl GabberTrap Mix
+- Gang Gang Dance - MindKilla
+- Link Wray - Batman Theme
+- Film School - Influencer
+- Psychic Love Child - All 6's & 7's
+- Emerald Comets - Castle Inside
+- Wireheads - Hook Echo
+- Palm Ghosts - The Painful Truth - Deconstructed
+- Night Driving In Small Towns - Nothing to Do
+- Fun With Ether - Spirit Kid
+- Metallica - The Four Horsemen (Remastered)
+- Silversun Pickups - Booksmart Devil
+- Le Tigre - Eau D'bedroom Dancing
+- Non Plus Temps - Warm Launderette
+- Hazy Sour Cherry - No Fun
+- Gustaf - Book ([Download](https://music.apple.com/us/album/book/1574926092?i=1574926097&uo=4))
+- Automatic - Highway
+- Nilüfer Yanya - stabilise
+- Peach Kelli Pop - Black Magic
+- The Courtneys - Silver Velvet
+- Horsegirl - Billy
+- Lewsberg - The Corner
+- Baxter Dury - Cocaine Man
+- Amyl and The Sniffers - Guided By Angels
+- Steel Pole Bath Tub - Train to Miami
+- Japanese Breakfast - Head Over Heels
+- Phoebe Bridgers - Friday I’m In Love - Recorded at Spotify Studios NYC
+- Pom Pom Squad - Crimson + Clover
+- Chet Faker - No Diggity
+- YACHT - Multi-Family Garage Sale
+- The Breeders - Happiness Is A Warm Gun
+- SAULT - Monsters
+- Sudan Archives - ChevyS10
+- KAYTRANADA - YOU'RE THE ONE
+- Backroom Productions - Definition Of A Track (Original Mix)
+- 79.5 - Terrorize My Heart (Disco Dub) - Instrumental
+- The Go! Team - Whammy-O
+- Telepathique - I'm Not the Man You Think I Am
+- Strawberry Machine - Girl Friend
+
+## Jul 18, 2023 - Bruce
+
+- NEIL FRANCES - Little heartbeat,
+- Jockstrap - I Want Another Affair
+- Bartees Strange - Lady Luck
+- 79.5 - My Dream
+- Baxter Dury - White Coats
+- Remember Sports - Temporary Tattoo
+- De La Soul - Drawn
+- Metallica - The Four Horsemen (Remastered)
+- Eugene Blacknell - The Trip
+- Aldous Harding - Tick Tock
+- The Softies - Hello Rain
+- Big Thief - Shark Smile
+- Special Friend - Ami Spécial
+- XDS - UFO Let Me Go
+- Nada Surf - Inside of Love
+- Artichoke - The Market of Farms
+- Parquet Courts - Stoned and Starving
+- Non Plus Temps - Facts Sounds Like Myths
+- Wolf Parade - Fine Young Cannibals
+- Life Without Buildings - Let's Get Out
+- The Courtneys - Country Song
+- St. Vincent - Rattlesnake
+- Slow Pulp - Slugs
+- Slow Pulp - At It Again (Again)
+- Slow Pulp - High
+- Slow Pulp - Cramps
+- Dry Cleaning - Strong Feelings
+- Automatic - Calling It
+- Gustaf - Design
+- audiobooks - The Doll
+- Crystal Canyon - Judy Moody
+- THICK - Your Mom
+- Pom Pom Squad - Head Cheerleader
+- Film School - Tape Rewind
+- Cibo Matto - Beef Jerky
+- M.I.A. - Galang
+- Sudan Archives - OMG BRITT
+- Kid Cudi - Day 'N' Nite - Original
+- Miho Hatori - Tokyo Story
+- A Tribe Called Quest - Electric Relaxation
+- Souls Of Mischief - 93 'Til Infinity
+- LL Cool J - Luv You Better/Paradise (Skit)
+- Queen Latifah / Monie Love - Ladies First - Remastered Single/
+- Grandmaster Flash & The Furious Five - White Lines
+
+## Jul 11, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Death Valley Girls - More Dead
+- Humans - avec mes mecs
+- Caroline Rose - Everywhere I Go I Bring the Rain
+- obli - Too Far
+- Khruangbin - Maria También
+- Jean Dawson - Clear Bones
+- noonday underground - London
+- Pell - Flight
+- Metallica - The Four Horsemen (Remastered)
+- BRONCHO - Sandman
+- Fakear - Healing
+- Django Django - Black Cadillac
+- Smashville730 - close by
+- Mindy Meng Wang 王萌 - Mirror Flower 镜花水月
+- Pip Blom - Tiger
+- Boxed In - Miss You
+- Ghost Woman - On Your Own
+- Sweeping Promises - Eraser
+- Sweeping Promises - Shadow Me
+- Sweeping Promises - Walk in Place
+- Sweeping Promises - You Shatter
+- TV Girl - Higher Ground
+- TV Girl - Grapes Upon the Vine
+- The Polish Ambassador - Portal Hopping
+- Jungle - Romeo
+- jennylee - Boom Boom (Acoustic)
+- Mioclono - Blue Skies
+- Blonde Redhead - Melody Experiment
+- Olden Yolk - Takes One to Know One
+- Still Corners - Horses at Night
+- MADMADMAD - Mouse Rock
+- Caribou - Home
+- Parquet Courts - He's Seeing Paths
+- Toro y Moi - The Loop
+- Luis Navidad - Sleep Thief
+- De Lux - Heart
+- Arcade Fire - Sprawl II (Mountains Beyond Mountains)
+- The Breeders - Go Man Go
+- Kaitlyn Aurelia Smith - Have You Felt Lately? - Brijean Remix
+- JAWNY - Honeypie
+- YACHT - Shangri-La - Psychemagik Remix
+- Feist - Pleasure
+- X Techno - 31
+- PJ Harvey - A Child's Question, August
+
+## Jul 4, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Green Day - American Idiot
+- Kim Wilde - Kids In America
+- Bad Bad Hats - Super America (Demo)
+- M83 - On A White Lake, Near A Green Mountain
+- Jenn Champion - Surf Wax America
+- David Bowie - Young Americans - 2016 Remastered Version
+- Maggie Rogers - Alaska
+- Parquet Courts - N Dakota
+- Eugene Blacknell - The Trip
+- Pavement - Two States
+- Goat - Under No Nation
+- Biig Piig - American Beauty
+- Pussy Riot - Make America Great Again
+- lonelyboy - california love - lofi
+- SAULT - Living in America
+- Pixies - U-Mass
+- Lenny Kravitz - American Woman
+- St. Vincent - Rattlesnake
+- Lana Del Rey - A&W
+- Metallica - The Four Horsemen (Remastered)
+- Link Wray - Batman Theme
+- Rage Against The Machine - Freedom - Remastered
+- Pond - America's Cup
+- Yaya Bey - meet me in brooklyn
+- U.S. Girls - 4 American Dollars
+- Lana Del Rey - National Anthem - Radio Edit
+- Orbital - Halcyon And On And On
+- Luna - California (All The Way)
+- Youth Lagoon - Idaho Alien
+- L7 - American Society
+- Portugal. The Man - So American
+- Childish Gambino - This Is America
+- Yo La Tengo - Oklahoma, U.S.A.
+- Kid Cudi - Pursuit Of Happiness (nightmare)
+- The Cure - Club America
+- ScubaZ - California Paranoia
+- lonelyboy - california love - lofi
+- L7 - Dispatch From Mar-a-Lago
+- Lana Del Rey - American
+- Doug Blair - Michael's Lesson
+- Tim Legend - When the World Ended
+- The Forefront - Day of the Lord
+
+## Jun 27, 2023 - Ashley Stancil
+
+- Queens of the Stone Age - Paper Machete
+- Mindchatter - Growing Pains
+- Jockstrap - Greatest Hits
+- Grace Ives - Mansion
+- Mount Kimbie - You Look Certain (I’m Not So Sure)
+- Generationals - Strangers
+- Du Blonde - Message Deleted
+- Chris Shards - Say It Again 2.0
+- Yves Tumor - Echolalia
+- Khalia - High
+- DISPATCH - Upside Down
+- Khalia - High
+- Django Django - Gazelle
+- Slow Pulp - At Home
+- Eugene Blacknell - The Trip
+- Jungle - Dominoes
+- Billie Eilish - Bellyache
+- Yellow Days - Soul Smile
+- Trinix - Tainted Love
+- L7 - Burn Baby
+- Kid Cudi - Pursuit Of Happiness (nightmare)
+- Metallica - The Four Horsemen (Remastered)
+- Portugal. The Man - Champ (feat. Edgar Winter)
+- YACHT - Overboogie
+- Metronomy - I lost my mind - Metronomy x Jessica Winter
+- Lana Del Rey - Taco Truck x VB
+- DEMON QUEEN - Love Hour Zero
+- Kendrick Lamar - The Art of Peer Pressure
+- Portugal. The Man - Summer of Luv (feat. Unknown Mortal Orchestra)
+- Chris Shards - Say It Again 2.0
+- Jungle - Candle Flame
+- Flume - The Difference
+- lonelyboy - california love - lofi
+- De Lux - Giving Up
+- De Lux - Family
+- De Lux - Party
+- De Lux - Heart
+- De Lux - Conversations
+- De Lux - Sparks
+- De Lux - Work
+- De Lux - Timing
+- The Chemical Brothers - Got To Keep On
+- Katmando - Gravitation
+- JMSN - Cherry Pop
+- Jelani Blackman - Rise
+- Olivia Dean - The Hardest Part
+- Khruangbin - People Everywhere (Still Alive)
+- fearofmakingout - bodies
+- Tim Legend - When the World Ended
+
+## Jun 20, 2023 - Ashley Stancil
+
+- STRFKR - Sazed
+- Little Dragon - Slugs of Love
+- Generationals - Death Chasm
+- Automatic - Lucy
+- Horsegirl - Anti-glory
+- Nation of Language - Stumbling Still
+- Uncle Acid & The Deadbeats - Shockwave City
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Fuzz - KAMITSUKIGAME
+- Overmono - Good Lies
+- Rahill - Fables
+- Blonde Redhead - Snowman
+- Grace Ives - You or Nothing Else
+- The Knife - Afraid Of You
+- The Knife - Neon
+- The Knife - Heartbeats
+- The Knife - Pass This On
+- The Knife - Silent Shout
+- Fever Ray - If I Had a Heart
+- Fever Ray - To The Moon And Back
+- Fever Ray - Kandy
+- NEIL FRANCES - Music Sounds Better with You
+- Dream Wife - Mascara
+- Cool Sounds - 6 Or 7 More
+- Metallica - The Four Horsemen (Remastered)
+- Reptaliens - Listening
+- Abby Sage - Backwards Directions
+- Carlo Barboni - For stud
+- Nilüfer Yanya - Hey
+- Hether - Dreams
+- Ilsey - Heart of Gold (with Bon Iver)
+- Jenn Champion - (Don't Fear) The Reaper
+- The So So Glos - 3000 Miles
+- Sunflower Bean - Baby Don't Cry
+- Sego - BE KIND (REWIND)
+- bar italia - changer
+- CV Vision - My Autumn Has Come
+- Glüme - Body
+- Metronomy - Hold me tonight (feat. Porridge Radio)
+- Butthole Surfers - Sweat Loaf
+- POLIÇA - Blood Moon
+- Ellena - Searching
+- Tim Legend - When the World Ended
+
+## Jun 13, 2023 - Bruce
+
+- Payfone - Last Night in Sant Celoni - 12" Mix
+- Automatic - Skyscraper (GUM & Ginoli Remix)
+- Peter Bjorn And John - The Chills
+- bar italia - best in show
+- Pulsars - Worker Robot Droid ([Download](https://music.apple.com/us/album/worker-robot-droid/1572990074?i=1572990078&uo=4))
+- Non Plus Temps - Facts Sounds Like Myths
+- Hether - dirty claws
+- The Feelies - Raised Eyebrows
+- The Courtneys - Minnesota
+- The Chills - I Love My Leather Jacket
+- Metallica - The Four Horsemen (Remastered)
+- SAULT - Free
+- Kiwi - I Feel Better
+- Bad Bunny - Ojitos Lindos
+- Sofi Tukker - Jacaré
+- Machine Girl - Cyan Hardcore
+- PJ Harvey - A Child's Question, August
+- Lois - Evening In Paris
+- Cub - Motel 6
+- Gaze - Detail Queen
+- MILLY - Talking Secret
+- Beach Fossils - Numb
+- Keep - Sodawater
+- Soft Kill - Behind The Rain
+- Egg Hunt - We All Fall Down
+- Dry Cleaning - Don't Press Me
+- A Giant Dog - Different Than
+- Pale Blue Eyes - Takes Me Over
+- King Krule - Easy Easy
+- OG Tings - Du Sal Commence - Instrumental
+- freedom de dj - Vuma
+- DJ Black Low - Oskido
+- Kaynine - Don't Forget
+- freedom de dj - Vuma
+- M.I.A. - Paper Planes
+- De La Soul - Keepin' the faith
+- XTC - Dear God - 2001 - Remaster
+- Iggy Pop - Wild Love - 2023 Mix
+- Sisters Of Mercy - A Rock And A Hard Place
+- Mission Of Burma - That's When I Reach For My Revolver
+- Stereolab - Wow And Flutter
+- Yo La Tengo - Fallout
+- Cathedral Bells - Afterglow
+- Longwave - Tidal Wave
+- GIFT - Gumball Garden
+
+## Jun 6, 2023 - Bruce
+
+- Dry Cleaning - Hot Penny Day - Charlotte Adigéry & Bolis Pupul Remix
+- Hether - Nebulous Tango
+- King Krule - Seaforth
+- Baxter Dury - Celebrate Me
+- Jungle - Dominoes
+- SAULT - Let Me Go
+- Kid Cudi - PORSCHE TOPLESS
+- Metallica - The Four Horsemen (Remastered)
+- Foals - Birch Tree
+- Foals - My Number
+- Foals - Wake Me Up - Dan Carey Dub
+- Foals - Late Night - Solomun Remix
+- 12 RODS - My Year (This Is Going To Be)
+- Little Dragon - Slugs of Love
+- Chris Farren - Human Being
+- Cola - At Pace
+- Folly Group - Sand Fight
+- The Jim Yoshii Pile-Up - Jailhouse Rock
+- Alison's Halo - Dozen
+- Double Grave - In Wisconsin
+- Modest Mouse - Paper Thin Walls
+- Death and Vanilla - Out for Magic
+- Lande Hekt - Pottery Class
+- Explosions In The Sky & David Wingo - Alone Time
+- Mega Bog - Cactus People
+- Water From Your Eyes - Out There
+- Sweeping Promises - Eraser
+- Wombo - Slab
+- Fuzzbox - Love Is The Slug
+- bar italia - itv2
+- bar italia - Banks
+- bar italia - miracle crush
+- bar italia - Nurse!
+- Mark Peters - Switch On The Sky
+- Radiohead - You
+- The B-52's - Quiche Lorraine
+- The Wombats - Moving To New York
+- Appliance - Ex4
+- jennylee - Tickles
+
+## May 30, 2023 - Bruce
+
+- Charlotte Adigéry - Thank You
+- GINGE - Get It Right
+- Lava La Rue - G.O.Y.D.
+- ALASKALASKA - The Dots
+- Biig Piig - Feels Right
+- audiobooks - Beekeeper
+- Mellie - Flaw
+- Pond - Giant Tortoise
+- Pylon - Cool - Extra
+- Chisel - On Warmer Music
+- Wine Lips - Eyes
+- Jeff Rosenstock - Hey Allison!
+- All Girl Summer Fun Band - Grizzly Bear
+- Au Pairs - You
+- The Smile - The Opposite
+- Acetone - All The Time
+- Laundromat - Humans
+- Folly Group - Fashionista
+- Joy Division - Transmission
+- Liz Phair - Go West
+- Iggy Pop - Candy
+- Talking Heads - This Must Be The Place (Naive Melody) - Remastered
+- Metallica - The Four Horsemen (Remastered)
+- Magic Wands - Time
+- Corvair - Shady Town
+- bar italia - Nurse!
+- Acid Wave Band - Summer Moon
+- Landowner - Witch Museum
+- The Downhauls - Blindside
+- Cathedral Bells - Clinging to the Ground
+- Tombstones in Their Eyes - Numb
+- Guardian Singles - Manic Attraction
+- Blur - The Narcissist
+- Belle and Sebastian - When You're Not With Me
+- Eugene Blacknell - The Trip
+- Batbait - Quiet Smile
+- common goldfish - Shout Louder
+- Wet Leg - Angelica
+- Ice Cube - Wicked
+- M.I.A. - Double Bubble Trouble
+- Teddybears - Cho Cha - feat. CeeLo Green & The B-52's
+- Flasher - Love Is Yours
+- Automatic - Electrocution
+- Wussy - Ceremony
+
+## May 23, 2023 - Ashley Stancil
+
+- BABYMETAL - Monochrome
+- J4 - Medicine
+- 2oo7 - i go we go (None)
+- Jungle - Candle Flame - Opolopo Remix
+- slowthai - Feel Good
+- Metallica - The Four Horsemen (Remastered)
+- Highschool - Colt
+- Prima Queen - Chew My Cheeks
+- common goldfish - Low Lights and Throwback Tunes
+- GOON - Pink and Orange
+- STRFKR - Rawnald Gregory Erickson the Second
+- STRFKR - Bed-Stuy (Super Cop)
+- STRFKR - Girls Just Want To Have Fun
+- STRFKR - Bury Us Alive
+- STRFKR - While I'm Alive
+- STRFKR - Golden Light
+- STRFKR - Never Ever
+- STRFKR - Dear Stranger
+- STRFKR - Waited For It - Skeletron Mix
+- Thandii - Give Me A Smile
+- M.I.A. - Galang
+- Σtella - Up and Away
+- Maz - Maybe Love
+- Santigold - L.E.S. Artistes
+- bdrmm - Be Careful
+- Freedom Fry - Elle Est (L.A.)
+- SBTRKT - DEMONS
+- bar italia - Nurse!
+- bar italia - punkt
+- bar italia - F.O.B.
+- bar italia - Missus Morality
+- Eugene Blacknell - The Trip
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- The Knife - Heartbeats
+- Kae Tempest - Thinking Clearly
+- The Octopus Project - Vikram Vikram
+- YULLOLA - The Girl Who Lost the World
+- E.VAX - What About You
+- Nate Mercereau - Of Course That's Happening
+- Portugal. The Man - Thunderdome \[W.T.A.\] (feat. Black Thought & Natalia Lafourcade)
+- Craft Spells - Our Park By Night
+- Bayonne - Right Thing
+- Out Hud - It's for You
+- Rosie Thorne - You're My Future
+- Ya Tseen - Knives
+- Lana Del Rey - Say Yes To Heaven
+- Tim Legend - When the World Ended
+
+## May 16, 2023 - Bruce
+
+- Soccer Mommy - circle the drain
+- The Beths - When You Know You Know
+- Arlo Parks - Too Good
+- The Postal Service - The District Sleeps Alone Tonight
+- Sunflower Bean - I Don’t Have Control Sometimes ([Download](https://music.apple.com/us/album/i-dont-have-control-sometimes/1886492532?i=1886492724&uo=4))
+- Metallica - The Four Horsemen (Remastered)
+- audiobooks - Burnt Pictures
+- The Derevolutions - Now You Know My Name
+- Pond - Sweep Me Off My Feet
+- Wet Leg - Chaise Longue
+- Folly Group - Sand Fight
+- Interpol - PDA
+- Talking Heads - Psycho Killer
+- Non Plus Temps - Five Birds Named California
+- Public Body - Reset My Password
+- Cibo Matto - The Candy Man
+- M.I.A. - The One
+- Greentea Peng - Lose My Mind
+- Kid Cudi - Lovin’ Me (feat. Phoebe Bridgers)
+- Lava La Rue - Widdit
+- Santigold - Run the Road
+- Death Valley Girls - Magic Powers
+- boygenius - $20
+- Horsegirl - Anti-glory
+- swim school - see red
+- The Muffs - Sad Tomorrow
+- Silverbacks - Dunkirk
+- Spielbergs - Running All the Way Home
+- The National Honor Society - Control
+- Just Mustard - Seven
+- The Feelies - Raised Eyebrows
+- Flasher - Eastern Ave
+
+## May 9, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Thee Oh Sees - The Dream
+- JAWNY - adios
+- Crushed Stars - Haters
+- Habibi - Nice
+- E.VAX - Always
+- Portugal. The Man - Dummy
+- Dream Wife - Orbit
+- Car Seat Headrest - Famous
+- Deaton Chris Anthony - Shed Head
+- Chairlift - Bruises
+- Metallica - The Four Horsemen (Remastered)
+- Le Tigre - Deceptacon (DFA remix)
+- JW Francis - Going Home to a Party
+- Generationals - Hard Times for Heatherhead
+- Shout Out Louds - Tonight I Have To Leave It
+- Belle and Sebastian - When You're Not With Me
+- Sunflower Bean - Moment In The Sun
+- Washed Out - New Theory
+- Drug Store Romeos - Wonderous Place
+- GUM - Old Transistor Radio
+- Vundabar - Digital Forest
+- Yeah Yeah Yeahs - Wolf - Sextile Remix
+- E.VAX - Kolkata
+- Sextile - Disco
+- Alvvays - After The Earthquake
+- DOPE LEMON - Rose Pink Cadillac
+- E.VAX - Anything At All
+- TV On The Radio - DLZ
+- TV On The Radio - Will Do
+- MGMT - Electric Feel
+- Porridge Radio - The Rip
+- Lava La Rue - Renegade
+- Dead Or Alive - You Spin Me Round (Like a Record)
+- Eugene Blacknell - The Trip
+- Sleigh Bells - Rill Rill
+- Greentea Peng - Look To Him
+- Moon Panda - Slow Drive
+- The Hives - Bogus Operandi
+- Sweeping Promises - Eraser
+- Passion Pit - Sleepyhead
+- Jurassic 5 - What's Golden
+- The Operative - Disembodied
+- Goat - Soon You Die
+- STRFKR - Golden Light
+- Tim Legend - When the World Ended
+
+## May 2, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Mecca Normal - Ribbon
+- Issy Wood - Both
+- The Avalanches - Because I’m Me
+- Born At Midnite - Y o Y
+- Gang Starr - Step In The Arena
+- Metallica - The Four Horsemen (Remastered)
+- Star Slinger - Truth - Extended Version
+- Kid Cudi - Man on the moon
+- Nosaj Thing - Aquarium
+- bar italia - Quarrel
+- bar italia - fffffroffing
+- bar italia - angels
+- bar italia - miracle crush
+- bar italia - Banks
+- bar italia - Polly Armour
+- bar italia - Nurse!
+- Mindchatter - Young Folks
+- Mindchatter - Kerosene
+- Mindchatter - Human Shape
+- Mindchatter - It's Ok (It's Not Ok)
+- Mindchatter - Here I Go Again
+- Swim Deep - One Great Song and I Could Change the World
+- Radkey - Cat & Mouse
+- Cherry Glazerr - Had Ten Dollaz
+- Parts - Flowers
+- Haybaby - New Friends
+- Generationals - Turning The Screw
+- Sneaks - Hair Slick Back
+- Slothrust - Horseshoe Crab
+- Nosaj Thing - Aquarium
+- Negative Gemini - You Never Knew
+- Paul Edge - Quetelet Stick the Knife in
+- Sotory - The Watcher
+- Sun Ra & His Arkestra - Outer Spaceways Incorporated
+- George Clanton - It Makes the Babies Want to Cry
+- Death and Vanilla - A Flaw In the Iris
+- Kevin Morby - Harlem River After Hours Dub (Peaking Lights Remix)
+- Beach House - Holiday House
+- Jadu Heart - Heroin Song
+- Doug Blair - Michael's Lesson
+- Tim Legend - When the World Ended
+
+## Apr 25, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Wolf Alice - Moaning Lisa Smile
+- Sego - TANDANG
+- La Femme - Sur la planche 2013
+- Moon Duo - Stars Are the Light
+- Four Tet - Mango Feedback
+- Chromatics - Twist The Knife (Instrumental)
+- audiobooks - The Doll
+- YACHT - Manic Panic
+- De La Soul - A Roller Skating Jam Named "Saturdays"
+- Sofia Kourtesis - Madres
+- Metallica - The Four Horsemen (Remastered)
+- Fazerdaze - Thick of the Honey
+- Nabihah Iqbal - This World Couldn’t See Us
+- Still Corners - Berlin Lovers
+- Petite Noir - Blurry
+- Underground System - Nmani - Zeynep Erbay Remix
+- Portugal. The Man - Champ (feat. Edgar Winter)
+- Generationals - Waking Moment
+- Jockstrap - Greatest Hits
+- Swim Deep - Orange County - 2023 Version
+- Deary - Fairground
+- Earth Girl Helen Brown - Feed Me
+- Young Sagg - Jealous (feat. Snoop Dogg) - Instrumental
+- Death and Vanilla - Find Another Illusion
+- Baxter Dury - Aylesbury Boy
+- Kae Tempest - Love Harder
+- Night Tapes - Humans
+- Lavarr the Starr - Luxury Us Love
+- Kid Cudi - Man On The Moon
+- Eugene Blacknell - The Trip
+- KUNZITE - JUPITER
+- Sorry - Starstruck
+- Helium - Pat’s Trick
+- Goat - Let it Burn
+- Issy Wood - I'll hold
+- Nightmares On Wax - Breathe In
+- WITCH - Waile - Midnight Version
+- The Range - Ricercar
+- Blood Orange - Jesus Freak Lighter
+- Peaking Lights - Dreams
+- Good Sad Happy Bad - Shades
+- Nation of Language - Weak In Your Light
+- Ellena - Searching
+
+## Apr 18, 2023 - Bruce
+
+- Land of the Loops - Multi-Family Garage Sale (Bargain-Bin Mix)
+- Jockstrap - Greatest Hits
+- Megahertz - Aloha - Club Mix
+- Here We Go Magic - Alone But Moving
+- Dry Cleaning - Leafy
+- Portugal. The Man - Dummy
+- Sunflower Bean - Come For Me
+- Automatic - Automaton
+- Falle Nioke - Wonama yo ema
+- King Cruff - Soufflé
+- The Internet - Dontcha
+- Winston Surfshirt - Complicated (feat. Young Franco)
+- Cibo Matto - Sci-Fi Wasabi
+- LCD Soundsystem - Thrills
+- Sofi Tukker - Fantasy
+- Metallica - The Four Horsemen (Remastered)
+- Frankie Rose - DOA
+- alt-J - Fitzpleasure
+- Rumskib - Where are the Flowers
+- 100 gecs - 757
+- School Of Seven Bells - Ablaze
+- Terra Pines - Dream Big
+- boygenius - $20
+- U.S. Girls - Pearly Gates
+- Horsegirl - Beautiful Song
+- Submotile - Foreshadowing
+- The Sorels - Spring Break
+- Romero - Honey
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo ([Download](https://music.apple.com/us/album/samba-del-gringo/1683395495?i=1683395498&uo=4))
+- letherette - Woop Baby
+- Fujiya & Miyagi - UH
+- Ramya Nambessan - Oo Chollunno Oo Oo Chollunno
+- Music aLrabea - Oo antava oo oo antava pushpa song
+- Grace Jones - Pull Up To The Bumper
+- DJ Black Low - Jaiva Low
+- PinkPantheress - Boy's a liar Pt. 2
+- Sofi Tukker - Energia
+- Cool Kennedy - Wildin in the Street
+- p-rallel - soulboy - IZCO Remix
+- Shaggy - Boombastic - 7'' Original Edit
+- The Specials - Too Much Too Young - Live
+
+## Apr 11, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Buffalo Daughter - Socks, Drugs and Rock'n'roll
+- Slothrust - Birthday Cake
+- Moon Boots - Come Back Around
+- Bass Drum of Death - Everybody's Gonna Be There
+- Bad Bad Hats - Super America (Demo)
+- Biig Piig - Kerosene
+- Black Honey - Up Against It
+- Foshe - Private Party
+- Metallica - The Four Horsemen (Remastered)
+- ZHU - Faded - Odesza Remix
+- SBTRKT - DAYS GO BY
+- The Range - Violet
+- Generationals - Dirt Diamond
+- This Is The Kit - Inside Outside
+- Freedom Fry - Nothing Compares 2 U
+- Art School Girlfriend - I Would Die 4 U
+- Payfone - Day & Night
+- Adwaith - Sudd
+- Fujiya & Miyagi - Slight Variations
+- Lambchop - Little Black Boxes
+- NEU! - Im Glück - The National Remix
+- Vagabon - Carpenter
+- Samantha Crain - Pastime
+- TV Girl - Birds Dont Sing
+- Why Bonnie - 90 In November
+- Feist - Hiding Out In The Open
+- Fakear - Mashai
+- Link Wray - Deuces Wild
+- The Cusp - I See Faces (Transportation Vehicle Mix)
+- Handsome Boy Modeling School - Case Study
+- Aldous Harding - Tick Tock
+- Youth Lagoon - Idaho Alien
+- Lala Lala - Siren 042
+- Dry Cleaning - Swampy
+- Girl Ray - Everybody's Saying That
+- Sleep walker krow - Weekend
+- ENOLA - Metal Body
+- Yeah Yeah Yeahs - Burning
+- Sylvan Esso - Rewind
+- Ellena - Searching
+- Tim Legend - When the World Ended
+
+## Apr 4, 2023 - Ashley Stancil
+
+- Makthaverskan - Leda
+- Sego - TANDANG
+- Death Valley Girls - Magic Powers
+- Antony Szmierek - The Hitchhiker's Guide to the Fallacy
+- J4 - Medicine
+- audiobooks - Burnt Pictures feat. OneDa
+- The Black Angels - My Tornado
+- Belle and Sebastian - Give A Little Time
+- Metallica - The Four Horsemen
+- Dead Or Alive - You Spin Me Round (Like A Record)
+- YACHT - Finger In Your Eye
+- Gabi Garbutt - Panic
+- Portugal. The Man - Dummy
+- Moon King - Out Of Control
+- Peaking Lights - Suitcase (M. Pagliara Vocal Remix)
+- Fakear - Olele
+- Josephine Michaelson - Freaky Something
+- The Residents - Numb Erone
+- The Residents - Moisture
+- The Residents - This is a Man's Man's Man's World
+- Hazel English - Slide
+- Cat Power - Pa Pa Power
+- Florence + The Machine - Just A Girl
+- Algiers - Everybody Shatter
+- Algiers - I Can't Stand It!
+- U.S. Girls - Futures Bet
+- U.S. Girls - Only Daedalus
+- U.S. Girls - So Typically Now
+- Alice Merton - No Roots
+- Wombo - Snakey
+- Coco - Last of the Loving
+- The New Breed - The Trip
+- Handsome Boy Modeling School - How Does It Feel? (feat. Justin Warfield)
+- Petite Noir - Blurry (feat. Sampa the Great)
+- Hot Chip/Brian Eno/goddess - Line In The Sand (Alt Mix)
+- Christine and the Queens - Je te vois enfin
+- Bully - Lose You
+- M83 - Fantasy
+- Payfone - Paradise
+- Wu-Lu - Broken Homes
+- Broken Bells - We're Not In Orbit Yet…
+- Ellena - Searching
+- Tim Legend - When the World Ended
+
+## Mar 28, 2023 - Bruce
+
+- Sudan Archives - Come Meh Way
+- Grace Jones - Walking In The Rain
+- Cibo Matto - Beef Jerky (2006 Remaster)
+- M.I.A. - The One
+- Non Plus Temps - Continuous Hinge
+- The Courtneys - 90210
+- Courtney Barnett - Avant Gardener
+- Elastica - Stutter
+- Metallica - The Four Horsemen
+- Link Wray - Deuces Wild
+- Hether - Twinkle
+- Brazilian Girls - Sweatshop
+- Dum Dum Girls - Lost Boys & Girls Club
+- Plastiscines - Blue Jeans
+- Thievery Corporation - Lebanese Blonde (Album Version)
+- Fujiya & Miyagi - Ankle Injuries
+- Kiwi, Ghost Culture - I Feel Better (Radio edit)
+- The Postal Service - Such Great Heights
+- Dead Or Alive - You Spin Me Round (Like A Record)
+- The Sugarcubes - Birthday
+- Yeah Yeah Yeahs - Gold Lion
+- Luscious Jackson - Under Your Skin
+- Silversun Pickups - Lazy Eye
+- The Stone Roses - Fools Gold (Remastered)
+- Amen Dunes - I Know Myself
+- Amen Dunes - Lower Mind
+- Amen Dunes - 1985
+- Amen Dunes - Miki Dora
+- Amen Dunes - Feel Nothing
+- Mediocre - Give In
+- Seapony - Nobody Knows
+- Bowery Electric - Freedom Fighter
+- Motrik - Silver Twin
+- Mission Of Burma - Secrets
+- Terra Pines - Downbeat
+
+## Mar 21, 2023 - Bruce
+
+- Wire - Three Girl Rhumba ([Download](https://music.apple.com/us/album/three-girl-rhumba-2006-remastered-version/1328682500?i=1328682914&uo=4))
+- The Lemonheads - Break Me
+- La Luz - The Pines
+- Anxious - Sunsign
+- Metallica - The Four Horsemen
+- Fever Ray - Shiver
+- Yves Tumor - Echolalia
+- Say She She - Reeling
+- Surf Friends - Something Real
+- Geese - Cowboy Nudes
+- Bully - Lose You
+- Gladie - Born Yesterday
+- 100 gecs - Hollywood Baby
+- Radio Supernova - Läpi yön
+- Explosions in the Sky - The Only Moment We Were Alone
+- Unknown Mortal Orchestra - Nadja
+- Nilüfer Yanya - Rid Of Me
+- SAULT - Lion
+- Beatsby Cino - BARS
+- Hether - Nebulous Tango
+- Helado Negro - Outside the Outside
+- Biig Piig - Kerosene
+- Bonobo - Fold
+- FC Kahuna - Glitterball
+- Machine Girl - Cyan Hardcore
+- Big Phat Band - Samba Del Gringo
+- Lucky Chops - Funkytown / I Feel Good
+- Amber Mark - Heart-Shaped Box
+- The Knocks - Bittersweet Symphony
+- Motrik - Girl U Want
+- Shonen Knife - Sheena is a Punk Rocker
+- Warpaint - Ashes to Ashes
+- Portugal. The Man - Steal My Sunshine (feat. Cherry Glazerr)
+- The New Breed - The Trip
+- Deerhoof - Life is Suffering
+- Wednesday - Handsome Man
+- THUS LOVE - Inamorato
+- Yung Lean/FKA Twigs - Bliss
+- Motrik - Streamline
+- Motrik - Silver Twin
+
+## Mar 7, 2023 - Bruce
+
+- Bow Wow Wow - Do You Wanna Hold Me
+- Le Tigre - Eau d'bedroom Dancing
+- Dum Dum Girls - Coming Down
+- Batbait - Babysteps
+- Cibo Matto - The Candy Man
+- Warpaint - Disco//very
+- Hannah Jadagu - What You Did
+- PJ Harvey - Down By The Water
+- Big Phat Band - Samba Del Gringo
+- The New Breed - The Trip
+- SOFI TUKKER - Kakee
+- Men I Trust - Billie Toppy
+- La Femme - It's Time To Wake Up (2023)
+- Jane Weaver - I Need A Connection
+- U.S. Girls - Rosebud
+- Sault - Glory
+- Gabriels - Offering - A COLORS SHOW
+- yaeji - drink i'm sippin on
+- Biig Piig - Oh No
+- Nilüfer Yanya - anotherlife
+- Japanese Breakfast - Diving Woman
+- Metallica - The Four Horsemen
+- Dry Cleaning - Swampy
+- Automatic - New Beginning
+- The Submarines - Where You Are
+- Courtney Barnett - Debbie Downer
+- Brazilian Girls - Pirates
+- The Go! Team - Apollo Throwdown
+- Link Wray & His Wraymen - Deuces Wild
+- Fixtures - 21/1
+- Sunnbrella - Wrong
+- The High Water Marks - An Imposed Exile
+- Bass Drum Of Death - No Soul
+- Pretty Bitter - What I Want!
+- Nicole Yun - Lost Keys
+- Ottis Cœur - Jamais Je Ne Viens
+- Body Type - Miss the World
+- Motrik - KØAN
+- Bikini Beach - She's So
+- Public Body - Reset My Password
+- TRAAMS - Comedown (feat. Softlizard)
+- Slipstream - Healing Hands
+- XTC - Fly On The Wall
+- Brilliant Colors - I Searched
+- The Nightblooms - Hold On
+- Kitty Kat Fan Club - Mondays Are Better Than Tuesdays
+
+## Feb 21, 2023 - Bruce
+
+- DJ Black Low - Drive Through
+- Blaqnick & MasterBlaq - La Maluka
+- SOFI TUKKER - Mon Cheri
+- Dj Alpach - Ragran
+- Sault - Over
+- The Hot 8 Brass Band - Love Will Tear Us Apart
+- PAYFONE - I Was in New York
+- U.S. Girls - So Typically Now
+- Metallica - The Four Horsemen
+- Yaya Bey - meet me in brooklyn
+- The Derevolutions - Bad King Kong
+- Seratones - Over You
+- Automatic - Automaton
+- Sunflower Bean - Stand By Me
+- Cassie and Maggie - Strip the Willow Set
+- Gustaf - Mine
+- Flasher - Who’s Got Time?
+- Terra Pines - I'll Be Sleeping
+- Shonen Knife - Girl's Rock (English Version)
+- Parquet Courts - Walking at a Downtown Pace
+- Underworld - Dark And Long - Dark Train
+- The B-52's - Mesopotamia
+- Widowspeak - Everything Is Simple
+- Miss Grit - Nothing's Wrong
+- Say She She - Blow My Mind
+- jennylee - Tickles
+- Yaeji - For Granted
+- Habibi - Nice
+- Ultimate Painting - Ultimate Painting
+- Spaceface - Happens All the Time
+- Letting Up Despite Great Faults - Halfway Crooks
+- The Tubs - Round The Bend
+- The High Water Marks - Trouble From The East
+- Las Robertas - So Cool
+- Bottom of the Hudson - Holiday Machine
+- Submotile - Resonica
+- Dead Or Alive - You Spin Me Round (Like A Record)
+- Link Wray & His Wraymen - Deuces Wild
+- Jadu Heart - I Shimmer
+- Steve Guthrie - The Steve Guthrie Radio Show
+- GIFT - When You Feel It Come Around
+- Papercuts - Lodger
+- Dial Tone - Pixel Pitch
+- Appliance - Tuesday Is Nearly Over
+- Maserati - Monoliths
+- caspian cobb savage - BS
+
+## Feb 14, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Picasso Trigger - Valentine
+- JW Francis - Swooning
+- CSS - Let's Make Love And Listen To Death From Above
+- Lush - For Love
+- PJ Harvey - This Is Love
+- E*Vax - Karst
+- Nirvana - About A Girl
+- The Cure - Just Like Heaven ( LP Version )
+- cults - Always Forever
+- Leon Bridges - Steam
+- Nilufer Yanya - Baby Luv
+- Yeah Yeah Yeahs - Maps
+- Lou Hayter - My Baby Just Cares For Me (Edit)
+- fanclubwallet - This Must Be the Place
+- A. G. Cook - Crimson and Clover
+- Cat Power - Sea Of Love
+- Dead Or Alive - You Spin Me Round (Like A Record)
+- E*Vax - Manila
+- Surfbort - Les be in love
+- Chromatics - Looking For Love (Instrumental)
+- Japanese Breakfast - Everybody Wants to Love You
+- BØRNS - Electric Love
+- Ty Segall - Girlfriend
+- Coco - Last of the Loving
+- Peaking Lights - Walking with You
+- Billie Eilish - Ocean Eyes
+- Yo La Tengo - Our Way to Fall
+- Garbage - I Hate Love
+- Lisa Prank - Luv is Dumb
+- Dream Wife - Hey Heartbreaker
+- Fazerdaze - Come Apart
+- Soft Cell - Tainted Love
+- The Cardigans - Lovefool
+- Saint Etienne - Only Love Can Break Your Heart
+- 박혜진(Park Hye Jin) - Y DON'T U (Feat. Clams Casino, Take A Daytrip)
+- Metallica - The Four Horsemen
+- Deap Vally - Baby I Call Hell
+- Low Cut High Tops - Red Lipstick
+- PJ Harvey - Rid Of Me
+- Chromatics - You're No Good
+- Nilufer Yanya - Keep On Calling
+- Stars - Your Ex-Lover Is Dead
+- The xx - Angels
+
+## Feb 7, 2023 - Bruce
+
+- Beastie Boys - I Don't Know
+- The Submarines - Brightest Hour
+- Jockstrap - I Want Another Affair
+- Rubblebucket - Morning in the Sun
+- Pond - Paint Me Silver
+- Hannah Jadagu - Say It Now
+- Flasher - I Saw You
+- Sunflower Bean - Stand By Me
+- Katy J Pearson - Alligator
+- Big Phat Band - Samba Del Gringo
+- Dehd - Stars
+- Black Lips - Veni Vidi Vici ([Download](https://music.apple.com/us/album/veni-vidi-vici/1649314737?i=1649314989&uo=4))
+- Geese - Low Era
+- Albertine Sarges - The Girls
+- Courtney Barnett - Pedestrian at Best
+- More Kicks - What a Mess You Make
+- False Figure - Samsara
+- Terra Pines - Pinos Altos
+- DARGZ - Lou's Tune
+- Seratones - Good Day
+- Say She She - NORMA
+- ROPE$ - Let’s Be Together (get it on)
+- Sault - Free
+- Precious - Definition of a Track
+- Metallica - The Four Horsemen
+- De Lux - Cool Up ([Download](https://music.apple.com/us/album/cool-up/6786665018?i=6786665020&uo=4))
+- The Go! Team - Gemini
+- The Derevolutions - Bad King Kong
+- Hazy Sour Cherry - Strange World
+- Shonen Knife - Blitzkrieg Bop
+- Sleater-Kinney - Jumpers
+- Gustaf - Design
+- Wet Leg - Chaise Longue
+- Automatic - Electrocution
+- Automatic - Strange Conversations
+- Automatic - Signal
+- Automatic,Peaking Lights - Calling It (Peaking Lights Disco Rerub)
+- Automatic - Mind Your Own Business
+- Automatic - Venus Hour
+- The New Breed - The Trip
+- Nightmares on Wax - Trillion
+- GRiZ - Your Light
+- Sofi Tukker - Purple Hat
+- Parquet Courts - Plant Life
+- Tinashe - I'm Every Woman
+- Lucius - Next to Normal
+- Gilligan Moss - Special Thing
+
+## Jan 31, 2023 - Ashley Stancil
+
+- Bass Drum of Death - Say I Won't
+- ENOLA - Metal Body
+- Bulgarian Cartrader - LAB
+- Billie Marten - Liquid Love
+- Peaking Lights - Dreams
+- Doctor Flake - Vilains
+- Metallica - The Four Horsemen
+- Link Wray & His Wraymen - Deuces Wild
+- Ty Segall - Every 1's a Winner
+- KH - Looking at Your Pager (Extended)
+- SRSQ - Someday I Will Bask in the Sun
+- CASTLEBEAT - Looking For Something
+- Lily Konigsberg - Sweat Forever
+- L.O.T.I.O.N. Multinational Corporation - Cybernetic Super Lover (feat. Lulu)
+- PAYFONE - I Was in New York
+- CASTLEBEAT - Research
+- Lush - Sweetness and Light
+- Lush - De-Luxe
+- Lush - For Love
+- Lush - Light from a Dead Star
+- Lush - Ladykillers
+- The Derevolutions - Now You Know My Name
+- Giant Party - Find A Feeling To Share
+- JW Francis - Going Home to a Party
+- Neal Francis - Very Fine
+- SOFI TUKKER - Mon Cheri
+- Algiers - I Can't Stand It!
+- Shabazz Palaces - Shine a Light (feat. Thaddillac)
+- Justice - Donna (Outtake)
+- U.S. Girls - Futures Bet
+- U.S. Girls - Window Shades
+- U.S. Girls - Rosebud
+- U.S. Girls - 4 American Dollars
+- U.S. Girls - Pearly Gates
+- Mac DeMarco - Rockaway
+- New Order - Blue Monday
+- Future Utopia - We Were We Still Are
+- Daphni - Cloudy
+- Toro Y Moi - Ordinary Pleasure
+- Vagabon - Carpenter
+- Automatic - Skyscraper
+- Lapsley - Lifeline
+- Doug Blair - Michael's Lesson
+- Tim Legend - When the World Ended
+
+## Jan 24, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Screaming Females - Brass Bell
+- Gymshorts - Love You Funny
+- Prince Innocence - Forever & Ever
+- Pusha T - Diet Coke
+- PARTS - Crush
+- Foshe - Private Party
+- Link Wray & His Wraymen - Deuces Wild
+- BABYMETAL - METAL KINGDOM
+- Bad Bad Hats - It Hurts
+- Little Simz - Gorilla
+- Ghost Woman - Do You
+- Boy Harsher - Autonomy (feat. Cooper B. Handy)
+- Soccer Mommy - Feel It All The Time
+- Young Fathers - Rice
+- Billy Lemos - Concentrate (feat. Dua Saleh)
+- Cautious Clay - Cold War
+- Eraan - ENOUGH
+- Chairlift - Bruises
+- Chairlift - Moth to the Flame
+- Ramona Lisa - Dominic
+- Caroline Polachek - Hit Me Where It Hurts
+- Caroline Polachek - Bunny Is A Rider
+- Caroline Polachek - Welcome To My Island
+- Foshe - Private Party
+- Jadu Heart - Cocoon
+- Jadu Heart - Blame
+- Jadu Heart - 8 x 8 Endless
+- Jadu Heart - Sway
+- Jadu Heart - I Shimmer
+- Eraan - ENOUGH
+- Death Valley Girls - Sunday
+- BODEGA - Territorial
+- Ela Minus - Pájaros en Verano
+- CASTLEBEAT - Research
+- Glass Animals - Heart-Shaped Box
+- SOFI TUKKER - What A Wonderful World
+- Metallica - The Four Horsemen
+- Holy Fuck - Ninety Five
+- Metric - Help I'm Alive
+- R. Ring - Def Sup
+- Grapetooth - Shining
+- Pan Amsterdam - Hungry Hippo
+- Kevin Morby - Harlem River After Hours Dub (Peaking Lights Remix)
+- Kevin Morby - Beautiful Strangers
+
+## Jan 17, 2023 - Bruce
+
+- Naji - tell me
+- Sudan Archives - Confessions
+- Greentea Peng/Nightmares On Wax - Top Steppa V2
+- Cibo Matto - Sugar Water
+- Tokimonsta - Rouge
+- Lava La Rue - Don't Come Back
+- Arlo Parks - Too Good (Unknown Mortal Orchestra Remix)
+- Parlophone 16 - TBC 16
+- Metallica - The Four Horsemen
+- Hot-Ones - Let's Dance The Night
+- The Internet - Roll (Burbank Funk)
+- Detroit's Filthiest - Blessing in Disguise
+- Precious - Japan Heritage
+- Say She She - Pink Roses
+- De Lux - New Summers
+- Flasher - Love Is Yours
+- Wet Leg - Angelica
+- Horsegirl - Beautiful Song
+- Sunflower Bean - Space Exploration Disaster
+- Sunflower Bean - Come On
+- Sunflower Bean - I Was a Fool
+- Sunflower Bean - Shine a Light
+- Sunflower Bean - Old World
+- Sunflower Bean - Headful Of Sugar
+- Sunflower Bean - Baby Don't Cry
+- Bnny - Time Walk
+- Mick Trouble - Bloody Blighty
+- Mattiel - Jeff Goldblum
+- Lawn - Medicine Forever
+- Circa Waves - Carry You Home
+- More Kicks - Terminal Love
+- The Laughing Chimes - Ice Cream Skies
+- Hazy Sour Cherry - Perfect Day
+- Man Or Astro-Man? - Distant Pulsar
+- Twinside - brain freeze
+- The Darts (U.S.) - Snake Oil
+- THICK - Maybe Tomorrow
+- Martha - Every Day the Hope Gets Harder
+- Red Pants - Lost Momentum
+- The New Breed - The Trip
+- Angel Olsen - Shut Up Kiss Me
+- Jeanines - Through The Vines
+- Robyn Hitchcock - The Shuffle Man
+- The B-52's - Dirty Back Road
+- Onyon - Octopus
+- Sleater-Kinney/Courtney Barnett - Words and Guitar
+- Le Tigre - Let's Run
+- The Courtneys - Lost Boys
+- PORNO FOR PYROS - Tahitian Moon
+- The Lemonheads - It's A Shame About Ray
+
+## Jan 10, 2023 - Bruce
+
+- Big Wild - Empty Room
+- Kid Cudi - In Love
+- Gang Gang Dance - Romance Layers
+- Generation - Dunnigan Stop
+- Generation - Dunnigan Stop
+- JD Neubauer - Part Six
+- Toro Y Moi - Rose Quartz
+- Parquet Courts - Plant Life (Yu Su’s Transient Version)
+- ALASKALASKA - Still Life
+- Telepathique - All Your Lovers (Boogie Central Remix)
+- audiobooks - The Doll
+- Metallica - The Four Horsemen
+- Laundromat - Combo
+- Disq - Cujo Kiddies
+- Lava La Rue - Hi-Fidelity
+- Little Dragon - Frisco
+- Fennec - girl
+- Link Wray & His Wraymen - Deuces Wild
+- Pond - Moth Wings
+- Pond - Giant Tortoise
+- Pond - Waiting Around For Grace
+- Pond - Sweep Me off My Feet
+- POND - America's Cup
+- POND - Hang a Cross on Me
+- Meditations on Crime, Gang Gang Dance, Harper Simon - Crime Seed
+- Sorry - Let The Lights On
+- Batbait - Concrete
+- Yeah Yeah Yeahs - Fleez
+- Say Sue Me - Season of the Shark
+- Cola - Water Table
+- Cosmopaark - Can't Wait
+- Warpaint - Undertow
+- Remember Sports - Leap Day
+- Versus - River
+- Day Wave - Cold Like Me
+- Hobby - Safety Rules
+- Public Service Broadcasting - Spitfire
+- Peppy Pep Pepper - Arches
+- Miss Grit - Don't Wander
+- Panda Bear - Go On
+- Maritime - It's Casual
+- Belly - Gepetto
+- Stereolab - Robot Riot
+- Gang of Four - I Love a Man In Uniform
+
+## Jan 3, 2023 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Big Joanie - Fall Asleep
+- Johnny Utah - Honeypie
+- MDJEXEL - ClubUN
+- ego apartment - 1998
+- Free The Birds - Baby's Gone
+- Hana Vu - Crying on the Subway
+- Yaya Bey - meet me in brooklyn
+- Baril - Take Ur Time
+- Two Door Cinema Club - Satellite
+- Tom Rasmussen/Planningtorock - Dysphoria (Planningtorock Remix)
+- Metronomy/Manni Dee - Loneliness on the run (Manni Dee Remix)
+- Giant Party - Beyond Dreaming (Sounds Of System Breakdown Remix)
+- The Orielles - Beam/s (Space Afrika Remix)
+- Metallica - The Four Horsemen
+- Grace Ives - Lullaby(Jam City Remix)
+- Metronomy/Haich Ber Na - Right on time - Metronomy x Haich Ber Na
+- Oliver Sim - Sensitive Child
+- Nilüfer Yanya - midnight sun
+- Madonna - Into the Groove
+- Eric B. & Rakim - Paid In Full
+- The Go! Team - Apollo Throwdown
+- Cool Company - Habit (Blood Cultures Remix)
+- The CUSP - Money (Peaking Lights Remix)
+- Dead Or Alive - You Spin Me Round (Like A Record)
+- Yeah Yeah Yeahs - Heads Will Roll
+- YACHT - Psychic City (Classixx Remix)
+- Sneaker Pimps - Spin Spin Sugar
+- Fennec - a lil more conversation
+- De Lux - Better at Making Time
+- De Lux - Oh Man the Future
+- De Lux - Poorn in the Nightmare
+- De Lux - Cool Up ([Download](https://music.apple.com/us/album/cool-up/6786665018?i=6786665020&uo=4))
+- De Lux - New Summers
+- Fennec - a lil more conversation
+- Fruit & Flowers - Subway Surfer
+- NEIL FRANCES - dancing
+- Jordana - SYT
+- Defcon Lawless - Early Mornings
+- Doug Blair - Michael's Lesson
+- Ellena - Searching
+
+## Dec 27, 2022 - Bruce
+
+- SAULT - Higher
+- Lady Wray - Piece of Me
+- FKA twigs - lightbeamers
+- Charlotte Adigéry, Bolis Pupul - It Hit Me
+- Toro y Moi - Millennium
+- Thundercat - Black Qualls
+- Fluffy 1 - TBC 6
+- Emancipator - Sea To Sky (Parra For Cuva Remix)
+- The New Breed - The Trip
+- The Smile - Open The Floodgates
+- Mellie - Flaw
+- Warpaint - Stevie
+- Flasher - Love Is Yours
+- Goon - Lyra
+- Beverly Kills - New Berlin
+- Best Bets - Olympic Sprinter
+- New Pagans - Better People
+- Avions - 1999
+- Kratzen - Klug und kühl
+- False Figure - Samsara
+- atmos bloom - Picnic In The Rain
+- Pile of Love - Flake on the Future
+- Metallica - The Four Horsemen
+- Big Phat Band - Samba Del Gringo
+- Puppy Angst - In Sensitivity
+- Flyying Colours - Reaction Time
+- Archie Sagers - By The Sky
+- EggS - Local Hero
+- The Haunted Youth - Coming Home
+- The Orielles - The Room
+- Hot Chip - Broken (Each Other Remix)
+- La Femme - Teatro Lucido
+- 4vesta - Inside/Outside
+- Automatic - New Beginning
+- St. Vincent - Rattlesnake
+- Biig Piig - This Is What They Meant
+- Men I Trust - Billie Toppy
+- Batbait - Babysteps
+- Dry Cleaning - Don't Press Me
+- Hether - dirty claws
+- Horsegirl - Billy
+- The Linda Lindas - Oh! ([Download](https://music.apple.com/us/album/oh/1573740650?i=1573740651&uo=4))
+- The Mudd Club - Friday Night on a Monday Morning
+- Blonde Revolver - Lipstick and Leather
+- The Go! Team - Whammy-O feat. Nitty Scott
+- King Gizzard & The Lizard Wizard - Blame It On The Weather
+
+## Dec 20, 2022 - Ashley Stancil
+
+- Blood Orange - Relax and Run
+- Khruangbin - Mariella
+- Orion Sun - celebration
+- Gabriels - To the Moon and Back
+- Hiatus Kaiyote - Red Room
+- Flwr Chyld - Worth It
+- Lady Wray - Through It All
+- Metallica - The Four Horsemen
+- GINGE - Take My Picture
+- Greentea Peng - Stuck In The Middle
+- Sudan Archives - Loyal (EDD)
+- SAULT - The Circle
+- Gorillaz - Cracker Island (feat. Thundercat)
+- Japanese Breakfast - Be Sweet
+- The Go! Team - Divebomb
+- Holy Hive - Deadly Valentine
+- Aldous Harding - Tick Tock
+- I Was a King - Follow Me Home
+- Warpaint - Trouble
+- Pool Kids - I Hope You're Right (None)
+- Jockstrap - Greatest Hits
+- Non Plus Temps - Continuous Hinge
+- The Tubs - Sniveller
+- Terra Pines - Pinos Altos
+- Dry Cleaning - Stumpwork
+- Batbait - Quiet Smile
+- Automatic - Skyscraper
+- The Beths - Expert In A Dying Field
+- Parquet Courts - Watching Strangers Smile
+- POND - America's Cup
+- The Lazy Eyes - Fuzz Jam
+- Archers of Loaf - Screaming Undercover
+- Nightshift - Supermarket
+- Link Wray & His Wraymen - Deuces Wild
+- Dead Or Alive - You Spin Me Round (Like A Record)
+- Wet Leg - Chaise Longue
+- Goon - Pink and Orange
+- Ibibio Sound Machine - Electricity
+- Cabu, Young Franco, Noé - Sun Moon
+- Biig Piig - Kerosene
+- Toro y Moi - The Medium
+- La Femme - Cha-cha
+- Miss Grit - Like You
+- Machine Girl - Glass Ocean
+- Mark Farina - Back 2 The Groove
+- ATFC - I Called U \[The Conversation\] \[ATFC's Heated Conversation - Long Edit\]
+
+## Dec 13, 2022 - Ashley Stancil
+
+- Wet Leg - Wet Dream
+- alt-J - U&ME
+- Still Corners - Far Rider
+- Sylvan Esso - Sunburn
+- Toro y Moi - The Loop
+- Beach House - Once Twice Melody
+- Big Phat Band - Samba Del Gringo
+- FKA twigs - ride the dragon
+- The Range - Ricercar
+- jennylee - Tickles
+- NoSo - Suburbia ([Download](https://music.apple.com/us/album/suburbia/1783175530?i=1783175690&uo=4))
+- Khruangbin - B-Side
+- Arcade Fire - Unconditional II (Race and Religion)
+- Porridge Radio - The Rip
+- Yeah Yeah Yeahs - Wolf
+- Kid Cudi - New Mode
+- Lala Lala - Memory
+- Big Thief - Simulation Swarm
+- ego apartment - Wrong with u
+- Quinn Christopherson - Bubblegum
+- DJ Python - Angel
+- Metallica - The Four Horsemen
+- Link Wray & His Wraymen - Deuces Wild
+- Jockstrap - Greatest Hits
+- Jockstrap - 50/50
+- Widowspeak - Everything Is Simple
+- Sorry - Let The Lights On
+- Hazel English - Summer Nights
+- Sudan Archives - #513
+- Soccer Mommy - Shotgun
+- Star Slinger - NEED SOMEBODY
+- Taylor Swift - Anti-Hero
+- audiobooks - Tryna Tryna Take Control
+- Fazerdaze - Come Apart
+- Charlotte Adigéry, Bolis Pupul - Blenda
+- Cults - I Took Your Picture
+- obli - Too Far
+- M.I.A. - K.T.P. (Keep The Peace)
+- The New Breed - The Trip
+- Goat - Soon You Die
+- Grace Ives - Lullaby
+- SAULT - Glory
+- Greentea Peng - Look To Him
+- Ela Minus - Pájaros en Verano
+- Tomberlin - happy accident
+- Tim Legend - When the World Ended
+
+## Dec 6, 2022 - Ashley Stancil
+
+- Belleruche - Northern Girls
+- Ty Segall - Isolation
+- Valerie Orth - Life on the Moon
+- Orchestra Of Spheres - Anklung Song
+- BABYMETAL - Monochrome
+- The Greeting Committee - How Long?
+- Automatic - Highway
+- Sundara Karma - Flame
+- Caroline Loveglow - Foxy
+- Mark Farina/Homero Espinosa - Falling Forward
+- Metallica - The Four Horsemen
+- Jamie xx - SeeSaw
+- My Idea - Stay Away Still
+- The XX - Islands
+- The Arcs - Heaven Is A Place
+- Fakear - Voyager
+- Sylvan Paul - Some of That
+- The XX - Intro - intro
+- SAULT - Foot on Necks
+- Sault - Living in America
+- Sault - Smile and Go
+- Sault - Red Lights
+- SAULT - Monsters
+- Sault - Free
+- Sault - Reality
+- SAULT - God Is Love
+- SAULT - Life We Rent but Love Is Rent Free
+- SAULT - Above the Sky
+- SAULT - Glory
+- SAULT - Warrior
+- Phil Kieran - Snakes Crawl
+- Planningtorock - Visible
+- Chromatics - Running Up That Hill
+- Cat Power - (I Can't Get No)Satisfaction
+- The New Breed - The Trip
+- Pinzo - Sad Voice feat. Lil Silva,Jay Som,Fazerdaze,slow pulp
+- Jadu Heart - I Shimmer
+- Lana Del Rey - Doin' Time
+- Hether - Oidar
+- Fakear - Burning
+- M.I.A. - MATA LIFE
+- Diiv - Doused
+- Sneaks - 3 am in France
+- Pavement - Two States
+- Jungle - GOOD TIMES
+- Lala Lala - Beautiful Directions
+- MGMT - Congratulations
+- Tim Legend - When the World Ended
+
+## Nov 29, 2022 - Bruce
+
+- Khruangbin - August 10
+- Goon - Pink and Orange
+- Dungen - Alberto Balsalm
+- Nightmares on Wax - Flip Ya Lid
+- Mali Music - Contradiction
+- The Bahama Soul Club - Bossa Bop feat. Pat Appleton (Valique´s Hop Bop Remix)
+- Bonobos Convergence - Cirrus
+- Yo La Tengo - Green Arrow
+- Rozi Plain - Help
+- Lady Wray - Guilty
+- Thundercat - Them Changes
+- Sylvester - I Need Somebody To Love Tonight
+- hitRECord - Yo Mama Rap (Rebuttal) \[feat. Cibo Matto\]
+- KAYTRANADA - What You Need
+- Metallica - The Four Horsemen
+- The New Breed - The Trip
+- Parquet Courts - Plant Life
+- Kid Cudi - Day 'N' Nite
+- Big Thief - Heavy Bend
+- Big Thief - Blurred View
+- Big Thief - Time Escaping
+- Björk - Mycelia
+- Björk - Allow feat. Emilie Nicolas
+- Link Wray & His Wraymen - Deuces Wild
+- Wet Leg - Angelica
+- Wet Leg - Supermarket
+- Wet Leg - Chaise Longue
+- Yeah Yeah Yeahs - Mars
+- Yeah Yeah Yeahs - Fleez
+- Yeah Yeah Yeahs - Spitting Off the Edge of the World
+- Widowspeak - Everything Is Simple
+- The Smile - The Smoke
+- Cola - At Pace
+- The Tubs - Sniveller
+- Luscious Jackson - Naked Eye
+- The Sugarcubes - Delicious Demon
+- jennylee - Tickles
+- Flume featuring Toro y Moi - The Difference  feat. Toro y Moi
+- The Sachal Ensemble - Get Up, Stand Up/Shalamar
+- Machine Girl - Cyan Hardcore
+- Ali's Archive - Whammesi
+- Machine Girl - Frenesi - Machine Girl GabberTrap Mix
+- FC Kahuna - Glitterball
+- Stereolab - Metronomic Underground
+
+## Nov 22, 2022 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- The Rapture - Get Myself Into It
+- Death Valley Girls - What Are the Odds
+- Goat - Soon You Die
+- Nation of Language - September Again
+- Dry Cleaning - Hot Penny Day
+- Romare - Walking In The Rain
+- M.I.A. - K.T.P. (Keep The Peace)
+- Phantogram - Suzie
+- Toro Y Moi - Ordinary Pleasure
+- Juice Jackal - Cabin Fever
+- Stereolab - Low Fi
+- Metallica - The Four Horsemen
+- St. Vincent - Rattlesnake
+- Jamie xx - KILL DEM
+- Sleater-Kinney/Courtney Barnett - Words and Guitar
+- Tomberlin - happy accident
+- Kid Cudi - Man on the moon
+- NOSAJ THING - Aqarium
+- Sorry - Let The Lights On
+- Sorry - Closer
+- Sorry - Again
+- Kid Cudi - Man on the moon
+- ChaseTheRiot - She Perfect (ReVamp!!)
+- Neon Indian - Ephemeral Artery
+- The Mars Volta - Equus 3
+- Cults - I Took Your Picture
+- JVKE - Golden Hour (Jungle Remix)
+- Yeah Yeah Yeahs - Burning
+- The Go! Team - Divebomb
+- Snail Mail - Ben Franklin
+- Beacon - I'm the Answer
+- Mark Farina - Back 2 The Groove
+- Miynt - Nothing personal
+- Fakear - Altar
+- Kid Cudi - Man On The Moon (The Anthem)
+- Shonen Knife - Blitzkrieg Bop
+- Starcrawler - Pet Sematary
+- Husker Du - Sheena Is a Punk Rocker (Live Version)
+- Shonen Knife - The KKK Took My Baby Away
+- The New Breed - The Trip
+- Mark Farina - Back 2 The Groove
+- Overjoy - I Know
+- Helado Negro - Outside the Outside
+- SBTRKT - Wildfire
+- Meduulla - Life's Like a Box of Chocolates
+- Grace Ives - Lullaby
+- A Tribe Called Quest - Go Ahead In the Rain
+- Little Dragon - Frisco
+- Yo La Tengo - You Can Have It All
+
+## Nov 15, 2022 - Bruce
+
+- Underworld - Dark & Long
+- LCD Soundsystem - new body rhumba
+- Land Of The Loops - Multi-Family Garage Sale (Bargain-Bin Mix)
+- Non Plus Temps - Continuous Hinge
+- Audiobooks - The English Manipulator
+- Nightshift - Spray Paint The Bridge
+- Ratboys - Westside
+- Tiger Trap - Supreme Nothing
+- Elastica - Stutter
+- Sleater-Kinney - I Wanna Be Your Joey Ramone
+- Shonen Knife - Messy Room
+- Pool Kids - I Hope You're Right (None)
+- Pool Kids - Almost Always Better (Almost Always Worse)
+- Pool Kids - That's Physics, Baby (None)
+- Terra Pines - Downbeat
+- Terra Pines - Pinos Altos
+- Terra Pines - Cabarita
+- Metallica - The Four Horsemen
+- Archers of Loaf - Screaming Undercover
+- Archers of Loaf - In the Surface Noise
+- Archers of Loaf - Breaking Even
+- Luna - Sideshow By The Seashore
+- Luna - Tiger Lily (Remastered Version)
+- Luna - 23 Minutes in Brussels
+- p-rallel/Greentea Peng - soulboy
+- Flwr Chyld - Lucky Me
+- Ibibio Sound Machine - The Talking Fish
+- The Go! Team - Look Away, Look Away feat. Star Feminine Band
+- The New Breed - The Trip
+- Zero 7 - In The Waiting Line
+- Cut Chemist - The Garden
+- DJ Mark Farina - Dream Machine
+- Fujiya & Miyagi - Synthetic Symphonies
+- Appliance - Flf (Precious Bodily Fluids) \[Edit\]
+- Underworld - Two Months Off
+- Incognito - Need To Know
+
+## Nov 8, 2022 - Bruce
+
+- Supreme Beings Of Leisure - Never the Same
+- Hiatus Kaiyote - Nakamarra
+- GINGE - Take My Picture
+- Wet - Bound
+- Finley Quaye - Even After All
+- Amen Dunes - Miki Dora
+- ESG - You Make No Sense
+- Primal Scream - Trainspotting
+- Metallica - The Four Horsemen
+- DJ Fudge - Simpatico
+- Bent - Invisible Pedestrian
+- Trio Eletrico - Echo Parcours (feat. John Davis)
+- Lisa Shaw - I Can See It (Miguel Migs Salted Vocal Mix)
+- Primal Scream - Slip Inside This House
+- The Human League - Love Action (I Believe In Love)
+- The Farm - Groovy Train (Terry Farley Remix)
+- The La's - There She Goes
+- The Smiths - This Charming Man
+- Echo And The Bunnymen - Lips Like Sugar
+- Soho - Hippychick
+- The Beat - Save It for Later
+- Moby - Porcelain
+- Loggins & Messina - Your Mama Don't Dance
+- Wire - Mannequin (2006 Remastered Version)
+- Luscious Jackson - Citysong
+- The Sunshine Factory - Down
+- The Chameleons UK - Swamp Thing
+- Parquet Courts - Watching Strangers Smile
+- Parquet Courts - Freebird II
+- Parquet Courts - Borrowed Time
+- Parquet Courts - Walking at a Downtown Pace
+- Link Wray - Batman Theme
+- The Chameleons UK - Swamp Thing
+- Batbait - Quiet Smile
+- Twin Drugs - World Fell Off
+- Dot Dash - Forever Far Out
+- Archers of Loaf - Screaming Undercover
+- Maribou State featuring Khruangbin - Feel Good(feat.Khruangbin)
+- Indravathi Chauhan - Oo Antava Oo Oo Antava
+- La Femme - No pasa nada
+- Tycho - Japan
+- Boards of Canada - Roygbiv
+- Incognito - Need To Know
+
+## Nov 1, 2022 - Bruce
+
+- Caribou - Silver
+- Henry Mancini & His Orchestra and Chorus - Sally's Tomato
+- Orion Sun - celebration
+- Biig Piig - Shh
+- Nick Hakim - Perfume
+- Lady Wray - Storms
+- Holy Hive - Oh I Miss Her So feat. Mary Lattimore
+- Wilma Archer - Cheater
+- Blood Orange - Time Will Tell
+- Blood Orange - You're Not Good Enough
+- Sigur Rós - Svefn-g-englar
+- Underworld - Sola Sistim
+- Thievery Corporation - Lebanese Blonde (Album Version)
+- LCD Soundsystem - new body rhumba
+- Metallica - The Four Horsemen
+- The Small Glories - Sing
+- The Small Glories - Oh My Love
+- Silversun Pickups - Booksmart Devil
+- The Sunshine Factory - Down
+- Preet Maan - Tu Mera
+- Caesars - Jerk It Out
+- Seapony - Go Away
+- Filter - Take A Picture
+- Dry Cleaning - New Job
+- Dry Cleaning - Conversation
+- Dry Cleaning - Scratchcard Lanyard
+- Dry Cleaning - Stumpwork
+- Dry Cleaning - John Wick
+- Link Wray & His Wraymen - Deuces Wild
+- Appliance - Ex4
+- I Was a King - Follow Me Home
+- The Beths - Expert In A Dying Field
+- Colleen Green - Colleen Green-College Rock
+- Appliance - Flf (Precious Bodily Fluids)
+- Telepathique - I'm Not The Man You Think I Am
+- Telepathique - Kabalah
+- Underworld - Hamburg Hotel
+- audiobooks - Black Lipstick
+- The New Breed - The Trip
+- Explosions In The Sky - Waking Up
+- Hagop Tchaparian - Jordan
+- Hagop Tchaparian - Flame
+- Hagop Tchaparian - Round
+- Hagop Tchaparian - Right to Riot
+
+## Oct 25, 2022 - Bruce
+
+- FC Kahuna - Hayling
+- Blood Orange - Relax and Run
+- Blood Orange - Jesus Freak Lighter
+- Falle Nioke - Barké
+- Ghost Culture - Giudecca
+- Falle Nioke - Loneliness
+- Mono Solo - Clean Underwear
+- Bonobo - Nightlite
+- Hether - When U Loved Me
+- Synthia/Synthia - Tonight You Might
+- Lady Wray - In Love (Don't Mess Things Up)
+- Sudan Archives - Goldencity
+- Hiatus Kaiyote - Molasses
+- Hiatus Kaiyote - Get Sun
+- Sudan Archives - Confessions
+- The Internet - Ode To A Dream (Album Version)
+- The Internet - It Gets Better (With Time)
+- The Internet - Somthing's Missing
+- The Internet - La Di Da
+- The Internet - Runnin'
+- Aldous Harding - The Barrel
+- The Submarines - Brightest Hour
+- The Submarines - Where You Are
+- Vetiver - Wonder Why
+- Elbow - neat little rows
+- Dum Dum Girls - Lost Boys & Girls Club
+- Dum Dum Girls - Rimbaud Eyes
+- Dum Dum Girls - Coming Down (Edit)
+- Dead Or Alive - You Spin Me Round (Like A Record)
+- Hole - Doll Parts
+- PJ Harvey - Down By The Water
+- Elastica - Stutter
+- L7 - Pretend We're Dead
+- Le Tigre - Eau d'bedroom Dancing
+- Wet Leg - Angelica
+- warpaint - Disco//very
+- Art Of Noise - Paranoimia (feat. Max Headroom)
+- Teddybears - Cho Cha (feat. CeeLo Green & the B-52's)
+- The Chemical Brothers - Let Forever Be
+- FC Kahuna - Glitterball
+- FC Kahuna - Microcuts
+- Joris Voorn/Underworld - Too Little Too Late (Little Late Edit)
+
+## Oct 18, 2022 - Bruce
+
+- Gabriels - Blame
+- Sudan Archives - Come Meh Way
+- Sudan Archives - Paid
+- Flwr Chyld - Worth It
+- Hiatus Kaiyote - Red Room
+- Greentea Peng - Stuck In The Middle
+- Lady Wray - Through It All
+- Falle Nioke - Leywole
+- Ibibio Sound Machine - Electricity
+- Primal Scream - Trainspotting
+- The Orb - Daze
+- The Orb - Little Fluffy Clouds
+- Paisley Yankolovich - Ticket to Ride
+- Iggy Pop - Nightclubbing
+- Warpaint - Ashes to Ashes
+- Laurie Anderson - Another Day in America
+- St. Vincent - Prince Johnny
+- Gang Gang Dance - Lotus
+- Gang Gang Dance - Vacuum
+- Meditations on Crime, Gang Gang Dance, Harper Simon - Crime Seed
+- Local Natives - Eyes Wide (feat. Aristotle Pop a Bottle) \[Fool's Gold Remix\]
+- The Go! Team - Apollo Throwdown
+- The Go! Team - Grip Like a Vice
+- Le Tigre - TKO
+- Wet Leg - Wet Dream
+- Explosions In The Sky - First Breath After Coma
+- Neon Indian - Annie
+- Glasser - Home
+- of Montreal - The Party's Crashing Us
+- Martina McBride - Walk Away
+- Errors - Slow Rotor
+- Mode Moderne - Hounds of Love
+- Underworld - Sola Sistim
+- Warpaint - Like Sweetness
+- Warpaint - Altar
+- Warpaint - Trouble
+- Teddybears - Cobrastyle
+- Teddybears Sthlm - Different Sound (Album Version)
+- Errors - Supertribe
+- Austra - I Love You More Than You Love Yourself
+- Telepathique - All Your Lovers (Boogie Central Remix)
+- Kiwi, Ghost Culture - I Feel Better (12" version)
+- Underworld - Dark And Long
+- LCD Soundsystem - I Can Change ([Download](https://music.apple.com/us/album/i-can-change/693387639?i=693388969&uo=4))
+
+## Oct 11, 2022 - Indira Ganesan
+
+- The Zombies - Time of the Season
+- Cage The Elephant - Come a Little Closer
+- Jefferson Airplane - White Rabbit
+- The Animals - It's My Life
+- Donovan - Season of the Witch
+- Tears For Fears - Ashes To Ashes
+- Patti Smith Group - Dancing Barefoot
+- The Velvet Underground - Rock And Roll
+- Cowboy Junkies - Sweet Jane
+- Crumb - Ghostride
+- Crumb - Locket
+- Sheila Chandra - Shehnai Song
+- Najma - Naina
+- Sheila Chandra - Speaking In Tongues I
+- Zakir Hussain - Lineage
+- Zakir Hussain - Nines Over Easy
+- Vishwa Mohan Bhatt - Rasiya from Mathura
+- Ravi Shankar - Prashanti
+- TikTok Mix - Da Lo Mejor De Ti Bailando
+- Ravi Shankar - Dhun in Mishra Mand (Live) \[Remastered\]
+- Ravi Shankar - Madhuvanti
+- Ananda Shankar - Mamata (Affection)
+- G.S. Sachdev - Peaceful Escape (Raga Bhimpalasi)
+- Metallica - The Four Horsemen
+- The New Breed - The Trip
+- Yehudi Menuhin - Raga Piloo
+- Shervin Hajipour - برای آزادی
+- Sweet Honey In The Rock - Breaths
+- Nusrat Fateh Ali Khan - Mustt Mustt
+- Al Green - People Get Ready
+- The Chambers Brothers - Time Has Come Today
+- James Brown - People Get Up And Drive Your Funky Soul - Remix
+- Jonathan Richman & The Modern Lovers - Roadrunner
+- Incognito - Need To Know
+
+## Sep 8, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Death Valley Girls - Message From the Venus Flower
+- Barry Can't Swim - Dance Dance Dance! (Cassius Remix)
+- LA Priest - Into the Sky
+- Royal Blood - Ten Over Ten
+- Freak Slug - Girl, Intentions
+- Aphex Twin - Ageispolis
+- Sweeping Promises - Shooting Shadows ([Download](https://music.apple.com/us/album/shooting-shadows/1895211356?i=6763199205&uo=4))
+- Sweeping Promises - Accent
+- Sweeping Promises - Cocoon
+- Sweeping Promises - Rapture, Or...
+- The xx - Intro
+- Skinny Pelembe - Who By Fire
+- Death Valley Girls - Fire and Brimstone
+- Chromatics - I'm On Fire
+- Dead Or Alive - You Spin Me Round (Like a Record) ([Download](https://music.apple.com/us/album/you-spin-me-round-like-a-record/187304496?i=187305118&uo=4))
+- Ty Segall - Glass
+- Leon Bridges - Talk It Over
+- Future Islands - Cotton Flower
+- Future Islands - Find Love ([Download](https://music.apple.com/us/album/lifes-been-good/1636784736?i=1636784739&uo=4))
+- Future Islands - Glimpse
+- Wishy - Sensational
+- BEA1991 - I Am a Joker!
+- Django Django - Dirty Hotel Blues
+- Jehnny Beth - Out Of My Reach - Daniel Avery Remix
+- Jungle - Sunshine
+- Van Allen - So Good, So Crooked
+- E.VAX - Nobody else
+- Peking Duk - Forever ([Download](https://music.apple.com/us/album/forever/1892328901?i=1892328904&uo=4))
+- Peking Duk - Thrills
+- The xx - Intro
+- The Pack a.d. - Sirens
+- Meltt - Hesitate - Reimagined
+- Boy Harsher - Hard Beat
+- The Album Leaf - Intertwine
+- Twisted Teens - Why Did You Miss It? ([Download](https://music.apple.com/us/album/why-did-you-miss-it/6784204497?i=6784204502&uo=4))
+- Sook-Yin Lee - Run Away With Her
+- Maribou State - Blackoak
+- Baxter Dury - Alpha Dog - Paul Epworth Extended Version
+- Mount Kimbie - Before I Move Off
+- L.A. WITCH - The Lines
+- La Femme - Elle ne t'aime pas
+- DIIV - Kid
+- Björk - Hyperballad - The Hyperballad Fluke Mix
+- Cluelss - Stay
+- Tim Legend - When the World Ended ([Download](https://music.apple.com/us/album/when-the-world-ended/1449595756?i=1449595759&uo=4))
+
+## Sep 15, 2026 - Bruce
+
+- BODEGA - Pick up the Check
+- Chanel Beads - The Coward Forgets His Nightmare
+- corn wave - hooman world
+- Rockie Rode - Do You Want To Take Me To Heaven
+- Station Model Violence - Learn To Hate ([Download](https://music.apple.com/us/album/learn-to-hate/1876672448?i=1876672451&uo=4))
+- British Birds - Lie Down With Dogs, Stand Up With Fleas - Radio Edit
+- Motrik - Flood Tide
+- Thee Oh Sees - THE TRICK
+- Illuminated Sidewalks - A Rough Approximation of Life
+- Slow Pulp - Spill
+- Spacemoth - In The Garden
+- Megasound - Keep On Running
+- Kim Gordon - PLAY ME
+- Stereolab - Cloud Land
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo
+- Aldous Harding - Train on the Island
+- Chastity Belt - I Could Say Less
+- Salaryman - A Hard Drive's Gonna Fail
+- DIIV - Kid
+- Greg Freeman - Indu
+- Courtney Barnett - Stay In Your Lane ([Download](https://music.apple.com/us/album/stay-in-your-lane/1862551800?i=1862551803&uo=4))
+- Mesh - Violent Peasant
+- Martin Stürtzer - Lumen
+- Blondshell - Change
+- Karen Dió - Free Yourself
+- Ultra Lights - Got Damage
+- Thee Cybermen - I Can't Stand It
+- Suntan Club - Keep On Trying
+- The Crystal Teardrop - Tomorrow Starts Today
+- Diary - Keep Comin' Up
+- Cocktail Slippers - Joyride
+- Bill Orcutt - The Heaven of our Misery
+- Craven Faults - Yard Loup
+- Ladytron - Flicking Your Switch
+- Death Valley Girls - Message From the Venus Flower
+- Suitor - Dull Customer
+- Melting Palms - Maze
+- Fleur - Jour d’été
+- Hazel English - Calgary
+- Les Big Byrd - Artificial Sunlight
+- La Sécurité - Detour
+- Young Snakes - Having Fun
+- Dry Cleaning - Hit My Head All Day (Edit)
+- MEMORIALS - Cut Glass Hammer
+- Dead Finks - Anodyne
+
+## Sep 22, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- JEFF The Brotherhood - Heavy Krishna
+- Ausmuteants - Tinnitus
+- Faerybabyy - tough luck
+- Orlando Weeks - Dig feat. Rhian Teasdale
+- John Maus - Because We Built It
+- Die Antwoord - UGLY BOY - Instrumental
+- Aphex Twin - Ageispolis
+- Viagra Boys - Man Made of Meat
+- Hospitality - Last Words
+- Shepparton Airplane - Hell No
+- Josefin Öhrn - Dreaming Of You
+- Ty Segall - Let Go
+- lonelyboy - can't c me - lofi
+- KUNZITE - HARVEST
+- KUNZITE - CALDRON
+- Kunzite - PAGOS
+- KUNZITE - SOURSOP
+- The xx - Intro
+- Gelli Haha - Spit ([Download](https://music.apple.com/us/album/spit/6786663560?i=6786663571&uo=4))
+- LEENALCHI - Bird - Instrumental
+- Adult DVD - Doomsday Prepper
+- Fujiya & Miyagi - Lowest Common Denominator
+- Los Bitchos - Hang Up (Pt 2)
+- GRUB - Shake It
+- 2Pac - can't c me (lofi)
+- Romare - Computer Love ([Download](https://music.apple.com/us/album/computer-love/1894244806?i=1894244807&uo=4))
+- Romare - Breathe
+- Romare - Change
+- Nightmares On Wax - You Wish
+- The War On Drugs - Who's That
+- Dead Or Alive - You Spin Me Round (Like a Record) ([Download](https://music.apple.com/us/album/you-spin-me-round-like-a-record/187304496?i=187305118&uo=4))
+- Mindchatter - Lee's Last Dance - Mindchatter Live Edit
+- Yukimi - Vann du livet?
+- Cusk - Did it make you cry
+- James Holden - Each Moment Like the First
+- FRENCHGRL - Seven Nation Army
+- The Surfrajettes - Toxic
+- ANMLPLNET - Ride
+- J Dilla - Body Movin'
+- Sylvan Esso - Sledge ([Download](https://music.apple.com/us/album/sledge/6769128428?i=6769128639&uo=4))
+- obli - He Dreams of Friends
+- Chastity Belt - I Could Say Less
+- Milk & Bone - Natalie (40 Seasons Later)
+- Beaks - Clueless
+- HOLYCHILD - Money All Around
+- Say She She - Cut & Rewind
+- ESG - You Make No Sense
+- Oxis - Thypter ([Download](https://music.apple.com/us/album/thypter/6766549487?i=6766549489&uo=4))
+- Beach House - Space Song
+- Tim Legend - When the World Ended ([Download](https://music.apple.com/us/album/when-the-world-ended/1449595756?i=1449595759&uo=4))
+
+## Sep 29, 2026 - Bruce
+
+- Craven Faults - Yard Loup
+- Soft Palms - Nervous As Hell
+- Gnoomes - May Night
+- Soccer Mommy - Rings Of Saturn
+- British Birds - Merry-Go-Round
+- This Is The Kit - Skim a Stone
+- Sharp Pins - How Can I Explain What She Does To Me?
+- Karen Dió - Euphoria
+- Wednesday - Wound Up Here (By Holdin On)
+- Silverbacks - Spinning Jenny
+- Slow Pulp - Red Car
+- Ratboys - Know You Then ([Download](https://music.apple.com/us/album/know-you-then/6812856644?i=6812857069&uo=4))
+- Slippers - Reading Lucy's Diary
+- Deeper - Lake Song
+- Sour Widows - Lucky Star
+- Getdown Services - Probiotic
+- Automatic - Electrocution
+- Automatic - Venus Hour
+- Automatic - New Beginning
+- Automatic - Black Box
+- Kallsup - Min största vän - Single version
+- ACTORS - Object Of Desire
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo
+- Jake Xerxes Fussell - Boney
+- Elephant Stone - Broken Arrow
+- 2nd Grade - Anywhere Girls
+- Nina Winder-Lind - Headfirst
+- SHOLTO - Always
+- Mildred - Bird Laugh
+- Lily Konigsberg - Free Byrd
+- Otis Shanty - Echoes Of A Blue Moon
+- Smashing Pumpkins - Soma (Instrumental)
+- Geese - Husbands
+- Mary Timony - Summer
+- Coral Fuzz - Reflections in my Mind
+- Formal Sppeedwear - New Brother
+- illuminati hotties - Pool Hopping
+- The Art Of Noise - Moments in Love
+- Bully - Too Tough
+- Batbait - Babysteps
+- Desert Mountain Tribe - Runway
+- ShitKid - Alright - Studio version
+- Vessel - Game
+- Pool Kids - $5 Subtweet
+- Pan Amsterdam - Hungry Hippo
+- Blonde Redhead - Melody Experiment
+- Veruca Salt - Forsythia
+- X-Ray Spex - Germ Free Adolescents
+- Wye Oak - Spiral
+
+## Oct 6, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Oxis - Long Sardine
+- Slow Fiction - satellite
+- Making Movies - This is a Photograph (bajo el sol de Panamá)
+- U.S. Girls - Poem
+- Die Antwoord - UGLY BOY - Instrumental
+- Aphex Twin - Ageispolis
+- TTSSFU - Call U Back
+- Iguana Death Cult - I Like It, It's Nice
+- Dead Or Alive - You Spin Me Round (Like a Record) ([Download](https://music.apple.com/us/album/you-spin-me-round-like-a-record/187304496?i=187305118&uo=4))
+- The Knife - High School Poem
+- Sleater-Kinney - Modern Girl
+- Sylvan Esso - Concrete Glen
+- Sylvan Esso - Sledge ([Download](https://music.apple.com/us/album/sledge/6769128428?i=6769128639&uo=4))
+- Sylvan Esso - Plastic Sword
+- J Dilla aka Jay Dee - Body Movin'
+- Romare - They Love It
+- The xx - Intro
+- Weaves - Drag Me Down
+- Eli Dayo - Hey Ya
+- Chet Faker - No Diggity
+- lonelyboy - can't c me - lofi
+- Deeper - Lake Song
+- Dark Dazey - Toadstool
+- Genesis Owusu - HUMAN AGAIN feat. Otis
+- St. Panther - EAST SIDE GIRL
+- Lala Lala - Siren 042
+- Fontaines D.C. - Marianne
+- Mount Kimbie - Before I Move Off
+- Horse Vision - Back Of My Hand
+- jennylee - GIRLS
+- The Avalanches - Far Away (feat. John Glacier & Khadija Al Hanafi)
+- THAO - Catch As Catch Can
+- Fat White Family - Whitest Boy On The Beach
+- Bonobo - Youth’s Fountain
+- Nightmares On Wax - You Wish
+- Tom Morello - Unconquered (feat. KNEECAP)
+- POW! - Switchboard Scientist
+- Fakear - see u smile (all of my love)
+- Tricky - Because I Don’t Know
+- Born At Midnite - Smash
+- Ty Segall - Hospital
+- Queens of the Stone Age - Insignificant Other
+- Heartworms - Consistent Dedication
+- Sassy 009 - Tell Me
+- Shabazz Palaces - Ahh World (I Won The Alpha Bet)
+- Twelve Point Buck - Cool One
+- Sophie Hunter - Darkroom
+- Double Wish - Papers - Yppah Remix
+- Meduulla - Lone Wolf
+
+## Oct 13, 2026 - Bruce
+
+- Peel Dream Magazine - Blind Faith
+- Soundwire - Satellite
+- Coral Fuzz - Love is Done
+- The Bevis Frond - Horrorful Heights
+- Tanya Tagaq - Earth Monster - Chad VanGaalen Remix
+- The Brian Jonestown Massacre - Makes Me Great
+- Fred again.. - Cmon
+- The Heavenly Bodes - Faux Pillars
+- Imperial Teen - Hands All Up
+- CCFX - Venetian Screens
+- Greg Freeman - Indu
+- The On and Ons - Speck Of Smiling Faces
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo
+- Iggy Pop - Nightclubbing
+- Computerwife - Foreverrr
+- Wishy - Party World
+- Badvril - Golden
+- Sweeping Promises - Abduction On Camera
+- Soup Activists - Johnny
+- Brian Eno - Deep Blue Day - Remastered 2019
+- Smokemaster - Do It Again
+- The Ific - One Step Closer
+- Lilies on Mars - Superlove
+- BODEGA - Slow Train
+- Water From Your Eyes - Driving Classics, Playing Cars
+- The Stone Roses - Fools Gold - Remastered
+- Bowery Electric - Empty Words
+- TVAM - Porsche Majeure - DC Gore Remix
+- Motrik - Yellow Moon
+- TOKiMONSTA - Say Tell Me
+- Sneaks - Scorpio on Your Side
+- Automatic - Calling It
+- warner case - summer on the inside
+- Cola - At Pace
+- Acid Dad - Don't Get Taken
+- Toro y Moi - Tuesday
+- Ulrika Spacek - Square Root of None ([Download](https://music.apple.com/us/album/square-root-of-none/1841611473?i=1841611921&uo=4))
+- DIIV - Under the Sun
+- Fred again.. - glow
+
+## Oct 20, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- The Black Angels - Empires Falling
+- Starcrawler - Kick Me ([Download](https://music.apple.com/us/album/kick-me/6807994926?i=6807994935&uo=4))
+- El Último Vecino - La vida es un chiste demasiado largo
+- Shabazz Palaces - Tongue In Chic
+- Leon Bridges - Light the Way
+- Die Antwoord - UGLY BOY - Instrumental
+- Aphex Twin - Ageispolis
+- Black Marble - Missing History
+- Liz Lawrence - California Screaming
+- Automatic - Shadowplay ([Download](https://music.apple.com/us/album/shadowplay/6814594112?i=6814594115&uo=4))
+- Dead Or Alive - You Spin Me Round (Like a Record) ([Download](https://music.apple.com/us/album/you-spin-me-round-like-a-record/187304496?i=187305118&uo=4))
+- Hologram Teen - Pack Ur Patience ([Download](https://music.apple.com/us/album/pack-ur-patience-yacht-remix/6807491496?i=6807492274&uo=4))
+- Milo Korbenski - Ratworm
+- The Avalanches - I Give Everything I Have 2 U
+- Death Valley Girls - How Losing Everything in the Fire Taught Me to Love Myself
+- Death In Vegas - Your Loft My Acid - Fearless Transhouse Mix Long
+- THAO - Nguyen Nguyen Lose Lose
+- Bunny Fontaine - Private Zone
+- Pip Blom - The Shed - 2026 Edition
+- L7 - Loma Linda ([Download](https://music.apple.com/us/album/loma-linda/6818199612?i=6818199666&uo=4))
+- Le Keep - Not a Dream
+- Lowertown - My Dog
+- BICEP - Lemonder
+- Jockstrap - 50/50 - Extended Mix
+- W. H. Lung - I Will Set Fire to the House
+- Gone Future - PIG!!
+- Romare - The Last Lullaby
+- Tricky - Paris Maybe
+- Giant Party - Aisle Luv U
+- Nightmares On Wax - You Wish
+- COLD WAR KIDS, PHANTOGRAM - HANG ME UP TO DRY
+- Babe Rainbow - Now and zen
+- bby - Pull Me Under
+- 2Pac - can't c me (lofi)
+- Blood Cultures - Unarchiver
+- Young Fathers - Toy
+- Wrong Way Up - Hang on to Your Kool
+- St. Vincent - Rattlesnake
+- Mount Kimbie - Before I Move Off
+- Jack White - Neighbors Blues
+- TV Priest - Just So You Know
+- Nightbus - False Prophet - Ashnymph Remix
+- Crocodiles - Mirrors
+- Soft Palms - Garbage In The Sand ([Download](https://music.apple.com/us/album/garbage-in-the-sand/1870429074?i=1870429075&uo=4))
+- Adult Books - Firewalking
+- KuleeAngee - Pretty Love ([Download](https://music.apple.com/us/album/pretty-love/1892488358?i=1892488359&uo=4))
+- Blonde Redhead - Blood Spilled
+- Ellena - Searching
+
+## Oct 27, 2026 - Bruce
+
+- Sour Widows - Blood In The Grass
+- British Birds - Bricks
+- Twisted Teens - Why Did You Miss It? ([Download](https://music.apple.com/us/album/why-did-you-miss-it/6784204497?i=6784204502&uo=4))
+- Imperial Teen - All Over You ([Download](https://music.apple.com/us/album/all-over-you/6781414752?i=6781414761&uo=4))
+- Wishy - Freak 99
+- Haleiwa - Counting
+- Winged Wheel - I See Poseurs Every Day
+- Lamp of the Universe - Sceptre of Healing
+- Motrik - Still Life
+- Toro y Moi - Tuesday
+- audiobooks - LaLaLa It's The Good Life
+- Spacemoth - Telepathic Butterflies
+- GIFT - Wish Me Away
+- The Galileo 7 - A Quiet Place
+- Wednesday - Reality TV Argument Bleeds
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo
+- Geese - Husbands
+- Dummy - Touch the Perfect Speed
+- Librarians With Hickeys - Hello Operator
+- EASON! - DRYIN' OUT
+- Swiss Portrait - Lets Take A Walk
+- Rocketship - Hotwired for Love
+- DAIISTAR - Repeater
+- Tha Retail Simps - Daffodil Girl
+- Death Valley Girls - How Losing Everything in the Fire Taught Me to Love Myself
+- Dropkick - Toe the Line
+- L.A. WITCH - Icicle
+- Adult Books - I Don't Think I Can Stay
+- Coup Dur - J'avais Pas Pensé à Ça
+- The Cure - Trust (Instrumental Demo) - 2022 Remaster
+- The Mighty Lemon Drops - Like An Angel
+- Siouxsie And The Banshees - Spellbound
+- Sonic Youth - Kool Thing
+- The Chameleons - Swamp Thing
+- The B-52's - Give Me Back My Man
+- Kim Gordon - PLAY ME
+- Total Wife - leftovers
+- Giant Party - Winning At Losing The Game
+- Hologram Teen - Okandjambameya
+- El Último Vecino - Jefe
+- bby - hotline
+- Black Marble - It Always Comes to Me
+- Wussy - Cellar Door
+- Habibi - On The Road
+- Pink Breath of Heaven - Colors Make a Sound
+- Toro y Moi - Madonna
+
+## Nov 3, 2026 - Bruce
+
+- Orchestra Of Spheres - Anklung Song
+- SKORTS - Headrush ([Download](https://music.apple.com/us/album/headrush/6773710507?i=6773710678&uo=4))
+- untitled (halo) - easy rider
+- Koteri - Thani
+- N8NOFACE - I Hope It’s Ok ([Download](https://music.apple.com/us/album/i-hope-its-ok/6794114665?i=6794114676&uo=4))
+- Aphex Twin - Ageispolis
+- Jadu Heart - I'm A Kid
+- Paul Spring - Losin Control
+- Cusk - Dooms banjo
+- Officer John - Stay (Morgan Buckley Remix)
+- Locust - Soul Sky
+- Death Valley Girls - Plant Magic ([Download](https://music.apple.com/us/album/plant-magic/6783493244?i=6783493249&uo=4))
+- lonelyboy - can't c me - lofi
+- Shabazz Palaces - Jheri Curl Jump ([Download](https://music.apple.com/us/album/jheri-curl-jump/6790547047?i=6790547051&uo=4))
+- Shabazz Palaces - Tongue In Chic
+- SHABAZZ PALACES - HELIOCENTRIC IMMORTALITY MANIFESTO H.I.M.
+- The xx - Intro
+- Rage Against The Machine - People of the Sun
+- Public Enemy - Fight The Power
+- The B-52's - Private Idaho
+- Black Flag - Rise Above
+- Vampire Weekend - Sympathy
+- Green Day - American Idiot
+- Tracy Chapman - Talkin' Bout A Revolution
+- The White Stripes - Icky Thump
+- A Tribe Called Quest - We The People....
+- Frank Sinatra - High Hopes
+- Dead Prez - You'll Find a Way
+- Led Zeppelin - Immigrant Song
+- Pussy Riot - Make America Great Again
+- Hozier - Eat Your Young
+- Foster The People - Pumped up Kicks
+- Neil Young - Rockin' In The Free World
+- The Clash - I'm so Bored with the U.S.A. - Remastered
+- The Avalanches - Xerox Altalink B8055
+- The Avalanches - I Give Everything I Have 2 U
+- The Avalanches - Every Single Weekend (feat. Jamie xx)
+- The Avalanches - Blue Shadows
+- The Avalanches - One More Fantasy
+- The Avalanches - Our Love Is Alive
+- BICEP - Lemonder
+- Dead Or Alive - You Spin Me Round (Like a Record) ([Download](https://music.apple.com/us/album/you-spin-me-round-like-a-record/187304496?i=187305118&uo=4))
+- Marvin Gaye - Inner City Blues [Make Me Wanna Holler]
+- Bruce Springsteen - Born in the U.S.A.
+- Nina Simone - Mississippi Goddam
+- Rage Against The Machine - Maria
+- Paris Paloma - LABOUR - the cacophony
+- DEVO - Freedom of Choice
+- Nas - If I Ruled the World (Imagine That) (feat. Lauryn Hill)
+- Lana Del Rey - Looking For America
+- Tim Legend - When the World Ended ([Download](https://music.apple.com/us/album/when-the-world-ended/1449595756?i=1449595759&uo=4))
+
+## Nov 10, 2026 - Bruce
+
+- Dummy - Squeaky Wheel
+- fanclubwallet - Creep-O
+- Screamfeeder - Stopless
+- Slack Times - Right Time
+- Explosions In The Sky - Your Hand in Mine
+- Wild Pink - Relaxing, Special Interests
+- Imperial Teen - Ivanka
+- GIFT - Glow
+- quickly, quickly - Enything
+- Wishy - Covergirl
+- Iggy Pop - Sunday
+- Lisasinson - Salgo A La Calle
+- The Brian Jonestown Massacre - It Girl - Bonus Track
+- Outer World - Double Dragonette
+- lots of hands - anything for now
+- Sweeping Promises - Abduction On Camera
+- Pocket - POCKETCORE
+- Miho Hatori - Tokyo Story
+- Yaeji - ddr
+- The Avalanches - Every Single Weekend (feat. Jamie xx)
+- M.I.A. - Galang
+- Sudan Archives - YEA YEA YEA (DJ Manny Remix)
+- Shygirl - Lucky[Hymn]
+- Primal Scream - Trainspotting
+- Westside Cowboy - Kick Stones (The Boys)
+- flu flu - Dead Star
+- Diiv - Doused
+- Jockstrap - I Want Another Affair
+- Slow Pulp - Slugs
+- Dry Cleaning - Strong Feelings
+- Little Walter - Juke
+- Horace Tapscott - To the Great House
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo
+- Baxter Dury - White Coats
+- Artichoke - The Market of Farms
+- Geese - Cowboy Nudes
+- Parquet Courts - Walking at a Downtown Pace
+- Little Dragon - Slugs of Love
+- Non Plus Temps - Continuous Hinge
+- Motrik - Red Eye
+
+## Nov 17, 2026 - Bruce
+
+- Orchestra Of Spheres - Anklung Song
+- Death From Above 1979 - Trainwreck 1979
+- Sego - Obscene Dream
+- Cloud Nothings - Hey Cool Kid
+- Royal Blood - Lights Out
+- Mount Kimbie - Before I Move Off
+- Starcrawler - Bedroom is Haunted
+- Limp Bizkit - Nookie
+- SKORTS - Bodies
+- Wishy - Sensational
+- Wishy - Covergirl
+- Wishy - Lovesick
+- Vanessa Van Ness - Bed Stuy '79
+- MOTHERMARY - Pray
+- WALL - Milk
+- Sneaks - PBNJ
+- Good Sad Happy Bad - Blessed
+- PINS - All Over
+- DIIV - Kid
+- Grace Ives - Stupid Bitches
+- The Raconteurs - Steady, As She Goes
+- untitled (halo) - sKill isSue
+- Yo La Tengo - A House Is Not A Motel
+- Parts - Flowers
+- Sorry - Love Posture
+- The Blow - Get Up
+- Scott Reef - If Not Now - Extended Version
+- The Black Angels - Black Grease
+- Belle & Sebastian - Your Cover's Blown
+- Haybaby - New Friends
+- EL VY - Return to the Moon (Political Song for Didi Bloome to Sing, with Crescendo)
+- The Range - Regular
+- Royal Blood - The Closer
+- RIP Magic - 5words ([Download](https://music.apple.com/us/album/5words/1863760739?i=1863760982&uo=4))
+- E.VAX - Nobody else
+- Sijya - Why do you fight me (The Blow Edit)
+
+## Nov 24, 2026 - Bruce
+
+- Single Gun Theory - Surrender
+- The Galileo 7 - Anne Hedonia
+- Good Sad Happy Bad - Star
+- Dummy - Full Spectrum Dominance
+- GIFT - Going In Circles
+- Hologram Teen - Dalston Wizardzz
+- Geese - Au Pays du Cocaine
+- Geese - Trinidad
+- Geese - Islands of Men
+- Non Plus Temps - Facts Sounds Like Myths
+- Gina Birch - I Play My Bass Loud
+- Parquet Courts - Freebird II
+- Water From Your Eyes - Nights in Armor
+- Bill Frisell - Poem for Eva
+- Soft Science - Without
+- STRFKR - Together Forever
+- Man/Woman/Chainsaw - Only Girl
+- Joy Division - Transmission
+- The B-52's - 53 Miles West Of Venus
+- Rockie Rode - Concrete Cowboy
+- Diiv - Doused
+- Ulrika Spacek - Square Root of None ([Download](https://music.apple.com/us/album/square-root-of-none/1841611473?i=1841611921&uo=4))
+- Black Doldrums - Echoes
+- Amelia and the Housewives - I Don't Know
+- Peel Dream Magazine - Seek and Destroy
+- The Oscillation - Infinite Plane
+- The Stone Roses - Fools Gold - Remastered
+- The Olivia Tremor Control - Leaf
+- Mary Timony - Dominoes
+- mae flux - Lilah
+- The Dandy Warhols - We Used To Be Friends
+- Deeper - This Heat
+- Beach Fossils - Seconds
+- bar italia - Nurse!
+- Automatic - Venus Hour (Peanut Butter Wolf Remix)
+- Yves Tumor - Gospel For A New Century
+- BODEGA - Images
+- Pip Blom - Tiger
+- boygenius - $20
+- The Brian Jonestown Massacre - That Girl Suicide
+- ShitKid - Alright - Studio version
+- bby - hotline
+- Hannah Jadagu - What You Did
+- L.A. WITCH - Icicle
+
+## Dec 1, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- Estrons - Drop
+- trentemøller - Your Love Walks Alone
+- Twisted Teens - When We First Met
+- DIIV - Us Against You
+- New Jackson - BLAZE ALL DAY - LAST DABS MIX
+- Aphex Twin - Ageispolis
+- Safe Mind - 6' Pole
+- Freak Slug - Penny Drop
+- Lime Garden - Moving Target
+- Caroline Rose - Everything in its Right Place
+- Royal Blood - Nowhere All Along
+- Sampa the Great - Can't Hold Us [Feat. Mwanjé]
+- POLIÇA - Dark Star
+- BICEP - Lemonder
+- Superchunk - Hero
+- Ghost of Vroom - Still Getting It Done
+- NYPC - We Want To
+- Weval - JUST FRIENDS
+- bby - Shadows
+- Nightmares On Wax - You Wish
+- Dead Or Alive - You Spin Me Round (Like a Record) ([Download](https://music.apple.com/us/album/you-spin-me-round-like-a-record/187304496?i=187305118&uo=4))
+- GOON - Northern Saturn
+- D'Angelo - Kamikazi
+- Sjowgren - Cool Over Kind
+- Clinic - Energies ([Download](https://music.apple.com/us/album/energies/6781731324?i=6781731546&uo=4))
+- HAAi - DIGITiSE
+- Ela Minus - espiral
+- Moon Diagrams - End of Heartache
+- DARGZ - SIREN
+- St. Panther - EAST SIDE GIRL
+- slade - Intro
+- Milk & Bone - Vision. Colour.
+- Fine - I could
+- RIP Magic - Screwdark
+- SKORTS - Western Skies
+- Jamie xx - Far Nearer
+- untitled (halo) - industry talk
+- Deja Blu - Lake Song
+- Mount Kimbie - Before I Move Off
+- Far From Alaska - Dino vs Dino
+- Heartworms - Guess I'm Stuck In The Dark ([Download](https://music.apple.com/us/album/guess-im-stuck-in-the-dark/6820150385?i=6820150392&uo=4))
+- TVAM - Every Building Casts a Shadow
+- Cut Copy - Going Nowhere
+- KNEECAP - 3CAG
+- Dead Man's Bones - Lost In The Night
+- St. Panther - TENSION
+- Tim Legend - When the World Ended ([Download](https://music.apple.com/us/album/when-the-world-ended/1449595756?i=1449595759&uo=4))
+
+## Dec 8, 2026 - Bruce
+
+- Romare - Breathe
+- Water From Your Eyes - Let It Ring
+- Angine de Poitrine - Sarniezz ([Download](https://music.apple.com/us/album/sarniezz/1876355936?i=1876355944&uo=4))
+- bar italia - Hi fiver
+- PJ Harvey - Man-Size
+- Dummy - Touch the Perfect Speed
+- Heathers - Cars
+- Yoshinori Sunahara - EARTH BEAT - 2021 Optimized Re-Master
+- feeble little horse - Cradle
+- Ovven - Outside
+- Creatures of the Sun - Hell If I Know
+- Starcleaner Reunion - Tea Drops Park
+- GUU - WHY
+- The Catburgers - The Summer of Love
+- Thy Slaughter - Immortal - Silver Session
+- Ducks Ltd. - As Big As All Outside
+- DIIV - Skin Game
+- Ghost Patterns - Halo
+- The Ophelias - Salome
+- Radio Supernova - Väkivaltaa
+- June Tyson - Outer Spaceways Incorporated
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo
+- Inland Years - Way it goes
+- Outer World - Wave in the Water
+- Ibex Clone - Imaginary Water
+- The Drin - The Sky Has Lost the Smile
+- The Waitresses - Christmas Wrapping (Long Version) - Remastered
+- beabadoobee - No Punctuation
+- Westside Cowboy - Well Done Kid, You Did It
+- Horsepower - Seek
+- Karen - Black Suit
+- Fazerdaze - Bigger
+- Wet Leg - u and me at home
+- Radiohead - How to Disappear into Strings
+- Anika - Walk Away
+- Tombstones in Their Eyes - Under Dark Skies
+- BRNDA - Peach Pit
+- Automatic - Black Box
+- Dry Cleaning - Hit My Head All Day (Edit)
+- Lael Neale - Wild Waters
+- Preoccupations - Focus
+- Sunflower Bean - Baby Don't Cry
+- Lip Filler - Tricky
+- Geese - Cowboy Nudes
+- Wednesday - Reality TV Argument Bleeds
+- Radiohead - Treefingers - Extended Version
+
+## Dec 15, 2026 - Ashley Stancil
+
+- Orchestra Of Spheres - Anklung Song
+- The Mars Volta - Inertiatic Esp
+- Screaming Females - Ripe
+- Oxis - Long Sardine x Mr. Brightside
+- Jealous of the Birds - Plastic Skeletons
+- The Itch - Planned Obsolescence
+- alt-J - Fitzpleasure
+- Humane - Kill Time
+- Parquet Courts - Normalization
+- Slothrust - Peach
+- Slim Twig - Cannabis
+- Starcrawler - Pretending Today
+- ShitKid - Get jealous
+- Factory Floor - One Trip
+- Lower Dens - Ondine
+- Busta Rhymes - Run Em Down (Instrumental)
+- Josefin Öhrn + The Liberation - Rainbow Lollipop
+- Heartworms - Consistent Dedication
+- Heartworms - Jacked
+- Heartworms - Guess I'm Stuck In The Dark ([Download](https://music.apple.com/us/album/guess-im-stuck-in-the-dark/6820150385?i=6820150392&uo=4))
+- Heartworms - The Window
+- Busta Rhymes - Kingpin (Knock Ya Head Off) (Instrumental)
+- Nation of Language - Friend Machine
+- Emma Ogier - Hands Tied
+- LLgL TNdR - Enormous
+- Generationals - In Green (feat. Sarah Quintana)
+- Stereolab - Simple Headphone Mind
+- Thee Oh Sees - Toe Cutter - Thumb Buster
+- The Shins - Caring Is Creepy
+- Dead Or Alive - You Spin Me Round (Like a Record) ([Download](https://music.apple.com/us/album/you-spin-me-round-like-a-record/187304496?i=187305118&uo=4))
+- Santigold - Run the Road
+- The Skull Eclipses - Pillars [Instrumental]
+- The Internet - Roll (Burbank Funk)
+- Porches - Itch
+- Warpaint - Disco//very
+- Helado Negro - Dance Ghost
+- Busta Rhymes - Back Pain, Chest Pain, Head Pain ([Download](https://music.apple.com/us/album/back-pain-chest-pain-head-pain-instrumental/6842692632?i=6842694120&uo=4))
+- Kim Gordon - NAIL BITER
+- Romare - L.U.V
+- Purity Ring - Fineshrine
+- hazy waters - are you there
+- RIP Magic - 11:30
+- The Ninth Wave - SD54 FXZ
+
+## Dec 22, 2026 - Bruce
+
+- Daughter of the Vine - Camera ([Download](https://music.apple.com/us/album/camera/1869822514?i=1869822518&uo=4))
+- Dry Cleaning - Cruise Ship Designer
+- Courtney Barnett - Stay In Your Lane ([Download](https://music.apple.com/us/album/stay-in-your-lane/1862551800?i=1862551803&uo=4))
+- Peaer - Bad News ([Download](https://music.apple.com/us/album/bad-news/1894832585?i=6762611587&uo=4))
+- Ratboys - Know You Then ([Download](https://music.apple.com/us/album/know-you-then/6812856644?i=6812857069&uo=4))
+- Spacemoth - Do We Exist? ([Download](https://music.apple.com/us/album/do-we-exist/1887675053?i=1887675059&uo=4))
+- Killah Cortex - Give It Away
+- Aldous Harding - One Stop ([Download](https://music.apple.com/us/album/one-stop/1876846303?i=1876846307&uo=4))
+- Luke Temple - Shake Me Awake ([Download](https://music.apple.com/us/album/shake-me-awake/1848946543?i=1848946808&uo=4))
+- GUV - Let Your Hands Go ([Download](https://music.apple.com/us/album/let-your-hands-go/1843178090?i=1843178092&uo=4))
+- Swell Maps - Vertical Take-Off and Landing
+- Ulrika Spacek - Square Root of None ([Download](https://music.apple.com/us/album/square-root-of-none/1841611473?i=1841611921&uo=4))
+- Velocity Girl - Marzipan
+- Heathers - Cars
+- Stereolab - Cloud Land
+- Nation of Language - The Conversation
+- Station Model Violence - Learn To Hate ([Download](https://music.apple.com/us/album/learn-to-hate/1876672448?i=1876672451&uo=4))
+- gobbinjr - stars implode
+- Kim Gordon - PLAY ME
+- King Tuff - Twisted On A Train
+- Dead Finks - Anodyne
+- Softcult - Not Sorry
+- Gordon Goodwin's Big Phat Band - Samba Del Gringo
+- Julianna Barwick - Melted Moon
+- Dummy - Touch the Perfect Speed
+- Cosey Mueller - Der Politiker
+- Doug Gillard - Face of Smiles
+- La Sécurité - Detour
+- Vanishing Twin - Oral Tradition
+- Suitor - Dull Customer
+- Melting Palms - Maze
+- Martin Stürtzer - Neptun's Dream
+- Evolfo - Rest Your Head on the Stone
+- Crocodiles - Let's Be Strangers
+- The Bevis Frond - Horrorful Heights
+- Special Friend - Paints A Picture
+- Research Vessel - Go Too Far
+- The Darts (U.S.) - The Devil Made Me Do It
+- The Asteroid No.4 - To The Core
+- Pez Globo - Paroxismo
+- Lime Garden - Cross My Heart
+- Broken Social Scene - Not Around Anymore ([Download](https://music.apple.com/us/album/not-around-anymore/1871484971?i=1871484972&uo=4))
+- Fleur - Jour d’été
+- Outer World - La Dimora
+- The Giant Robots - Goodbye
+- MEMORIALS - Cut Glass Hammer
+
+## Dec 29, 2026 - Ashley Stancil
+
+- Surfbort - Hot Dog ([Download](https://music.apple.com/us/album/hot-dog/1852049422?i=1852049430&uo=4))
+- Lala Lala - Even Mountains Erode
+- Jonathan Bree - Live To Dance ([Download](https://music.apple.com/us/album/live-to-dance/1846925863?i=1846925864&uo=4))
+- Oxis - Thypter ([Download](https://music.apple.com/us/album/thypter/6766549487?i=6766549489&uo=4))
+- SAULT - Chapter 1 ([Download](https://music.apple.com/us/album/chapter-1/1867311494?i=1867311508&uo=4))
+- New Constellations - Hot Blooded ([Download](https://music.apple.com/us/album/hot-blooded/1895877247?i=6764682567&uo=4))
+- King Tuff - Invisible Ink ([Download](https://music.apple.com/us/album/invisible-ink/1861534035?i=1861534396&uo=4))
+- Lime Garden - Downtown Lover ([Download](https://music.apple.com/us/album/downtown-lover/1856558449?i=1856558789&uo=4))
+- Grace Ives - Stupid Bitches
+- C.Y.M. - My Whole World ([Download](https://music.apple.com/us/album/my-whole-world/1869486229?i=1869486235&uo=4))
+- obli - We Are Sitting in a Scary Place ([Download](https://music.apple.com/us/album/we-are-sitting-in-a-scary-place/1889901672?i=1889901674&uo=4))
+- Future Islands - Find Love ([Download](https://music.apple.com/us/album/lifes-been-good/1636784736?i=1636784739&uo=4))
+- KNEECAP - Carnival
+- Junior Varsity - Shoestring ([Download](https://music.apple.com/us/album/shoestring/1891423050?i=1891423053&uo=4))
+- M.I.A. - SACRED HEART ([Download](https://music.apple.com/us/album/sacred-heart-feat-kala/1889898922?i=1889899079&uo=4))
+- Oxis - Knifefish ([Download](https://music.apple.com/us/album/knifefish/1895747175?i=6764358333&uo=4))
+- KURUPT FM - Feelings ([Download](https://music.apple.com/us/album/feelings-feat-cassius/1895870798?i=6764666498&uo=4))
+- Miss Grit - Stranger ([Download](https://music.apple.com/us/album/stranger/1870707890?i=1870708094&uo=4))
+- Sweeping Promises - Shooting Shadows ([Download](https://music.apple.com/us/album/shooting-shadows/1895211356?i=6763199205&uo=4))
+- Peking Duk - Forever ([Download](https://music.apple.com/us/album/forever/1892328901?i=1892328904&uo=4))
+- TVAM - Powder Blue ([Download](https://music.apple.com/us/album/powder-blue/1862291193?i=1862291214&uo=4))
+- Romare - Computer Love ([Download](https://music.apple.com/us/album/computer-love/1894244806?i=1894244807&uo=4))
+- Cut Face - You'll Never Get The Same Moment Twice ([Download](https://music.apple.com/us/album/youll-never-get-the-same-moment-twice/6768345898?i=6768345906&uo=4))
+- TOKiMONSTA - Joy Without Sound ([Download](https://music.apple.com/us/album/joy-without-sound-sam-binga-remix/6779886354?i=6779886508&uo=4))
+- MOTHERMARY - Set Me on Fire ([Download](https://music.apple.com/us/album/set-me-on-fire/1890637157?i=1890637161&uo=4))
+- Busta Rhymes - Back Pain, Chest Pain, Head Pain ([Download](https://music.apple.com/us/album/back-pain-chest-pain-head-pain-instrumental/6842692632?i=6842694120&uo=4))
+- Wishy - Sensational
+- POLIÇA - Life Stinks ([Download](https://music.apple.com/us/album/life-stinks/1896062791?i=6765761102&uo=4))
+- ear - Ne Plus Ultra ([Download](https://music.apple.com/us/album/ne-plus-ultra/1895982136?i=6765530891&uo=4))
+- Jump Source - Endlessly (feat. BEA1991) ([Download](https://music.apple.com/us/album/endlessly/1876022817?i=1876022833&uo=4))
+- Soft Palms - Garbage In The Sand ([Download](https://music.apple.com/us/album/garbage-in-the-sand/1870429074?i=1870429075&uo=4))
+- Lewis OfMan - Watch Me ([Download](https://music.apple.com/us/album/watch-me-feat-marie-davidson/1862877748?i=1862878038&uo=4))
+- Cusk - Did it make you cry
+- Dead Or Alive - You Spin Me Round (Like a Record) ([Download](https://music.apple.com/us/album/you-spin-me-round-like-a-record/187304496?i=187305118&uo=4))
+- Twisted Teens - Why Did You Miss It? ([Download](https://music.apple.com/us/album/why-did-you-miss-it/6784204497?i=6784204502&uo=4))
+- The Avalanches - Our Love Is Alive (feat. Suzanne Ciani & Barry Can't Swim) ([Download](https://music.apple.com/us/album/our-love-is-alive-feat-suzanne-ciani-barry-cant-swim/6794202148?i=6794202943&uo=4))
+- Faerybabyy - tough luck
+- Gelli Haha - Spit ([Download](https://music.apple.com/us/album/spit/6786663560?i=6786663571&uo=4))
+- Sylvan Esso - Sledge ([Download](https://music.apple.com/us/album/sledge/6769128428?i=6769128639&uo=4))
+- KuleeAngee - Pretty Love ([Download](https://music.apple.com/us/album/pretty-love/1892488358?i=1892488359&uo=4))
+- Starcrawler - Kick Me ([Download](https://music.apple.com/us/album/kick-me/6807994926?i=6807994935&uo=4))
+- Automatic - Shadowplay ([Download](https://music.apple.com/us/album/shadowplay/6814594112?i=6814594115&uo=4))
+- Hologram Teen - Pack Ur Patience ([Download](https://music.apple.com/us/album/pack-ur-patience-yacht-remix/6807491496?i=6807492274&uo=4))
+- SKORTS - Headrush ([Download](https://music.apple.com/us/album/headrush/6773710507?i=6773710678&uo=4))
+- untitled (halo) - easy rider
+- Shabazz Palaces - Jheri Curl Jump ([Download](https://music.apple.com/us/album/jheri-curl-jump/6790547047?i=6790547051&uo=4))
+- L7 - Loma Linda ([Download](https://music.apple.com/us/album/loma-linda/6818199612?i=6818199666&uo=4))
+- RIP Magic - 5words ([Download](https://music.apple.com/us/album/5words/1863760739?i=1863760982&uo=4))
+- Heartworms - Guess I'm Stuck In The Dark ([Download](https://music.apple.com/us/album/guess-im-stuck-in-the-dark/6820150385?i=6820150392&uo=4))
+- Sijya - Why do you fight me - The Blow Edit ([Download](https://music.apple.com/us/album/why-do-you-fight-me-the-blow-edit/6817837557?i=6817837562&uo=4))
+- Tim Legend - When the World Ended ([Download](https://music.apple.com/us/album/when-the-world-ended/1449595756?i=1449595759&uo=4))
